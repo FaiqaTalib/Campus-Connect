@@ -1,0 +1,965 @@
+/* =========================================================
+   CAMPUSCONNECT
+   ORGANIZATIONS PAGE
+   Premium Modern Professional CSS
+========================================================= */
+
+
+/* =========================================================
+   01. ORGANIZATIONS HERO
+========================================================= */
+
+.organizations-hero {
+    position: relative;
+    overflow: hidden;
+    padding: 105px 0 95px;
+    background:
+        radial-gradient(
+            circle at 15% 20%,
+            rgba(99, 91, 255, 0.12),
+            transparent 30%
+        ),
+        radial-gradient(
+            circle at 85% 10%,
+            rgba(139, 92, 246, 0.10),
+            transparent 30%
+        ),
+        linear-gradient(
+            180deg,
+            #ffffff 0%,
+            #f7f8fc 100%
+        );
+}
+
+.organizations-hero::before {
+    content: "";
+    position: absolute;
+    width: 420px;
+    height: 420px;
+    top: -220px;
+    right: -130px;
+    border-radius: 50%;
+    background: rgba(99, 91, 255, 0.06);
+    pointer-events: none;
+    animation: organizationFloat 8s ease-in-out infinite;
+}
+
+.organizations-hero::after {
+    content: "";
+    position: absolute;
+    width: 280px;
+    height: 280px;
+    bottom: -170px;
+    left: -100px;
+    border-radius: 50%;
+    background: rgba(139, 92, 246, 0.06);
+    pointer-events: none;
+}
+
+.organizations-hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 820px;
+    margin: 0 auto;
+    text-align: center;
+    animation: heroReveal 0.8s ease forwards;
+}
+
+.organizations-hero-content h1 {
+    margin: 20px 0 18px;
+    color: var(--heading);
+    font-size: clamp(2.8rem, 6vw, 4.7rem);
+    line-height: 1.05;
+    letter-spacing: -0.05em;
+}
+
+.organizations-hero-content h1 span {
+    display: inline-block;
+    background: linear-gradient(
+        135deg,
+        var(--primary),
+        var(--secondary)
+    );
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.organizations-hero-content p {
+    max-width: 650px;
+    margin: 0 auto;
+    color: var(--muted);
+    font-size: 1rem;
+    line-height: 1.8;
+}
+
+.organization-hero-actions {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    margin-top: 30px;
+}
+
+
+/* =========================================================
+   02. STATS
+========================================================= */
+
+.organization-stats {
+    position: relative;
+    z-index: 3;
+    margin-top: -30px;
+    padding-bottom: 80px;
+}
+
+.organization-stats-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+}
+
+.organization-stat {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    min-height: 105px;
+    padding: 20px;
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-lg);
+    background: rgba(255, 255, 255, 0.92);
+    box-shadow: var(--shadow-sm);
+    backdrop-filter: blur(12px);
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease,
+        border-color 0.3s ease;
+}
+
+.organization-stat:hover {
+    transform: translateY(-6px);
+    border-color: rgba(99, 91, 255, 0.18);
+    box-shadow: var(--shadow-lg);
+}
+
+.organization-stat-icon {
+    width: 52px;
+    height: 52px;
+    flex-shrink: 0;
+    display: grid;
+    place-items: center;
+    border-radius: 15px;
+    background: rgba(99, 91, 255, 0.09);
+    color: var(--primary);
+    font-size: 1.15rem;
+    transition:
+        transform 0.3s ease,
+        background 0.3s ease;
+}
+
+.organization-stat:hover .organization-stat-icon {
+    transform: rotate(-5deg) scale(1.06);
+    background: rgba(99, 91, 255, 0.14);
+}
+
+.organization-stat strong {
+    display: block;
+    margin-bottom: 4px;
+    color: var(--heading);
+    font-family: "Poppins", sans-serif;
+    font-size: 1.35rem;
+    font-weight: 800;
+}
+
+.organization-stat span {
+    display: block;
+    color: var(--muted);
+    font-size: 0.72rem;
+    font-weight: 600;
+}
+
+
+/* =========================================================
+   03. ORGANIZATIONS SECTION
+========================================================= */
+
+.organizations-section {
+    padding: 95px 0 110px;
+    background: #f8fafc;
+}
+
+.organizations-section .section-heading {
+    max-width: 700px;
+    margin: 0 auto 45px;
+    text-align: center;
+}
+
+.organizations-section .section-heading h2 {
+    margin: 15px 0 12px;
+}
+
+.organizations-section .section-heading h2 span {
+    background: linear-gradient(
+        135deg,
+        var(--primary),
+        var(--secondary)
+    );
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.organizations-section .section-heading p {
+    color: var(--muted);
+    line-height: 1.8;
+}
+
+
+/* =========================================================
+   04. TOOLBAR
+========================================================= */
+
+.organizations-toolbar {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    max-width: 900px;
+    margin: 0 auto 45px;
+    padding: 16px;
+    border: 1px solid var(--border-light);
+    border-radius: 20px;
+    background: var(--white);
+    box-shadow: var(--shadow-sm);
+}
+
+
+/* Search */
+
+.organization-search {
+    position: relative;
+    flex: 1;
+}
+
+.organization-search i {
+    position: absolute;
+    top: 50%;
+    left: 16px;
+    color: var(--muted-light);
+    font-size: 0.85rem;
+    transform: translateY(-50%);
+    pointer-events: none;
+}
+
+.organization-search input {
+    width: 100%;
+    height: 50px;
+    padding: 0 18px 0 44px;
+    border: 1px solid var(--border);
+    border-radius: 13px;
+    outline: none;
+    background: var(--surface-soft);
+    color: var(--heading);
+    font-family: inherit;
+    font-size: 0.82rem;
+    transition:
+        border-color 0.25s ease,
+        background 0.25s ease,
+        box-shadow 0.25s ease;
+}
+
+.organization-search input::placeholder {
+    color: var(--muted-light);
+}
+
+.organization-search input:focus {
+    border-color: var(--primary);
+    background: var(--white);
+    box-shadow: 0 0 0 4px rgba(99, 91, 255, 0.08);
+}
+
+
+/* Filter */
+
+.organization-filter {
+    width: 210px;
+    height: 50px;
+    padding: 0 15px;
+    border: 1px solid var(--border);
+    border-radius: 13px;
+    outline: none;
+    background: var(--white);
+    color: var(--heading);
+    font-family: inherit;
+    font-size: 0.78rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition:
+        border-color 0.25s ease,
+        box-shadow 0.25s ease,
+        transform 0.25s ease;
+}
+
+.organization-filter:hover {
+    border-color: rgba(99, 91, 255, 0.35);
+    transform: translateY(-1px);
+}
+
+.organization-filter:focus {
+    border-color: var(--primary);
+    box-shadow: 0 0 0 4px rgba(99, 91, 255, 0.08);
+}
+
+
+/* =========================================================
+   05. ORGANIZATION GRID
+========================================================= */
+
+.organizations-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+}
+
+
+/* =========================================================
+   06. ORGANIZATION CARD
+========================================================= */
+
+.organization-card {
+    position: relative;
+    overflow: hidden;
+    padding: 26px;
+    border: 1px solid var(--border-light);
+    border-radius: 22px;
+    background: var(--white);
+    box-shadow: var(--shadow-sm);
+    opacity: 0;
+    animation: organizationCardReveal 0.7s ease forwards;
+    transition:
+        transform 0.35s ease,
+        box-shadow 0.35s ease,
+        border-color 0.35s ease;
+}
+
+.organization-card::before {
+    content: "";
+    position: absolute;
+    width: 150px;
+    height: 150px;
+    top: -85px;
+    right: -70px;
+    border-radius: 50%;
+    background: rgba(99, 91, 255, 0.055);
+    transition:
+        transform 0.45s ease,
+        background 0.45s ease;
+}
+
+.organization-card:hover::before {
+    transform: scale(2);
+    background: rgba(99, 91, 255, 0.08);
+}
+
+.organization-card:nth-child(1) {
+    animation-delay: 0.05s;
+}
+
+.organization-card:nth-child(2) {
+    animation-delay: 0.10s;
+}
+
+.organization-card:nth-child(3) {
+    animation-delay: 0.15s;
+}
+
+.organization-card:nth-child(4) {
+    animation-delay: 0.20s;
+}
+
+.organization-card:nth-child(5) {
+    animation-delay: 0.25s;
+}
+
+.organization-card:nth-child(6) {
+    animation-delay: 0.30s;
+}
+
+.organization-card:hover {
+    transform: translateY(-9px);
+    border-color: rgba(99, 91, 255, 0.2);
+    box-shadow: var(--shadow-lg);
+}
+
+
+/* =========================================================
+   07. CARD TOP
+========================================================= */
+
+.organization-card-top {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    margin-bottom: 22px;
+}
+
+.organization-logo {
+    width: 62px;
+    height: 62px;
+    display: grid;
+    place-items: center;
+    border: 1px solid rgba(99, 91, 255, 0.12);
+    border-radius: 18px;
+    background:
+        linear-gradient(
+            145deg,
+            rgba(99, 91, 255, 0.11),
+            rgba(139, 92, 246, 0.06)
+        );
+    color: var(--primary);
+    font-size: 1.35rem;
+    transition:
+        transform 0.35s ease,
+        box-shadow 0.35s ease;
+}
+
+.organization-card:hover .organization-logo {
+    transform: rotate(-5deg) scale(1.08);
+    box-shadow: 0 12px 28px rgba(99, 91, 255, 0.13);
+}
+
+.organization-tag {
+    padding: 7px 11px;
+    border: 1px solid rgba(99, 91, 255, 0.12);
+    border-radius: 999px;
+    background: rgba(99, 91, 255, 0.06);
+    color: var(--primary);
+    font-size: 0.63rem;
+    font-weight: 800;
+}
+
+
+/* =========================================================
+   08. CARD CONTENT
+========================================================= */
+
+.organization-card h3 {
+    position: relative;
+    z-index: 2;
+    margin-bottom: 10px;
+    color: var(--heading);
+    font-family: "Poppins", sans-serif;
+    font-size: 1.08rem;
+    line-height: 1.4;
+}
+
+.organization-card p {
+    position: relative;
+    z-index: 2;
+    min-height: 72px;
+    margin-bottom: 22px;
+    color: var(--muted);
+    font-size: 0.78rem;
+    line-height: 1.75;
+}
+
+
+/* =========================================================
+   09. ORGANIZATION INFO
+========================================================= */
+
+.organization-info {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    padding: 14px 0;
+    border-top: 1px solid var(--border-light);
+    border-bottom: 1px solid var(--border-light);
+}
+
+.organization-info span {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    color: var(--muted);
+    font-size: 0.67rem;
+    font-weight: 600;
+}
+
+.organization-info i {
+    color: var(--primary);
+}
+
+
+/* =========================================================
+   10. ORGANIZATION LINK
+========================================================= */
+
+.organization-link {
+    position: relative;
+    z-index: 2;
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    margin-top: 20px;
+    color: var(--primary);
+    font-size: 0.75rem;
+    font-weight: 800;
+    transition:
+        gap 0.25s ease,
+        color 0.25s ease;
+}
+
+.organization-link i {
+    transition: transform 0.25s ease;
+}
+
+.organization-link:hover {
+    gap: 11px;
+    color: var(--primary-dark);
+}
+
+.organization-link:hover i {
+    transform: translateX(2px);
+}
+
+
+/* =========================================================
+   11. EMPTY STATE
+========================================================= */
+
+.organizations-empty {
+    padding: 70px 30px;
+    text-align: center;
+    border: 1px dashed var(--border);
+    border-radius: 22px;
+    background: var(--white);
+}
+
+.empty-icon {
+    width: 68px;
+    height: 68px;
+    display: grid;
+    place-items: center;
+    margin: 0 auto 18px;
+    border-radius: 20px;
+    background: rgba(99, 91, 255, 0.08);
+    color: var(--primary);
+    font-size: 1.5rem;
+}
+
+.organizations-empty h3 {
+    margin-bottom: 8px;
+    color: var(--heading);
+    font-size: 1.15rem;
+}
+
+.organizations-empty p {
+    max-width: 450px;
+    margin: 0 auto;
+    color: var(--muted);
+    font-size: 0.82rem;
+    line-height: 1.7;
+}
+
+
+/* =========================================================
+   12. BENEFITS SECTION
+========================================================= */
+
+.organization-benefits {
+    padding: 110px 0;
+    background: var(--white);
+}
+
+.organization-benefits-content {
+    display: grid;
+    grid-template-columns: 0.85fr 1.15fr;
+    align-items: center;
+    gap: 70px;
+}
+
+.benefits-text h2 {
+    max-width: 480px;
+    margin: 18px 0;
+    color: var(--heading);
+    font-size: clamp(2rem, 4vw, 3rem);
+    line-height: 1.15;
+    letter-spacing: -0.04em;
+}
+
+.benefits-text h2 span {
+    background: linear-gradient(
+        135deg,
+        var(--primary),
+        var(--secondary)
+    );
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.benefits-text p {
+    max-width: 500px;
+    margin-bottom: 28px;
+    color: var(--muted);
+    font-size: 0.88rem;
+    line-height: 1.85;
+}
+
+.benefits-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+}
+
+.benefit-card {
+    padding: 25px;
+    border: 1px solid var(--border-light);
+    border-radius: 20px;
+    background: var(--surface-soft);
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease,
+        background 0.3s ease;
+}
+
+.benefit-card:hover {
+    transform: translateY(-6px);
+    background: var(--white);
+    box-shadow: var(--shadow-md);
+}
+
+.benefit-icon {
+    width: 48px;
+    height: 48px;
+    display: grid;
+    place-items: center;
+    margin-bottom: 17px;
+    border-radius: 14px;
+    background: rgba(99, 91, 255, 0.09);
+    color: var(--primary);
+    font-size: 1rem;
+}
+
+.benefit-card h3 {
+    margin-bottom: 8px;
+    color: var(--heading);
+    font-size: 0.92rem;
+}
+
+.benefit-card p {
+    color: var(--muted);
+    font-size: 0.72rem;
+    line-height: 1.7;
+}
+
+
+/* =========================================================
+   13. ORGANIZATION CTA
+========================================================= */
+
+.organization-cta {
+    padding: 90px 0;
+    background:
+        radial-gradient(
+            circle at 10% 50%,
+            rgba(255, 255, 255, 0.09),
+            transparent 25%
+        ),
+        linear-gradient(
+            135deg,
+            var(--primary),
+            var(--secondary)
+        );
+}
+
+.organization-cta-content {
+    display: grid;
+    grid-template-columns: auto 1fr auto;
+    align-items: center;
+    gap: 28px;
+    padding: 42px;
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    border-radius: 26px;
+    background: rgba(255, 255, 255, 0.08);
+    box-shadow: 0 25px 60px rgba(31, 28, 91, 0.2);
+    backdrop-filter: blur(15px);
+}
+
+.organization-cta-icon {
+    width: 70px;
+    height: 70px;
+    display: grid;
+    place-items: center;
+    border-radius: 20px;
+    background: rgba(255, 255, 255, 0.13);
+    color: #ffffff;
+    font-size: 1.5rem;
+}
+
+.organization-cta .section-badge {
+    color: #ffffff;
+    border-color: rgba(255, 255, 255, 0.2);
+    background: rgba(255, 255, 255, 0.1);
+}
+
+.organization-cta h2 {
+    margin: 12px 0 8px;
+    color: #ffffff;
+    font-size: 1.7rem;
+}
+
+.organization-cta p {
+    margin: 0;
+    color: rgba(255, 255, 255, 0.78);
+    font-size: 0.82rem;
+    line-height: 1.7;
+}
+
+.organization-cta .btn-light {
+    white-space: nowrap;
+}
+
+
+/* =========================================================
+   14. ANIMATIONS
+========================================================= */
+
+@keyframes heroReveal {
+
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+
+@keyframes organizationCardReveal {
+
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+
+@keyframes organizationFloat {
+
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(20px);
+    }
+
+}
+
+
+/* =========================================================
+   15. RESPONSIVE — 1100px
+========================================================= */
+
+@media (max-width: 1100px) {
+
+    .organization-stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .organizations-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .organization-benefits-content {
+        grid-template-columns: 1fr;
+        gap: 45px;
+    }
+
+}
+
+
+/* =========================================================
+   16. RESPONSIVE — 800px
+========================================================= */
+
+@media (max-width: 800px) {
+
+    .organizations-hero {
+        padding: 80px 0;
+    }
+
+    .organizations-hero-content h1 {
+        font-size: 3.2rem;
+    }
+
+    .organizations-toolbar {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .organization-filter {
+        width: 100%;
+    }
+
+    .organization-cta-content {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .organization-cta-icon {
+        margin: 0 auto;
+    }
+
+    .organization-cta .btn {
+        justify-self: center;
+    }
+
+}
+
+
+/* =========================================================
+   17. RESPONSIVE — 650px
+========================================================= */
+
+@media (max-width: 650px) {
+
+    .organization-stats {
+        margin-top: 0;
+        padding: 45px 0 65px;
+    }
+
+    .organization-stats-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .organizations-section {
+        padding: 70px 0 80px;
+    }
+
+    .organizations-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .organization-benefits {
+        padding: 80px 0;
+    }
+
+    .benefits-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .organization-cta {
+        padding: 70px 0;
+    }
+
+    .organization-cta-content {
+        padding: 30px 22px;
+    }
+
+}
+
+
+/* =========================================================
+   18. RESPONSIVE — 480px
+========================================================= */
+
+@media (max-width: 480px) {
+
+    .organizations-hero {
+        padding: 65px 0 70px;
+    }
+
+    .organizations-hero-content h1 {
+        font-size: 2.45rem;
+    }
+
+    .organizations-hero-content p {
+        font-size: 0.85rem;
+    }
+
+    .organization-hero-actions {
+        flex-direction: column;
+    }
+
+    .organization-hero-actions .btn {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .organization-stat {
+        padding: 17px;
+    }
+
+    .organization-card {
+        padding: 21px;
+        border-radius: 18px;
+    }
+
+    .organization-card p {
+        min-height: auto;
+    }
+
+    .organization-info {
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    .benefits-text h2 {
+        font-size: 2rem;
+    }
+
+    .organization-cta h2 {
+        font-size: 1.4rem;
+    }
+
+}
+
+
+/* =========================================================
+   19. REDUCED MOTION
+========================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .organizations-hero-content,
+    .organization-card {
+        animation: none;
+        opacity: 1;
+    }
+
+    .organizations-hero::before {
+        animation: none;
+    }
+
+    .organization-card,
+    .organization-stat,
+    .organization-logo,
+    .benefit-card,
+    .organization-link,
+    .organization-search input,
+    .organization-filter {
+        transition: none;
+    }
+
+}
+
+
+/* =========================================================
+   END ORGANIZATIONS CSS
+========================================================= */

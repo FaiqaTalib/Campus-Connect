@@ -1,0 +1,1208 @@
+/* =========================================================
+   CAMPUSCONNECT
+   EVENT REGISTRATION PAGE
+   Premium Responsive CSS
+========================================================= */
+
+
+/* =========================================================
+   01. PAGE HERO
+========================================================= */
+
+.register-hero {
+    position: relative;
+    overflow: hidden;
+    padding: 75px 0 85px;
+    background:
+        radial-gradient(
+            circle at 85% 20%,
+            rgba(99, 91, 255, 0.14),
+            transparent 32%
+        ),
+        radial-gradient(
+            circle at 10% 80%,
+            rgba(124, 58, 237, 0.08),
+            transparent 28%
+        ),
+        linear-gradient(
+            180deg,
+            #ffffff 0%,
+            #f7f8fc 100%
+        );
+}
+
+.register-hero::before {
+    content: "";
+    position: absolute;
+    width: 420px;
+    height: 420px;
+    top: -240px;
+    right: -130px;
+    border-radius: 50%;
+    border: 1px solid rgba(99, 91, 255, 0.08);
+    box-shadow:
+        0 0 0 50px rgba(99, 91, 255, 0.025),
+        0 0 0 100px rgba(99, 91, 255, 0.018);
+    pointer-events: none;
+}
+
+.register-hero::after {
+    content: "";
+    position: absolute;
+    width: 180px;
+    height: 180px;
+    left: -80px;
+    bottom: -100px;
+    border-radius: 50%;
+    background: rgba(99, 91, 255, 0.05);
+    pointer-events: none;
+}
+
+.register-hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 850px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.register-hero .back-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 25px;
+    color: var(--muted);
+    font-size: 0.78rem;
+    font-weight: 700;
+    transition:
+        color 0.25s ease,
+        gap 0.25s ease;
+}
+
+.register-hero .back-link:hover {
+    gap: 11px;
+    color: var(--primary);
+}
+
+.register-hero .section-badge {
+    margin-bottom: 18px;
+}
+
+.register-hero h1 {
+    margin: 0 0 18px;
+    color: var(--heading);
+    font-size: clamp(2.7rem, 5vw, 4.5rem);
+    line-height: 1.08;
+    letter-spacing: -0.045em;
+}
+
+.register-hero h1 span {
+    display: inline-block;
+    background: linear-gradient(
+        135deg,
+        var(--primary),
+        var(--secondary)
+    );
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.register-hero p {
+    max-width: 650px;
+    margin: 0 auto;
+    color: var(--muted);
+    font-size: 0.96rem;
+    line-height: 1.8;
+}
+
+
+/* =========================================================
+   02. REGISTRATION SECTION
+========================================================= */
+
+.registration-section {
+    position: relative;
+    padding: 90px 0 100px;
+    background: #f8fafc;
+}
+
+.registration-layout {
+    display: grid;
+    grid-template-columns: 360px minmax(0, 1fr);
+    align-items: start;
+    gap: 30px;
+}
+
+
+/* =========================================================
+   03. EVENT SUMMARY CARD
+========================================================= */
+
+.event-summary {
+    position: sticky;
+    top: 105px;
+    overflow: hidden;
+    border: 1px solid var(--border-light);
+    border-radius: 24px;
+    background: var(--white);
+    box-shadow: var(--shadow-md);
+}
+
+.summary-image {
+    position: relative;
+    height: 225px;
+    overflow: hidden;
+    background: var(--surface-soft);
+}
+
+.summary-image::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background:
+        linear-gradient(
+            180deg,
+            rgba(15, 23, 42, 0.03) 30%,
+            rgba(15, 23, 42, 0.28) 100%
+        );
+    pointer-events: none;
+}
+
+.summary-image img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    transition: transform 0.7s ease;
+}
+
+.event-summary:hover .summary-image img {
+    transform: scale(1.05);
+}
+
+.summary-category {
+    position: absolute;
+    z-index: 2;
+    top: 16px;
+    left: 16px;
+    padding: 7px 12px;
+    border: 1px solid rgba(255, 255, 255, 0.65);
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.92);
+    color: var(--primary);
+    font-size: 0.66rem;
+    font-weight: 800;
+    backdrop-filter: blur(12px);
+}
+
+.summary-content {
+    padding: 27px;
+}
+
+.summary-label {
+    display: block;
+    margin-bottom: 7px;
+    color: var(--muted-light);
+    font-size: 0.68rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.07em;
+}
+
+.summary-content h2 {
+    margin: 0 0 12px;
+    color: var(--heading);
+    font-family: "Poppins", sans-serif;
+    font-size: 1.38rem;
+    line-height: 1.35;
+    letter-spacing: -0.02em;
+}
+
+.summary-description {
+    margin: 0 0 25px;
+    color: var(--muted);
+    font-size: 0.78rem;
+    line-height: 1.75;
+}
+
+
+/* =========================================================
+   04. SUMMARY DETAILS
+========================================================= */
+
+.summary-details {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    padding-top: 22px;
+    border-top: 1px solid var(--border-light);
+}
+
+.summary-item {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+}
+
+.summary-icon {
+    width: 38px;
+    height: 38px;
+    flex: 0 0 38px;
+    display: grid;
+    place-items: center;
+    border-radius: 11px;
+    background: rgba(99, 91, 255, 0.08);
+    color: var(--primary);
+    font-size: 0.82rem;
+}
+
+.summary-item div {
+    min-width: 0;
+}
+
+.summary-item small {
+    display: block;
+    margin-bottom: 3px;
+    color: var(--muted-light);
+    font-size: 0.64rem;
+    font-weight: 600;
+}
+
+.summary-item strong {
+    display: block;
+    overflow: hidden;
+    color: var(--heading);
+    font-size: 0.73rem;
+    font-weight: 700;
+    line-height: 1.4;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+
+/* =========================================================
+   05. SECURE REGISTRATION
+========================================================= */
+
+.registration-secure {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    margin-top: 24px;
+    padding: 13px;
+    border: 1px solid rgba(16, 185, 129, 0.14);
+    border-radius: 13px;
+    background: rgba(16, 185, 129, 0.055);
+}
+
+.registration-secure > i {
+    width: 32px;
+    height: 32px;
+    flex: 0 0 32px;
+    display: grid;
+    place-items: center;
+    border-radius: 9px;
+    background: rgba(16, 185, 129, 0.1);
+    color: #10b981;
+    font-size: 0.78rem;
+}
+
+.registration-secure strong {
+    display: block;
+    margin-bottom: 2px;
+    color: var(--heading);
+    font-size: 0.68rem;
+}
+
+.registration-secure span {
+    display: block;
+    color: var(--muted);
+    font-size: 0.61rem;
+}
+
+
+/* =========================================================
+   06. REGISTRATION FORM CARD
+========================================================= */
+
+.registration-card {
+    overflow: hidden;
+    border: 1px solid var(--border-light);
+    border-radius: 24px;
+    background: var(--white);
+    box-shadow: var(--shadow-md);
+}
+
+.registration-card-header {
+    position: relative;
+    padding: 32px 35px 28px;
+    border-bottom: 1px solid var(--border-light);
+    background:
+        radial-gradient(
+            circle at 95% 0%,
+            rgba(99, 91, 255, 0.07),
+            transparent 30%
+        ),
+        var(--white);
+}
+
+.form-step {
+    display: inline-flex;
+    align-items: center;
+    margin-bottom: 10px;
+    padding: 5px 9px;
+    border-radius: 7px;
+    background: rgba(99, 91, 255, 0.08);
+    color: var(--primary);
+    font-size: 0.62rem;
+    font-weight: 800;
+}
+
+.registration-card-header h2 {
+    margin: 0 0 7px;
+    color: var(--heading);
+    font-family: "Poppins", sans-serif;
+    font-size: 1.45rem;
+    letter-spacing: -0.02em;
+}
+
+.registration-card-header p {
+    margin: 0;
+    color: var(--muted);
+    font-size: 0.77rem;
+    line-height: 1.7;
+}
+
+
+/* =========================================================
+   07. FORM
+========================================================= */
+
+.event-registration-form {
+    padding: 0 35px 35px;
+}
+
+.form-section {
+    padding: 30px 0;
+    border-bottom: 1px solid var(--border-light);
+}
+
+.form-section-title {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    margin-bottom: 24px;
+}
+
+.form-section-title > span {
+    width: 40px;
+    height: 40px;
+    flex: 0 0 40px;
+    display: grid;
+    place-items: center;
+    border-radius: 12px;
+    background: rgba(99, 91, 255, 0.08);
+    color: var(--primary);
+    font-size: 0.85rem;
+}
+
+.form-section-title h3 {
+    margin: 0 0 3px;
+    color: var(--heading);
+    font-size: 0.92rem;
+    font-weight: 800;
+}
+
+.form-section-title p {
+    margin: 0;
+    color: var(--muted-light);
+    font-size: 0.68rem;
+}
+
+
+/* =========================================================
+   08. FORM GRID
+========================================================= */
+
+.form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 21px 18px;
+}
+
+.form-group {
+    min-width: 0;
+}
+
+.form-group.full-width {
+    grid-column: 1 / -1;
+}
+
+.form-group label {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    margin-bottom: 8px;
+    color: var(--heading);
+    font-size: 0.72rem;
+    font-weight: 700;
+}
+
+.form-group label > span {
+    color: #ef4444;
+}
+
+.form-group label small {
+    margin-left: auto;
+    color: var(--muted-light);
+    font-size: 0.61rem;
+    font-weight: 500;
+}
+
+
+/* =========================================================
+   09. INPUT WRAPPER
+========================================================= */
+
+.input-wrapper,
+.textarea-wrapper {
+    position: relative;
+}
+
+.input-wrapper > i,
+.textarea-wrapper > i {
+    position: absolute;
+    z-index: 2;
+    top: 50%;
+    left: 15px;
+    color: var(--muted-light);
+    font-size: 0.76rem;
+    transform: translateY(-50%);
+    pointer-events: none;
+    transition: color 0.25s ease;
+}
+
+.input-wrapper input,
+.input-wrapper select,
+.textarea-wrapper textarea {
+    width: 100%;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    outline: none;
+    background: var(--surface-soft);
+    color: var(--heading);
+    font-family: inherit;
+    font-size: 0.76rem;
+    transition:
+        border-color 0.25s ease,
+        background 0.25s ease,
+        box-shadow 0.25s ease;
+}
+
+.input-wrapper input,
+.input-wrapper select {
+    height: 49px;
+    padding: 0 15px 0 43px;
+}
+
+.input-wrapper input::placeholder,
+.textarea-wrapper textarea::placeholder {
+    color: var(--muted-light);
+}
+
+.input-wrapper input:hover,
+.input-wrapper select:hover,
+.textarea-wrapper textarea:hover {
+    border-color: rgba(99, 91, 255, 0.28);
+}
+
+.input-wrapper input:focus,
+.input-wrapper select:focus,
+.textarea-wrapper textarea:focus {
+    border-color: var(--primary);
+    background: var(--white);
+    box-shadow: 0 0 0 4px rgba(99, 91, 255, 0.08);
+}
+
+.input-wrapper:focus-within > i,
+.textarea-wrapper:focus-within > i {
+    color: var(--primary);
+}
+
+
+/* =========================================================
+   10. SELECT
+========================================================= */
+
+.select-wrapper::after {
+    content: "\f107";
+    position: absolute;
+    z-index: 2;
+    top: 50%;
+    right: 16px;
+    color: var(--muted-light);
+    font-family: "Font Awesome 6 Free";
+    font-size: 0.7rem;
+    font-weight: 900;
+    transform: translateY(-50%);
+    pointer-events: none;
+}
+
+.input-wrapper select {
+    appearance: none;
+    -webkit-appearance: none;
+    padding-right: 40px;
+    cursor: pointer;
+}
+
+
+/* =========================================================
+   11. TEXTAREA
+========================================================= */
+
+.textarea-wrapper textarea {
+    min-height: 125px;
+    padding: 15px 16px 15px 43px;
+    resize: vertical;
+    line-height: 1.7;
+}
+
+.textarea-wrapper > i {
+    top: 18px;
+    transform: none;
+}
+
+
+/* =========================================================
+   12. TERMS & CONDITIONS
+========================================================= */
+
+.terms-box {
+    margin-top: 27px;
+    padding: 16px;
+    border: 1px solid var(--border-light);
+    border-radius: 13px;
+    background: var(--surface-soft);
+}
+
+.checkbox-label {
+    position: relative;
+    display: flex;
+    align-items: flex-start;
+    gap: 11px;
+    cursor: pointer;
+}
+
+.checkbox-label input {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    opacity: 0;
+}
+
+.custom-checkbox {
+    position: relative;
+    width: 19px;
+    height: 19px;
+    flex: 0 0 19px;
+    margin-top: 1px;
+    border: 1.5px solid var(--border);
+    border-radius: 5px;
+    background: var(--white);
+    transition:
+        background 0.25s ease,
+        border-color 0.25s ease,
+        box-shadow 0.25s ease;
+}
+
+.checkbox-label input:checked + .custom-checkbox {
+    border-color: var(--primary);
+    background: var(--primary);
+    box-shadow: 0 4px 10px rgba(99, 91, 255, 0.2);
+}
+
+.checkbox-label input:checked + .custom-checkbox::after {
+    content: "\f00c";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    color: var(--white);
+    font-family: "Font Awesome 6 Free";
+    font-size: 0.62rem;
+    font-weight: 900;
+    transform: translate(-50%, -50%);
+}
+
+.checkbox-label input:focus-visible + .custom-checkbox {
+    box-shadow: 0 0 0 4px rgba(99, 91, 255, 0.1);
+}
+
+.checkbox-text {
+    color: var(--muted);
+    font-size: 0.68rem;
+    line-height: 1.65;
+}
+
+.checkbox-text a {
+    color: var(--primary);
+    font-weight: 700;
+}
+
+.checkbox-text a:hover {
+    text-decoration: underline;
+}
+
+
+/* =========================================================
+   13. FORM ACTIONS
+========================================================= */
+
+.form-actions {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    padding-top: 27px;
+}
+
+.form-actions .btn {
+    min-height: 48px;
+}
+
+.register-submit {
+    min-width: 205px;
+}
+
+.register-submit i {
+    margin-left: 7px;
+    transition: transform 0.25s ease;
+}
+
+.register-submit:hover i {
+    transform: translateX(4px);
+}
+
+
+/* =========================================================
+   14. SUCCESS MESSAGE
+========================================================= */
+
+.registration-success {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-top: 20px;
+    padding: 16px;
+    border: 1px solid rgba(16, 185, 129, 0.2);
+    border-radius: 14px;
+    background: rgba(16, 185, 129, 0.06);
+    animation: successShow 0.4s ease;
+}
+
+.success-icon {
+    width: 42px;
+    height: 42px;
+    flex: 0 0 42px;
+    display: grid;
+    place-items: center;
+    border-radius: 12px;
+    background: #10b981;
+    color: #ffffff;
+    font-size: 0.85rem;
+}
+
+.registration-success h3 {
+    margin: 0 0 3px;
+    color: var(--heading);
+    font-size: 0.78rem;
+}
+
+.registration-success p {
+    margin: 0;
+    color: var(--muted);
+    font-size: 0.66rem;
+}
+
+@keyframes successShow {
+    from {
+        opacity: 0;
+        transform: translateY(8px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+/* =========================================================
+   15. HELP SECTION
+========================================================= */
+
+.registration-help {
+    padding: 0 0 100px;
+    background: #f8fafc;
+}
+
+.help-card {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+    padding: 28px 30px;
+    border: 1px solid rgba(99, 91, 255, 0.12);
+    border-radius: 22px;
+    background:
+        radial-gradient(
+            circle at 90% 20%,
+            rgba(99, 91, 255, 0.09),
+            transparent 30%
+        ),
+        var(--white);
+    box-shadow: var(--shadow-sm);
+}
+
+.help-icon {
+    width: 56px;
+    height: 56px;
+    flex: 0 0 56px;
+    display: grid;
+    place-items: center;
+    border-radius: 17px;
+    background: rgba(99, 91, 255, 0.09);
+    color: var(--primary);
+    font-size: 1.2rem;
+}
+
+.help-content {
+    flex: 1;
+}
+
+.help-content h2 {
+    margin: 0 0 5px;
+    color: var(--heading);
+    font-family: "Poppins", sans-serif;
+    font-size: 1.05rem;
+}
+
+.help-content p {
+    max-width: 600px;
+    margin: 0;
+    color: var(--muted);
+    font-size: 0.73rem;
+    line-height: 1.7;
+}
+
+
+/* =========================================================
+   16. BUTTON ENHANCEMENTS
+========================================================= */
+
+.registration-card .btn,
+.help-card .btn {
+    transition:
+        transform 0.25s ease,
+        box-shadow 0.25s ease,
+        background 0.25s ease,
+        border-color 0.25s ease;
+}
+
+.registration-card .btn:hover,
+.help-card .btn:hover {
+    transform: translateY(-2px);
+}
+
+
+/* =========================================================
+   17. VALIDATION STATES
+========================================================= */
+
+.input-wrapper input:invalid:not(:placeholder-shown),
+.input-wrapper select:invalid:not(:focus) {
+    border-color: rgba(239, 68, 68, 0.4);
+}
+
+.input-wrapper input:valid:not(:placeholder-shown) {
+    border-color: rgba(16, 185, 129, 0.35);
+}
+
+
+/* =========================================================
+   18. TABLET — 1100px
+========================================================= */
+
+@media (max-width: 1100px) {
+
+    .registration-layout {
+        grid-template-columns: 310px minmax(0, 1fr);
+        gap: 24px;
+    }
+
+    .summary-content {
+        padding: 23px;
+    }
+
+    .registration-card-header {
+        padding: 28px 28px 25px;
+    }
+
+    .event-registration-form {
+        padding: 0 28px 30px;
+    }
+
+    .form-section {
+        padding: 27px 0;
+    }
+
+}
+
+
+/* =========================================================
+   19. TABLET — 900px
+========================================================= */
+
+@media (max-width: 900px) {
+
+    .register-hero {
+        padding: 65px 0 75px;
+    }
+
+    .registration-section {
+        padding: 70px 0 85px;
+    }
+
+    .registration-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .event-summary {
+        position: relative;
+        top: auto;
+        display: grid;
+        grid-template-columns: 280px 1fr;
+    }
+
+    .summary-image {
+        height: 100%;
+        min-height: 260px;
+    }
+
+    .summary-content {
+        padding: 25px;
+    }
+
+    .registration-help {
+        padding-bottom: 80px;
+    }
+
+}
+
+
+/* =========================================================
+   20. MOBILE — 700px
+========================================================= */
+
+@media (max-width: 700px) {
+
+    .register-hero {
+        padding: 55px 0 65px;
+    }
+
+    .register-hero h1 {
+        font-size: 2.7rem;
+    }
+
+    .register-hero p {
+        padding: 0 10px;
+        font-size: 0.86rem;
+    }
+
+    .registration-section {
+        padding: 55px 0 70px;
+    }
+
+    .event-summary {
+        display: block;
+    }
+
+    .summary-image {
+        height: 220px;
+        min-height: 0;
+    }
+
+    .registration-card {
+        border-radius: 20px;
+    }
+
+    .registration-card-header {
+        padding: 25px 22px 23px;
+    }
+
+    .event-registration-form {
+        padding: 0 22px 25px;
+    }
+
+    .form-grid {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .form-group.full-width {
+        grid-column: auto;
+    }
+
+    .form-section {
+        padding: 25px 0;
+    }
+
+    .form-section-title {
+        margin-bottom: 20px;
+    }
+
+    .form-actions {
+        flex-direction: column-reverse;
+        align-items: stretch;
+    }
+
+    .form-actions .btn {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .register-submit {
+        width: 100%;
+    }
+
+    .help-card {
+        flex-wrap: wrap;
+        padding: 24px;
+    }
+
+    .help-content {
+        flex: 1 1 calc(100% - 80px);
+    }
+
+    .help-card > .btn {
+        width: 100%;
+        justify-content: center;
+    }
+
+}
+
+
+/* =========================================================
+   21. MOBILE — 480px
+========================================================= */
+
+@media (max-width: 480px) {
+
+    .register-hero {
+        padding: 48px 0 58px;
+    }
+
+    .register-hero .back-link {
+        margin-bottom: 20px;
+        font-size: 0.7rem;
+    }
+
+    .register-hero h1 {
+        font-size: 2.25rem;
+        letter-spacing: -0.035em;
+    }
+
+    .register-hero p {
+        font-size: 0.8rem;
+        line-height: 1.7;
+    }
+
+    .registration-section {
+        padding: 45px 0 60px;
+    }
+
+    .summary-image {
+        height: 195px;
+    }
+
+    .summary-content {
+        padding: 21px;
+    }
+
+    .summary-content h2 {
+        font-size: 1.2rem;
+    }
+
+    .summary-description {
+        font-size: 0.73rem;
+    }
+
+    .summary-details {
+        gap: 14px;
+    }
+
+    .summary-item {
+        gap: 10px;
+    }
+
+    .summary-icon {
+        width: 35px;
+        height: 35px;
+        flex-basis: 35px;
+    }
+
+    .summary-item strong {
+        font-size: 0.68rem;
+    }
+
+    .registration-card-header {
+        padding: 22px 18px;
+    }
+
+    .registration-card-header h2 {
+        font-size: 1.2rem;
+    }
+
+    .registration-card-header p {
+        font-size: 0.7rem;
+    }
+
+    .event-registration-form {
+        padding: 0 18px 22px;
+    }
+
+    .form-section {
+        padding: 22px 0;
+    }
+
+    .form-section-title {
+        gap: 10px;
+    }
+
+    .form-section-title > span {
+        width: 36px;
+        height: 36px;
+        flex-basis: 36px;
+        border-radius: 10px;
+    }
+
+    .form-section-title h3 {
+        font-size: 0.82rem;
+    }
+
+    .form-section-title p {
+        font-size: 0.62rem;
+    }
+
+    .form-group label {
+        font-size: 0.68rem;
+    }
+
+    .input-wrapper input,
+    .input-wrapper select {
+        height: 46px;
+        font-size: 0.7rem;
+    }
+
+    .textarea-wrapper textarea {
+        min-height: 110px;
+        font-size: 0.7rem;
+    }
+
+    .terms-box {
+        padding: 13px;
+    }
+
+    .checkbox-text {
+        font-size: 0.62rem;
+    }
+
+    .help-card {
+        gap: 15px;
+        padding: 20px;
+        border-radius: 18px;
+    }
+
+    .help-icon {
+        width: 46px;
+        height: 46px;
+        flex-basis: 46px;
+        border-radius: 13px;
+    }
+
+    .help-content {
+        flex-basis: calc(100% - 61px);
+    }
+
+    .help-content h2 {
+        font-size: 0.9rem;
+    }
+
+    .help-content p {
+        font-size: 0.65rem;
+    }
+
+}
+
+
+/* =========================================================
+   22. VERY SMALL DEVICES — 360px
+========================================================= */
+
+@media (max-width: 360px) {
+
+    .register-hero h1 {
+        font-size: 2rem;
+    }
+
+    .summary-content {
+        padding: 18px;
+    }
+
+    .registration-card-header {
+        padding: 20px 15px;
+    }
+
+    .event-registration-form {
+        padding: 0 15px 20px;
+    }
+
+    .form-section-title > span {
+        width: 34px;
+        height: 34px;
+        flex-basis: 34px;
+    }
+
+    .registration-secure {
+        align-items: flex-start;
+    }
+
+}
+
+
+/* =========================================================
+   23. REDUCED MOTION
+========================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .register-hero .back-link,
+    .summary-image img,
+    .input-wrapper input,
+    .input-wrapper select,
+    .textarea-wrapper textarea,
+    .registration-card .btn,
+    .help-card .btn,
+    .register-submit i {
+        transition: none;
+    }
+
+    .registration-success {
+        animation: none;
+    }
+
+}
+
+
+/* =========================================================
+   END EVENT REGISTER CSS
+========================================================= */

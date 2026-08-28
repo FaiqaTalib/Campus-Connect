@@ -1,0 +1,432 @@
+
+/* =========================================================
+   CAMPUSCONNECT
+   404 PAGE
+   Premium • Modern • Responsive
+========================================================= */
+
+
+/* =========================================================
+   01. ERROR PAGE
+========================================================= */
+
+.error-page {
+    position: relative;
+    min-height: 650px;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+    padding: 90px 0 110px;
+    background:
+        radial-gradient(
+            circle at 15% 25%,
+            rgba(99, 91, 255, 0.10),
+            transparent 30%
+        ),
+        radial-gradient(
+            circle at 85% 75%,
+            rgba(124, 58, 237, 0.08),
+            transparent 28%
+        ),
+        linear-gradient(
+            180deg,
+            #ffffff 0%,
+            #f7f8fc 100%
+        );
+}
+
+
+/* Decorative circles */
+
+.error-page::before {
+    content: "";
+    position: absolute;
+    width: 450px;
+    height: 450px;
+    top: -240px;
+    right: -120px;
+    border: 1px solid rgba(99, 91, 255, 0.08);
+    border-radius: 50%;
+}
+
+.error-page::after {
+    content: "";
+    position: absolute;
+    width: 320px;
+    height: 320px;
+    bottom: -190px;
+    left: -110px;
+    border: 1px solid rgba(99, 91, 255, 0.07);
+    border-radius: 50%;
+}
+
+
+/* =========================================================
+   02. ERROR CONTENT
+========================================================= */
+
+.error-content {
+    position: relative;
+    z-index: 2;
+    max-width: 760px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+
+/* =========================================================
+   03. ERROR ICON
+========================================================= */
+
+.error-icon {
+    width: 62px;
+    height: 62px;
+    display: grid;
+    place-items: center;
+    margin: 0 auto 20px;
+    border: 1px solid rgba(99, 91, 255, 0.13);
+    border-radius: 18px;
+    background: rgba(99, 91, 255, 0.07);
+    color: var(--primary);
+    font-size: 1.35rem;
+    box-shadow: var(--shadow-xs);
+    animation: compassFloat 3s ease-in-out infinite;
+}
+
+@keyframes compassFloat {
+
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-7px);
+    }
+}
+
+
+/* =========================================================
+   04. 404 NUMBER
+========================================================= */
+
+.error-number {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 20px;
+    color: var(--heading);
+    font-family: "Poppins", sans-serif;
+    font-size: clamp(6rem, 16vw, 11rem);
+    font-weight: 800;
+    line-height: 0.85;
+    letter-spacing: -0.08em;
+    user-select: none;
+}
+
+.error-number > span {
+    background: linear-gradient(
+        135deg,
+        var(--primary),
+        var(--secondary)
+    );
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+
+/* =========================================================
+   05. ZERO
+========================================================= */
+
+.error-zero {
+    width: clamp(105px, 14vw, 155px);
+    height: clamp(105px, 14vw, 155px);
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    background:
+        linear-gradient(
+            135deg,
+            var(--primary),
+            var(--secondary)
+        );
+    color: #ffffff;
+    box-shadow:
+        0 20px 55px rgba(99, 91, 255, 0.25),
+        inset 0 0 0 12px rgba(255, 255, 255, 0.12);
+    animation: zeroPulse 3s ease-in-out infinite;
+}
+
+.error-zero i {
+    font-size: clamp(2.1rem, 5vw, 4rem);
+    color: #ffffff;
+}
+
+@keyframes zeroPulse {
+
+    0%,
+    100% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.035);
+    }
+}
+
+
+/* =========================================================
+   06. BADGE
+========================================================= */
+
+.error-content .section-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 18px;
+}
+
+
+/* =========================================================
+   07. HEADING
+========================================================= */
+
+.error-content h1 {
+    margin: 0 0 16px;
+    color: var(--heading);
+    font-size: clamp(2rem, 4vw, 3.2rem);
+    line-height: 1.15;
+    letter-spacing: -0.04em;
+}
+
+.error-content h1 span {
+    background: linear-gradient(
+        135deg,
+        var(--primary),
+        var(--secondary)
+    );
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+
+/* =========================================================
+   08. DESCRIPTION
+========================================================= */
+
+.error-content > p {
+    max-width: 600px;
+    margin: 0 auto;
+    color: var(--muted);
+    font-size: 0.9rem;
+    line-height: 1.85;
+}
+
+
+/* =========================================================
+   09. ACTION BUTTONS
+========================================================= */
+
+.error-actions {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 30px;
+}
+
+.error-actions .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    min-width: 165px;
+}
+
+
+/* =========================================================
+   10. QUICK LINKS
+========================================================= */
+
+.error-links {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 18px;
+    margin-top: 32px;
+}
+
+.error-links span {
+    color: var(--muted);
+    font-size: 0.7rem;
+    font-weight: 600;
+}
+
+.error-links a {
+    position: relative;
+    color: var(--heading);
+    font-size: 0.7rem;
+    font-weight: 600;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.error-links a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -4px;
+    width: 0;
+    height: 1px;
+    background: var(--primary);
+    transition: width 0.2s ease;
+}
+
+.error-links a:hover {
+    color: var(--primary);
+}
+
+.error-links a:hover::after {
+    width: 100%;
+}
+
+
+/* =========================================================
+   11. RESPONSIVE — 900px
+========================================================= */
+
+@media (max-width: 900px) {
+
+    .error-page {
+        min-height: 600px;
+        padding: 75px 0 90px;
+    }
+
+    .error-number {
+        font-size: clamp(5rem, 18vw, 8.5rem);
+    }
+
+}
+
+
+/* =========================================================
+   12. RESPONSIVE — 650px
+========================================================= */
+
+@media (max-width: 650px) {
+
+    .error-page {
+        min-height: 570px;
+        padding: 65px 0 75px;
+    }
+
+    .error-icon {
+        width: 54px;
+        height: 54px;
+        border-radius: 15px;
+        font-size: 1.1rem;
+    }
+
+    .error-number {
+        gap: 7px;
+        margin-bottom: 18px;
+        font-size: clamp(4.5rem, 22vw, 7rem);
+    }
+
+    .error-zero {
+        width: clamp(78px, 21vw, 115px);
+        height: clamp(78px, 21vw, 115px);
+    }
+
+    .error-zero i {
+        font-size: 2rem;
+    }
+
+    .error-content h1 {
+        font-size: 2rem;
+    }
+
+    .error-content > p {
+        padding: 0 12px;
+        font-size: 0.8rem;
+    }
+
+    .error-actions {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .error-actions .btn {
+        width: 100%;
+        max-width: 280px;
+    }
+
+}
+
+
+/* =========================================================
+   13. RESPONSIVE — 450px
+========================================================= */
+
+@media (max-width: 450px) {
+
+    .error-page {
+        padding: 55px 0 65px;
+    }
+
+    .error-number {
+        font-size: 4.2rem;
+    }
+
+    .error-zero {
+        width: 70px;
+        height: 70px;
+        box-shadow:
+            0 15px 35px rgba(99, 91, 255, 0.22),
+            inset 0 0 0 7px rgba(255, 255, 255, 0.12);
+    }
+
+    .error-zero i {
+        font-size: 1.5rem;
+    }
+
+    .error-content h1 {
+        font-size: 1.75rem;
+    }
+
+    .error-links {
+        gap: 13px;
+    }
+
+}
+
+
+/* =========================================================
+   14. REDUCED MOTION
+========================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .error-icon,
+    .error-zero {
+        animation: none;
+    }
+
+    .error-links a,
+    .error-links a::after {
+        transition: none;
+    }
+
+}
+
+
+/* =========================================================
+   END 404 CSS
+========================================================= */
+

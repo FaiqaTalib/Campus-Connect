@@ -1,0 +1,1232 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="CampusConnect student dashboard for managing events, registrations, organizations and community activities.">
+
+    <title>Dashboard | CampusConnect</title>
+
+
+    <!-- Google Fonts -->
+
+    <link rel="preconnect"
+        href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@500;600;700;800&display=swap"
+        rel="stylesheet">
+
+
+    <!-- Font Awesome -->
+
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+
+    <!-- Global CSS -->
+
+    <link rel="stylesheet"
+        href="../css/global.css">
+
+
+    <!-- Dashboard CSS -->
+
+    <link rel="stylesheet"
+        href="../css/dashboard.css">
+
+</head>
+
+
+<body class="dashboard-page">
+
+
+    <!-- =====================================================
+         DASHBOARD LAYOUT
+    ====================================================== -->
+
+    <div class="dashboard-layout">
+
+
+        <!-- =================================================
+             SIDEBAR
+        ================================================== -->
+
+        <aside class="dashboard-sidebar"
+            id="dashboardSidebar">
+
+
+            <!-- Sidebar Logo -->
+
+            <div class="sidebar-logo">
+
+                <a href="index.html"
+                    class="logo">
+
+                    <span class="logo-icon">
+
+                        <i class="fa-solid fa-graduation-cap"></i>
+
+                    </span>
+
+                    <span class="logo-text">
+
+                        Campus<span>Connect</span>
+
+                    </span>
+
+                </a>
+
+            </div>
+
+
+            <!-- User Mini Profile -->
+
+            <div class="sidebar-user">
+
+                <div class="sidebar-avatar">
+
+                    <span>
+                        AB
+                    </span>
+
+                </div>
+
+                <div>
+
+                    <strong>
+                        Ayesha Bilal
+                    </strong>
+
+                    <span>
+                        Student Account
+                    </span>
+
+                </div>
+
+            </div>
+
+
+            <!-- Sidebar Navigation -->
+
+            <nav class="dashboard-nav">
+
+
+                <span class="nav-label">
+                    MAIN MENU
+                </span>
+
+
+                <a href="dashboard.html"
+                    class="dashboard-nav-link active">
+
+                    <i class="fa-solid fa-grid-2"></i>
+
+                    <span>
+                        Dashboard
+                    </span>
+
+                </a>
+
+
+                <a href="events.html"
+                    class="dashboard-nav-link">
+
+                    <i class="fa-regular fa-calendar"></i>
+
+                    <span>
+                        Browse Events
+                    </span>
+
+                </a>
+
+
+                <a href="event-register.html"
+                    class="dashboard-nav-link">
+
+                    <i class="fa-solid fa-ticket"></i>
+
+                    <span>
+                        My Registrations
+                    </span>
+
+                    <span class="nav-count">
+                        3
+                    </span>
+
+                </a>
+
+
+                <a href="organizations.html"
+                    class="dashboard-nav-link">
+
+                    <i class="fa-solid fa-building-columns"></i>
+
+                    <span>
+                        Organizations
+                    </span>
+
+                </a>
+
+
+                <a href="community.html"
+                    class="dashboard-nav-link">
+
+                    <i class="fa-solid fa-users"></i>
+
+                    <span>
+                        Community
+                    </span>
+
+                </a>
+
+
+                <span class="nav-label nav-label-space">
+                    ACCOUNT
+                </span>
+
+
+                <a href="profile.html"
+                    class="dashboard-nav-link">
+
+                    <i class="fa-regular fa-user"></i>
+
+                    <span>
+                        My Profile
+                    </span>
+
+                </a>
+
+
+                <a href="feedback.html"
+                    class="dashboard-nav-link">
+
+                    <i class="fa-regular fa-message"></i>
+
+                    <span>
+                        Feedback
+                    </span>
+
+                </a>
+
+
+                <a href="settings.html"
+                    class="dashboard-nav-link">
+
+                    <i class="fa-solid fa-gear"></i>
+
+                    <span>
+                        Settings
+                    </span>
+
+                </a>
+
+            </nav>
+
+
+            <!-- Sidebar Bottom -->
+
+            <div class="sidebar-bottom">
+
+                <a href="index.html"
+                    class="sidebar-home">
+
+                    <i class="fa-solid fa-house"></i>
+
+                    Back to Website
+
+                </a>
+
+
+                <button
+                    type="button"
+                    class="sidebar-logout"
+                    id="logoutBtn">
+
+                    <i class="fa-solid fa-right-from-bracket"></i>
+
+                    Logout
+
+                </button>
+
+            </div>
+
+        </aside>
+
+
+
+        <!-- =================================================
+             MAIN CONTENT
+        ================================================== -->
+
+        <main class="dashboard-main">
+
+
+            <!-- =================================================
+                 TOPBAR
+            ================================================== -->
+
+            <header class="dashboard-topbar">
+
+
+                <button
+                    type="button"
+                    class="dashboard-menu-btn"
+                    id="dashboardMenuBtn"
+                    aria-label="Open dashboard menu">
+
+                    <i class="fa-solid fa-bars"></i>
+
+                </button>
+
+
+                <div class="topbar-title">
+
+                    <span>
+                        Student Portal
+                    </span>
+
+                    <h1>
+                        Dashboard
+                    </h1>
+
+                </div>
+
+
+                <div class="topbar-actions">
+
+
+                    <!-- Search -->
+
+                    <button
+                        type="button"
+                        class="topbar-icon-btn"
+                        aria-label="Search">
+
+                        <i class="fa-solid fa-magnifying-glass"></i>
+
+                    </button>
+
+
+                    <!-- Notification -->
+
+                    <button
+                        type="button"
+                        class="topbar-icon-btn notification-btn"
+                        aria-label="Notifications">
+
+                        <i class="fa-regular fa-bell"></i>
+
+                        <span class="notification-dot"></span>
+
+                    </button>
+
+
+                    <!-- Profile -->
+
+                    <a href="profile.html"
+                        class="topbar-profile">
+
+                        <span class="topbar-avatar">
+                            AB
+                        </span>
+
+                        <span class="topbar-profile-info">
+
+                            <strong>
+                                Ayesha Bilal
+                            </strong>
+
+                            <small>
+                                Student
+                            </small>
+
+                        </span>
+
+                        <i class="fa-solid fa-chevron-down"></i>
+
+                    </a>
+
+                </div>
+
+            </header>
+
+
+
+            <!-- =================================================
+                 DASHBOARD CONTENT
+            ================================================== -->
+
+            <div class="dashboard-content">
+
+
+                <!-- =================================================
+                     WELCOME BANNER
+                ================================================== -->
+
+                <section class="dashboard-welcome">
+
+
+                    <div class="welcome-content">
+
+                        <span class="welcome-badge">
+
+                            <i class="fa-solid fa-sparkles"></i>
+
+                            Welcome Back
+
+                        </span>
+
+
+                        <h2>
+                            Hello, Ayesha! 👋
+                        </h2>
+
+
+                        <p>
+                            Discover exciting events, connect with
+                            communities and stay involved on campus.
+                        </p>
+
+
+                        <div class="welcome-actions">
+
+                            <a href="events.html"
+                                class="btn btn-light">
+
+                                <i class="fa-solid fa-calendar-days"></i>
+
+                                Explore Events
+
+                            </a>
+
+
+                            <a href="community.html"
+                                class="welcome-text-link">
+
+                                Join Community
+
+                                <i class="fa-solid fa-arrow-right"></i>
+
+                            </a>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="welcome-visual">
+
+                        <div class="welcome-circle circle-one"></div>
+
+                        <div class="welcome-circle circle-two"></div>
+
+                        <div class="welcome-calendar">
+
+                            <div class="calendar-top">
+
+                                <span>
+                                    SEP
+                                </span>
+
+                                <strong>
+                                    2026
+                                </strong>
+
+                            </div>
+
+                            <div class="calendar-day">
+                                24
+                            </div>
+
+                            <small>
+                                Upcoming Event
+                            </small>
+
+                        </div>
+
+                    </div>
+
+                </section>
+
+
+
+                <!-- =================================================
+                     STATISTICS
+                ================================================== -->
+
+                <section class="dashboard-stat-grid">
+
+
+                    <article class="dashboard-overview-card">
+
+                        <div class="overview-icon purple">
+
+                            <i class="fa-solid fa-ticket"></i>
+
+                        </div>
+
+                        <div class="overview-content">
+
+                            <span>
+                                Registered Events
+                            </span>
+
+                            <strong>
+                                12
+                            </strong>
+
+                            <small class="positive">
+
+                                <i class="fa-solid fa-arrow-up"></i>
+
+                                3 this month
+
+                            </small>
+
+                        </div>
+
+                    </article>
+
+
+                    <article class="dashboard-overview-card">
+
+                        <div class="overview-icon blue">
+
+                            <i class="fa-solid fa-calendar-check"></i>
+
+                        </div>
+
+                        <div class="overview-content">
+
+                            <span>
+                                Attended Events
+                            </span>
+
+                            <strong>
+                                8
+                            </strong>
+
+                            <small class="positive">
+
+                                <i class="fa-solid fa-arrow-up"></i>
+
+                                80% attendance
+
+                            </small>
+
+                        </div>
+
+                    </article>
+
+
+                    <article class="dashboard-overview-card">
+
+                        <div class="overview-icon green">
+
+                            <i class="fa-solid fa-users"></i>
+
+                        </div>
+
+                        <div class="overview-content">
+
+                            <span>
+                                Communities
+                            </span>
+
+                            <strong>
+                                5
+                            </strong>
+
+                            <small>
+                                Active communities
+                            </small>
+
+                        </div>
+
+                    </article>
+
+
+                    <article class="dashboard-overview-card">
+
+                        <div class="overview-icon orange">
+
+                            <i class="fa-solid fa-award"></i>
+
+                        </div>
+
+                        <div class="overview-content">
+
+                            <span>
+                                Achievements
+                            </span>
+
+                            <strong>
+                                7
+                            </strong>
+
+                            <small>
+                                Badges earned
+                            </small>
+
+                        </div>
+
+                    </article>
+
+                </section>
+
+
+
+                <!-- =================================================
+                     MAIN DASHBOARD GRID
+                ================================================== -->
+
+                <div class="dashboard-grid">
+
+
+                    <!-- =================================================
+                         UPCOMING EVENTS
+                    ================================================== -->
+
+                    <section class="dashboard-panel upcoming-panel">
+
+
+                        <div class="panel-header">
+
+                            <div>
+
+                                <span class="panel-label">
+                                    YOUR SCHEDULE
+                                </span>
+
+                                <h2>
+                                    Upcoming Events
+                                </h2>
+
+                            </div>
+
+
+                            <a href="events.html"
+                                class="panel-view-link">
+
+                                View All
+
+                                <i class="fa-solid fa-arrow-right"></i>
+
+                            </a>
+
+                        </div>
+
+
+                        <div class="event-list">
+
+
+                            <!-- Event 1 -->
+
+                            <article class="dashboard-event-card">
+
+
+                                <div class="event-date-box">
+
+                                    <span>
+                                        SEP
+                                    </span>
+
+                                    <strong>
+                                        24
+                                    </strong>
+
+                                </div>
+
+
+                                <div class="dashboard-event-info">
+
+                                    <span class="event-category">
+                                        Technology
+                                    </span>
+
+                                    <h3>
+                                        Campus Innovation Summit
+                                    </h3>
+
+                                    <p>
+
+                                        <i class="fa-regular fa-clock"></i>
+
+                                        10:00 AM
+
+                                        <span>•</span>
+
+                                        Main Auditorium
+
+                                    </p>
+
+                                </div>
+
+
+                                <span class="event-status-badge">
+                                    Registered
+                                </span>
+
+                            </article>
+
+
+
+                            <!-- Event 2 -->
+
+                            <article class="dashboard-event-card">
+
+
+                                <div class="event-date-box">
+
+                                    <span>
+                                        SEP
+                                    </span>
+
+                                    <strong>
+                                        28
+                                    </strong>
+
+                                </div>
+
+
+                                <div class="dashboard-event-info">
+
+                                    <span class="event-category">
+                                        Career
+                                    </span>
+
+                                    <h3>
+                                        Career Development Workshop
+                                    </h3>
+
+                                    <p>
+
+                                        <i class="fa-regular fa-clock"></i>
+
+                                        02:00 PM
+
+                                        <span>•</span>
+
+                                        Seminar Hall
+
+                                    </p>
+
+                                </div>
+
+
+                                <span class="event-status-badge">
+                                    Registered
+                                </span>
+
+                            </article>
+
+
+
+                            <!-- Event 3 -->
+
+                            <article class="dashboard-event-card">
+
+
+                                <div class="event-date-box">
+
+                                    <span>
+                                        OCT
+                                    </span>
+
+                                    <strong>
+                                        05
+                                    </strong>
+
+                                </div>
+
+
+                                <div class="dashboard-event-info">
+
+                                    <span class="event-category">
+                                        Sports
+                                    </span>
+
+                                    <h3>
+                                        Inter-University Sports Day
+                                    </h3>
+
+                                    <p>
+
+                                        <i class="fa-regular fa-clock"></i>
+
+                                        09:00 AM
+
+                                        <span>•</span>
+
+                                        Sports Ground
+
+                                    </p>
+
+                                </div>
+
+
+                                <span class="event-status-badge">
+                                    Registered
+                                </span>
+
+                            </article>
+
+                        </div>
+
+                    </section>
+
+
+
+                    <!-- =================================================
+                         ACTIVITY
+                    ================================================== -->
+
+                    <section class="dashboard-panel activity-panel">
+
+
+                        <div class="panel-header">
+
+                            <div>
+
+                                <span class="panel-label">
+                                    RECENT
+                                </span>
+
+                                <h2>
+                                    Activity
+                                </h2>
+
+                            </div>
+
+
+                            <button
+                                type="button"
+                                class="panel-more-btn"
+                                aria-label="More activity options">
+
+                                <i class="fa-solid fa-ellipsis"></i>
+
+                            </button>
+
+                        </div>
+
+
+                        <div class="activity-list">
+
+
+                            <div class="activity-item">
+
+                                <div class="activity-icon registered">
+
+                                    <i class="fa-solid fa-ticket"></i>
+
+                                </div>
+
+                                <div>
+
+                                    <p>
+                                        You registered for
+                                        <strong>
+                                            Campus Innovation Summit
+                                        </strong>
+                                    </p>
+
+                                    <span>
+                                        2 hours ago
+                                    </span>
+
+                                </div>
+
+                            </div>
+
+
+                            <div class="activity-item">
+
+                                <div class="activity-icon community">
+
+                                    <i class="fa-solid fa-users"></i>
+
+                                </div>
+
+                                <div>
+
+                                    <p>
+                                        You joined
+                                        <strong>
+                                            Tech & Innovation Club
+                                        </strong>
+                                    </p>
+
+                                    <span>
+                                        Yesterday
+                                    </span>
+
+                                </div>
+
+                            </div>
+
+
+                            <div class="activity-item">
+
+                                <div class="activity-icon achievement">
+
+                                    <i class="fa-solid fa-award"></i>
+
+                                </div>
+
+                                <div>
+
+                                    <p>
+                                        You earned a new
+                                        <strong>
+                                            Event Explorer
+                                        </strong>
+                                        badge
+                                    </p>
+
+                                    <span>
+                                        3 days ago
+                                    </span>
+
+                                </div>
+
+                            </div>
+
+
+                            <div class="activity-item">
+
+                                <div class="activity-icon attended">
+
+                                    <i class="fa-solid fa-check"></i>
+
+                                </div>
+
+                                <div>
+
+                                    <p>
+                                        You attended
+                                        <strong>
+                                            Design Thinking Workshop
+                                        </strong>
+                                    </p>
+
+                                    <span>
+                                        5 days ago
+                                    </span>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </section>
+
+                </div>
+
+
+
+                <!-- =================================================
+                     BOTTOM GRID
+                ================================================== -->
+
+                <div class="dashboard-bottom-grid">
+
+
+                    <!-- =================================================
+                         ORGANIZATIONS
+                    ================================================== -->
+
+                    <section class="dashboard-panel organizations-panel">
+
+
+                        <div class="panel-header">
+
+                            <div>
+
+                                <span class="panel-label">
+                                    YOUR NETWORK
+                                </span>
+
+                                <h2>
+                                    My Organizations
+                                </h2>
+
+                            </div>
+
+
+                            <a href="organizations.html"
+                                class="panel-view-link">
+
+                                Explore
+
+                                <i class="fa-solid fa-arrow-right"></i>
+
+                            </a>
+
+                        </div>
+
+
+                        <div class="organization-list">
+
+
+                            <a href="organizations.html"
+                                class="organization-item">
+
+                                <div class="organization-logo">
+                                    TC
+                                </div>
+
+                                <div>
+
+                                    <strong>
+                                        Tech & Innovation Club
+                                    </strong>
+
+                                    <span>
+                                        428 members
+                                    </span>
+
+                                </div>
+
+                                <i class="fa-solid fa-chevron-right"></i>
+
+                            </a>
+
+
+                            <a href="organizations.html"
+                                class="organization-item">
+
+                                <div class="organization-logo">
+                                    DS
+                                </div>
+
+                                <div>
+
+                                    <strong>
+                                        Design Society
+                                    </strong>
+
+                                    <span>
+                                        215 members
+                                    </span>
+
+                                </div>
+
+                                <i class="fa-solid fa-chevron-right"></i>
+
+                            </a>
+
+
+                            <a href="organizations.html"
+                                class="organization-item">
+
+                                <div class="organization-logo">
+                                    CS
+                                </div>
+
+                                <div>
+
+                                    <strong>
+                                        Computing Society
+                                    </strong>
+
+                                    <span>
+                                        690 members
+                                    </span>
+
+                                </div>
+
+                                <i class="fa-solid fa-chevron-right"></i>
+
+                            </a>
+
+                        </div>
+
+                    </section>
+
+
+
+                    <!-- =================================================
+                         QUICK ACTIONS
+                    ================================================== -->
+
+                    <section class="dashboard-panel quick-actions-panel">
+
+
+                        <div class="panel-header">
+
+                            <div>
+
+                                <span class="panel-label">
+                                    SHORTCUTS
+                                </span>
+
+                                <h2>
+                                    Quick Actions
+                                </h2>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="quick-actions-grid">
+
+
+                            <a href="events.html"
+                                class="quick-action">
+
+                                <span class="quick-action-icon purple">
+
+                                    <i class="fa-solid fa-magnifying-glass"></i>
+
+                                </span>
+
+                                <span>
+                                    Find Events
+                                </span>
+
+                                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+
+                            </a>
+
+
+                            <a href="community.html"
+                                class="quick-action">
+
+                                <span class="quick-action-icon blue">
+
+                                    <i class="fa-solid fa-user-group"></i>
+
+                                </span>
+
+                                <span>
+                                    Join Community
+                                </span>
+
+                                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+
+                            </a>
+
+
+                            <a href="profile.html"
+                                class="quick-action">
+
+                                <span class="quick-action-icon green">
+
+                                    <i class="fa-solid fa-user-pen"></i>
+
+                                </span>
+
+                                <span>
+                                    Edit Profile
+                                </span>
+
+                                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+
+                            </a>
+                             
+
+
+                            <a href="feedback.html"
+                                class="quick-action">
+
+                                <span class="quick-action-icon orange">
+
+                                    <i class="fa-regular fa-comment-dots"></i>
+
+                                </span>
+
+                                <span>
+                                    Give Feedback
+                                </span>
+
+                                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+
+                            </a>
+                            
+
+                        </div>
+
+                    </section>
+
+                </div>
+
+
+
+                <!-- =================================================
+                     FOOTER NOTE
+                ================================================== -->
+
+                <div class="dashboard-footer">
+
+                    <p>
+
+                        <i class="fa-solid fa-shield-halved"></i>
+
+                        Your CampusConnect account is secure.
+
+                    </p>
+
+                    <div>
+
+                        <a href="privacy.html">
+                            Privacy
+                        </a>
+
+                        <a href="terms.html">
+                            Terms
+                        </a>
+
+                        <span>
+                            © 2026 CampusConnect
+                        </span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </main>
+
+    </div>
+
+
+
+    <!-- =====================================================
+         OVERLAY
+    ====================================================== -->
+
+    <div class="dashboard-overlay"
+        id="dashboardOverlay">
+    </div>
+
+
+
+    <!-- =====================================================
+         JAVASCRIPT
+    ====================================================== -->
+
+    <script src="../js/global.js"></script>
+    <script src="../js/dashboard.js"></script>
+   
+
+</body>
+
+</html>
+
+

@@ -1,0 +1,1230 @@
+/* =========================================================
+   CAMPUSCONNECT
+   ABOUT PAGE
+   PREMIUM / MODERN / RESPONSIVE
+========================================================= */
+
+
+/* =========================================================
+   01. ABOUT HERO
+========================================================= */
+
+.about-hero {
+    position: relative;
+    min-height: 570px;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+    background:
+        radial-gradient(
+            circle at 80% 20%,
+            rgba(99, 91, 255, 0.14),
+            transparent 32%
+        ),
+        linear-gradient(
+            135deg,
+            #f8faff 0%,
+            #ffffff 55%,
+            #f5f3ff 100%
+        );
+}
+
+.about-hero::before {
+    content: "";
+    position: absolute;
+    width: 520px;
+    height: 520px;
+    right: -240px;
+    top: -180px;
+    border-radius: 50%;
+    border: 1px solid rgba(99, 91, 255, 0.12);
+    box-shadow:
+        0 0 0 70px rgba(99, 91, 255, 0.025),
+        0 0 0 140px rgba(99, 91, 255, 0.018);
+    animation: heroOrbit 12s linear infinite;
+}
+
+.about-hero::after {
+    content: "";
+    position: absolute;
+    width: 180px;
+    height: 180px;
+    left: -80px;
+    bottom: -80px;
+    border-radius: 50%;
+    background: rgba(124, 58, 237, 0.06);
+    filter: blur(5px);
+}
+
+.about-hero-glow {
+    position: absolute;
+    width: 260px;
+    height: 260px;
+    left: 42%;
+    top: 35%;
+    border-radius: 50%;
+    background: rgba(99, 91, 255, 0.06);
+    filter: blur(70px);
+}
+
+@keyframes heroOrbit {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+
+/* =========================================================
+   02. HERO CONTENT
+========================================================= */
+
+.about-hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 850px;
+    padding: 90px 0;
+    animation: aboutHeroIn 0.9s ease both;
+}
+
+@keyframes aboutHeroIn {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.about-eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    margin-bottom: 24px;
+    padding: 8px 13px;
+    border: 1px solid rgba(99, 91, 255, 0.15);
+    border-radius: 999px;
+    background: rgba(99, 91, 255, 0.07);
+    color: var(--primary);
+    font-size: 0.7rem;
+    font-weight: 800;
+    letter-spacing: 0.12em;
+}
+
+.about-eyebrow i {
+    font-size: 0.72rem;
+}
+
+.about-hero h1 {
+    max-width: 850px;
+    margin-bottom: 25px;
+    font-family: "Poppins", sans-serif;
+    font-size: clamp(3.2rem, 7vw, 6.3rem);
+    line-height: 0.98;
+    letter-spacing: -0.055em;
+}
+
+.about-hero h1 span {
+    display: block;
+    margin-top: 8px;
+    background: linear-gradient(
+        135deg,
+        var(--primary),
+        var(--secondary)
+    );
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.about-hero-content > p {
+    max-width: 680px;
+    margin-bottom: 32px;
+    color: var(--muted);
+    font-size: 1.05rem;
+    line-height: 1.85;
+}
+
+
+/* =========================================================
+   03. HERO ACTIONS
+========================================================= */
+
+.about-hero-actions {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.about-text-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    color: var(--heading);
+    font-size: 0.82rem;
+    font-weight: 800;
+    transition:
+        color 0.3s ease,
+        gap 0.3s ease;
+}
+
+.about-text-link:hover {
+    color: var(--primary);
+    gap: 13px;
+}
+
+
+/* =========================================================
+   04. STORY SECTION
+========================================================= */
+
+.story-section {
+    padding: 120px 0;
+    background: var(--white);
+}
+
+.story-grid {
+    display: grid;
+    grid-template-columns: 1fr 0.9fr;
+    align-items: center;
+    gap: 90px;
+}
+
+
+/* =========================================================
+   05. STORY VISUAL
+========================================================= */
+
+.story-visual {
+    position: relative;
+    min-height: 540px;
+}
+
+.story-image-main {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 84%;
+    height: 465px;
+    padding: 8px;
+    border-radius: 28px;
+    background: linear-gradient(
+        135deg,
+        rgba(99, 91, 255, 0.13),
+        rgba(124, 58, 237, 0.04)
+    );
+}
+
+.story-image-main img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    border-radius: 21px;
+    box-shadow: 0 25px 60px rgba(15, 23, 42, 0.13);
+    transition:
+        transform 0.6s ease,
+        filter 0.6s ease;
+}
+
+.story-visual:hover .story-image-main img {
+    transform: scale(1.025);
+    filter: saturate(1.08);
+}
+
+
+/* =========================================================
+   06. STORY NUMBER
+========================================================= */
+
+.story-number {
+    position: absolute;
+    top: 40px;
+    right: 0;
+    width: 115px;
+    height: 115px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding-left: 22px;
+    border-radius: 20px;
+    background: var(--heading);
+    color: var(--white);
+    box-shadow: 0 20px 45px rgba(15, 23, 42, 0.2);
+}
+
+.story-number strong {
+    font-family: "Poppins", sans-serif;
+    font-size: 2rem;
+    line-height: 1;
+}
+
+.story-number span {
+    margin-top: 7px;
+    color: rgba(255, 255, 255, 0.65);
+    font-size: 0.65rem;
+    font-weight: 700;
+    line-height: 1.3;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+}
+
+
+/* =========================================================
+   07. STORY FLOATING CARD
+========================================================= */
+
+.story-floating {
+    position: absolute;
+    right: 5px;
+    bottom: 5px;
+    width: 270px;
+    padding: 23px;
+    border: 1px solid rgba(255, 255, 255, 0.8);
+    border-radius: 18px;
+    background: rgba(255, 255, 255, 0.93);
+    box-shadow: 0 20px 50px rgba(15, 23, 42, 0.14);
+    backdrop-filter: blur(18px);
+    animation: floatingAbout 4s ease-in-out infinite;
+}
+
+.story-floating i {
+    margin-bottom: 12px;
+    color: var(--primary);
+    font-size: 1.2rem;
+}
+
+.story-floating p {
+    margin: 0;
+    color: var(--heading);
+    font-family: "Poppins", sans-serif;
+    font-size: 0.8rem;
+    font-weight: 600;
+    line-height: 1.6;
+}
+
+@keyframes floatingAbout {
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-7px);
+    }
+}
+
+
+/* =========================================================
+   08. STORY CONTENT
+========================================================= */
+
+.story-content {
+    max-width: 590px;
+}
+
+.section-label {
+    display: inline-block;
+    margin-bottom: 18px;
+    color: var(--primary);
+    font-size: 0.7rem;
+    font-weight: 800;
+    letter-spacing: 0.13em;
+}
+
+.story-content h2,
+.section-intro h2,
+.values-heading h2 {
+    margin-bottom: 23px;
+    font-family: "Poppins", sans-serif;
+    font-size: clamp(2.2rem, 4vw, 3.7rem);
+    line-height: 1.08;
+    letter-spacing: -0.04em;
+}
+
+.story-content h2 span,
+.section-intro h2 span,
+.values-heading h2 span {
+    display: block;
+    color: var(--primary);
+}
+
+.story-content p {
+    margin-bottom: 17px;
+    color: var(--muted);
+    font-size: 0.9rem;
+    line-height: 1.9;
+}
+
+.story-signature {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    margin-top: 30px;
+}
+
+.signature-line {
+    width: 45px;
+    height: 2px;
+    background: var(--primary);
+}
+
+.story-signature span {
+    color: var(--muted-light);
+    font-size: 0.68rem;
+    font-weight: 700;
+}
+
+
+/* =========================================================
+   09. STATS
+========================================================= */
+
+.about-stats {
+    padding: 45px 0;
+    background: #f8fafc;
+    border-top: 1px solid var(--border-light);
+    border-bottom: 1px solid var(--border-light);
+}
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+}
+
+.about-stat {
+    position: relative;
+    min-height: 125px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.about-stat:not(:last-child)::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    right: 0;
+    width: 1px;
+    height: 60px;
+    background: var(--border);
+    transform: translateY(-50%);
+}
+
+.stat-icon {
+    margin-bottom: 10px;
+    color: var(--primary);
+    font-size: 1rem;
+}
+
+.about-stat strong {
+    color: var(--heading);
+    font-family: "Poppins", sans-serif;
+    font-size: 2rem;
+    line-height: 1;
+}
+
+.about-stat > span:last-child {
+    margin-top: 8px;
+    color: var(--muted-light);
+    font-size: 0.68rem;
+    font-weight: 700;
+}
+
+
+/* =========================================================
+   10. MISSION SECTION
+========================================================= */
+
+.mission-section {
+    padding: 120px 0;
+    background: var(--white);
+}
+
+.section-intro {
+    max-width: 680px;
+    margin-bottom: 55px;
+}
+
+.section-intro > p {
+    max-width: 590px;
+    color: var(--muted);
+    font-size: 0.9rem;
+    line-height: 1.8;
+}
+
+.section-intro.center {
+    margin-right: auto;
+    margin-left: auto;
+    text-align: center;
+}
+
+.section-intro.center > p {
+    margin-right: auto;
+    margin-left: auto;
+}
+
+
+/* =========================================================
+   11. MISSION GRID
+========================================================= */
+
+.mission-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+}
+
+.mission-card {
+    position: relative;
+    min-height: 340px;
+    padding: 36px;
+    overflow: hidden;
+    border: 1px solid var(--border-light);
+    border-radius: 25px;
+    background: #fafbff;
+    transition:
+        transform 0.35s ease,
+        box-shadow 0.35s ease,
+        border-color 0.35s ease;
+}
+
+.mission-card::after {
+    content: "";
+    position: absolute;
+    width: 220px;
+    height: 220px;
+    right: -100px;
+    bottom: -120px;
+    border-radius: 50%;
+    background: rgba(99, 91, 255, 0.06);
+}
+
+.mission-card:hover {
+    transform: translateY(-8px);
+    border-color: rgba(99, 91, 255, 0.18);
+    box-shadow: 0 25px 60px rgba(15, 23, 42, 0.1);
+}
+
+.mission-card.mission-primary {
+    color: var(--white);
+    background:
+        linear-gradient(
+            135deg,
+            #4338ca,
+            #635bff 55%,
+            #7c3aed
+        );
+    border-color: transparent;
+}
+
+.mission-card.mission-primary::after {
+    background: rgba(255, 255, 255, 0.07);
+}
+
+.mission-card-top {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 45px;
+}
+
+.mission-icon {
+    width: 55px;
+    height: 55px;
+    display: grid;
+    place-items: center;
+    border-radius: 15px;
+    background: rgba(99, 91, 255, 0.09);
+    color: var(--primary);
+    font-size: 1.25rem;
+}
+
+.mission-primary .mission-icon {
+    color: var(--white);
+    background: rgba(255, 255, 255, 0.13);
+}
+
+.mission-number {
+    color: var(--muted-light);
+    font-family: "Poppins", sans-serif;
+    font-size: 0.72rem;
+    font-weight: 800;
+    letter-spacing: 0.1em;
+}
+
+.mission-primary .mission-number {
+    color: rgba(255, 255, 255, 0.55);
+}
+
+.mission-card h3 {
+    position: relative;
+    z-index: 2;
+    margin-bottom: 15px;
+    font-family: "Poppins", sans-serif;
+    font-size: 1.45rem;
+}
+
+.mission-card p {
+    position: relative;
+    z-index: 2;
+    max-width: 500px;
+    color: var(--muted);
+    font-size: 0.86rem;
+    line-height: 1.85;
+}
+
+.mission-primary p {
+    color: rgba(255, 255, 255, 0.75);
+}
+
+.mission-line {
+    position: absolute;
+    left: 36px;
+    bottom: 30px;
+    width: 50px;
+    height: 3px;
+    border-radius: 10px;
+    background: var(--primary);
+}
+
+.mission-primary .mission-line {
+    background: rgba(255, 255, 255, 0.7);
+}
+
+
+/* =========================================================
+   12. VALUES SECTION
+========================================================= */
+
+.values-section {
+    padding: 120px 0;
+    background:
+        linear-gradient(
+            180deg,
+            #f8fafc 0%,
+            #ffffff 100%
+        );
+}
+
+.values-heading {
+    display: flex;
+    align-items: end;
+    justify-content: space-between;
+    gap: 50px;
+    margin-bottom: 55px;
+}
+
+.values-heading > p {
+    max-width: 380px;
+    margin-bottom: 8px;
+    color: var(--muted);
+    font-size: 0.86rem;
+    line-height: 1.8;
+}
+
+
+/* =========================================================
+   13. VALUES GRID
+========================================================= */
+
+.values-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+}
+
+.value-card {
+    position: relative;
+    min-height: 300px;
+    padding: 30px 25px;
+    overflow: hidden;
+    border: 1px solid var(--border-light);
+    border-radius: 20px;
+    background: var(--white);
+    transition:
+        transform 0.35s ease,
+        box-shadow 0.35s ease;
+}
+
+.value-card:hover {
+    transform: translateY(-9px);
+    box-shadow: 0 25px 55px rgba(15, 23, 42, 0.1);
+}
+
+.value-number {
+    position: absolute;
+    top: 22px;
+    right: 22px;
+    color: rgba(15, 23, 42, 0.07);
+    font-family: "Poppins", sans-serif;
+    font-size: 2.3rem;
+    font-weight: 800;
+}
+
+.value-icon {
+    width: 52px;
+    height: 52px;
+    display: grid;
+    place-items: center;
+    margin-bottom: 55px;
+    border-radius: 14px;
+    background: rgba(99, 91, 255, 0.08);
+    color: var(--primary);
+    font-size: 1.15rem;
+    transition:
+        transform 0.3s ease,
+        background 0.3s ease;
+}
+
+.value-card:hover .value-icon {
+    transform: rotate(-5deg) scale(1.08);
+    background: rgba(99, 91, 255, 0.14);
+}
+
+.value-card h3 {
+    margin-bottom: 11px;
+    font-family: "Poppins", sans-serif;
+    font-size: 1rem;
+}
+
+.value-card p {
+    color: var(--muted);
+    font-size: 0.77rem;
+    line-height: 1.75;
+}
+
+
+/* =========================================================
+   14. JOURNEY SECTION
+========================================================= */
+
+.journey-section {
+    padding: 120px 0;
+    background: var(--white);
+}
+
+.journey {
+    position: relative;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.journey::before {
+    content: "";
+    position: absolute;
+    left: 31px;
+    top: 28px;
+    bottom: 28px;
+    width: 1px;
+    background: linear-gradient(
+        to bottom,
+        var(--primary),
+        rgba(99, 91, 255, 0.08)
+    );
+}
+
+.journey-item {
+    position: relative;
+    display: grid;
+    grid-template-columns: 64px 1fr;
+    gap: 30px;
+    align-items: start;
+    padding: 0 0 45px;
+}
+
+.journey-item:last-child {
+    padding-bottom: 0;
+}
+
+.journey-step {
+    position: relative;
+    z-index: 2;
+    width: 64px;
+    height: 64px;
+    display: grid;
+    place-items: center;
+    border: 6px solid var(--white);
+    border-radius: 50%;
+    background: var(--heading);
+    color: var(--white);
+    font-family: "Poppins", sans-serif;
+    font-size: 0.68rem;
+    font-weight: 800;
+    box-shadow: 0 8px 25px rgba(15, 23, 42, 0.12);
+    transition:
+        transform 0.3s ease,
+        background 0.3s ease;
+}
+
+.journey-item:hover .journey-step {
+    transform: scale(1.1);
+    background: var(--primary);
+}
+
+.journey-content {
+    padding: 8px 0;
+}
+
+.journey-content h3 {
+    margin-bottom: 8px;
+    font-family: "Poppins", sans-serif;
+    font-size: 1.15rem;
+}
+
+.journey-content p {
+    max-width: 580px;
+    color: var(--muted);
+    font-size: 0.82rem;
+    line-height: 1.8;
+}
+
+
+/* =========================================================
+   15. ABOUT CTA
+========================================================= */
+
+.about-cta {
+    position: relative;
+    padding: 105px 0;
+    overflow: hidden;
+    background:
+        linear-gradient(
+            135deg,
+            #312e81 0%,
+            #4f46e5 45%,
+            #7c3aed 100%
+        );
+}
+
+.about-cta::before {
+    content: "";
+    position: absolute;
+    width: 500px;
+    height: 500px;
+    left: -240px;
+    top: -250px;
+    border-radius: 50%;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    box-shadow:
+        0 0 0 70px rgba(255, 255, 255, 0.025),
+        0 0 0 140px rgba(255, 255, 255, 0.018);
+}
+
+.about-cta::after {
+    content: "";
+    position: absolute;
+    width: 300px;
+    height: 300px;
+    right: -150px;
+    bottom: -180px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.07);
+}
+
+.about-cta-inner {
+    position: relative;
+    z-index: 2;
+    max-width: 750px;
+    margin: auto;
+    text-align: center;
+}
+
+.cta-symbol {
+    width: 62px;
+    height: 62px;
+    display: grid;
+    place-items: center;
+    margin: 0 auto 22px;
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    border-radius: 18px;
+    background: rgba(255, 255, 255, 0.1);
+    color: var(--white);
+    font-size: 1.35rem;
+    backdrop-filter: blur(10px);
+    animation: ctaFloat 3.5s ease-in-out infinite;
+}
+
+@keyframes ctaFloat {
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-7px);
+    }
+}
+
+.about-cta-inner > span {
+    display: block;
+    margin-bottom: 18px;
+    color: rgba(255, 255, 255, 0.65);
+    font-size: 0.68rem;
+    font-weight: 800;
+    letter-spacing: 0.14em;
+}
+
+.about-cta h2 {
+    margin-bottom: 18px;
+    color: var(--white);
+    font-family: "Poppins", sans-serif;
+    font-size: clamp(2.3rem, 5vw, 4.2rem);
+    line-height: 1.08;
+    letter-spacing: -0.04em;
+}
+
+.about-cta h2 strong {
+    color: #ddd6fe;
+}
+
+.about-cta p {
+    max-width: 570px;
+    margin: 0 auto 30px;
+    color: rgba(255, 255, 255, 0.72);
+    font-size: 0.9rem;
+    line-height: 1.8;
+}
+
+.about-cta-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+}
+
+
+/* =========================================================
+   16. RESPONSIVE — 1100px
+========================================================= */
+
+@media (max-width: 1100px) {
+
+    .story-grid {
+        gap: 55px;
+    }
+
+    .values-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+
+/* =========================================================
+   17. RESPONSIVE — 900px
+========================================================= */
+
+@media (max-width: 900px) {
+
+    .about-hero {
+        min-height: auto;
+    }
+
+    .about-hero-content {
+        padding: 80px 0;
+    }
+
+    .about-hero h1 {
+        font-size: clamp(3rem, 9vw, 5rem);
+    }
+
+    .story-grid {
+        grid-template-columns: 1fr;
+        gap: 65px;
+    }
+
+    .story-content {
+        max-width: 700px;
+    }
+
+    .story-visual {
+        max-width: 650px;
+        width: 100%;
+    }
+
+    .mission-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .about-stat:nth-child(2)::after {
+        display: none;
+    }
+
+    .about-stat:nth-child(-n + 2) {
+        border-bottom: 1px solid var(--border);
+    }
+
+    .values-heading {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+}
+
+
+/* =========================================================
+   18. RESPONSIVE — 700px
+========================================================= */
+
+@media (max-width: 700px) {
+
+    .about-hero-content {
+        padding: 65px 0 75px;
+    }
+
+    .about-eyebrow {
+        font-size: 0.62rem;
+    }
+
+    .about-hero h1 {
+        font-size: clamp(2.7rem, 13vw, 4rem);
+    }
+
+    .about-hero-content > p {
+        font-size: 0.9rem;
+    }
+
+    .about-hero-actions {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .story-section,
+    .mission-section,
+    .values-section,
+    .journey-section {
+        padding: 85px 0;
+    }
+
+    .story-visual {
+        min-height: 450px;
+    }
+
+    .story-image-main {
+        width: 88%;
+        height: 380px;
+    }
+
+    .story-number {
+        width: 95px;
+        height: 95px;
+        top: 25px;
+    }
+
+    .story-number strong {
+        font-size: 1.6rem;
+    }
+
+    .story-floating {
+        width: 235px;
+        right: 0;
+        bottom: 0;
+        padding: 18px;
+    }
+
+    .story-content h2,
+    .section-intro h2,
+    .values-heading h2 {
+        font-size: 2.35rem;
+    }
+
+    .stats-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .about-stat {
+        min-height: 115px;
+    }
+
+    .about-stat strong {
+        font-size: 1.65rem;
+    }
+
+    .mission-card {
+        min-height: 320px;
+        padding: 28px;
+    }
+
+    .values-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .value-card {
+        min-height: 250px;
+    }
+
+    .value-icon {
+        margin-bottom: 35px;
+    }
+
+    .journey::before {
+        left: 25px;
+    }
+
+    .journey-item {
+        grid-template-columns: 52px 1fr;
+        gap: 20px;
+    }
+
+    .journey-step {
+        width: 52px;
+        height: 52px;
+    }
+
+    .about-cta {
+        padding: 80px 0;
+    }
+
+    .about-cta-buttons {
+        align-items: center;
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .about-cta-buttons .btn {
+        width: 100%;
+        max-width: 300px;
+    }
+
+}
+
+
+/* =========================================================
+   19. RESPONSIVE — 480px
+========================================================= */
+
+@media (max-width: 480px) {
+
+    .about-hero h1 {
+        font-size: 2.6rem;
+    }
+
+    .about-hero-content > p {
+        font-size: 0.84rem;
+    }
+
+    .story-visual {
+        min-height: 390px;
+    }
+
+    .story-image-main {
+        width: 90%;
+        height: 320px;
+    }
+
+    .story-number {
+        width: 80px;
+        height: 80px;
+        top: 15px;
+    }
+
+    .story-number strong {
+        font-size: 1.35rem;
+    }
+
+    .story-number span {
+        font-size: 0.55rem;
+    }
+
+    .story-floating {
+        width: 205px;
+        padding: 15px;
+    }
+
+    .story-floating p {
+        font-size: 0.7rem;
+    }
+
+    .story-content h2,
+    .section-intro h2,
+    .values-heading h2 {
+        font-size: 2rem;
+    }
+
+    .stats-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .about-stat {
+        min-height: 105px;
+        border-bottom: 1px solid var(--border);
+    }
+
+    .about-stat:last-child {
+        border-bottom: none;
+    }
+
+    .about-stat::after {
+        display: none !important;
+    }
+
+    .mission-card {
+        min-height: 300px;
+        padding: 24px;
+        border-radius: 18px;
+    }
+
+    .mission-card-top {
+        margin-bottom: 35px;
+    }
+
+    .mission-line {
+        left: 24px;
+        bottom: 24px;
+    }
+
+    .journey-item {
+        padding-bottom: 35px;
+    }
+
+    .journey-content h3 {
+        font-size: 1rem;
+    }
+
+    .journey-content p {
+        font-size: 0.75rem;
+    }
+
+    .about-cta h2 {
+        font-size: 2.25rem;
+    }
+
+}
+
+
+/* =========================================================
+   20. ACCESSIBILITY
+========================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .about-hero::before,
+    .story-floating,
+    .cta-symbol {
+        animation: none;
+    }
+
+    .story-image-main img,
+    .mission-card,
+    .value-card,
+    .journey-step {
+        transition: none;
+    }
+
+}

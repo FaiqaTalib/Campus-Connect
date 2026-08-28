@@ -1,0 +1,1316 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="CampusConnect notifications for event updates, registrations, communities and campus activities.">
+
+    <title>Notifications | CampusConnect</title>
+
+
+    <!-- Google Fonts -->
+
+    <link rel="preconnect"
+        href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@500;600;700;800&display=swap"
+        rel="stylesheet">
+
+
+    <!-- Font Awesome -->
+
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+
+    <!-- Global CSS -->
+
+    <link rel="stylesheet"
+        href="../css/global.css">
+
+
+    <!-- Notifications CSS -->
+
+    <link rel="stylesheet"
+        href="../css/notifications.css">
+
+</head>
+
+
+<body class="notifications-page">
+
+
+    <!-- =====================================================
+         PAGE LAYOUT
+    ====================================================== -->
+
+    <div class="notifications-layout">
+
+
+        <!-- =================================================
+             SIDEBAR
+        ================================================== -->
+
+        <aside class="notifications-sidebar"
+            id="notificationsSidebar">
+
+
+            <!-- Logo -->
+
+            <div class="notifications-logo">
+
+                <a href="index.html"
+                    class="logo">
+
+                    <span class="logo-icon">
+
+                        <i class="fa-solid fa-graduation-cap"></i>
+
+                    </span>
+
+                    <span class="logo-text">
+
+                        Campus<span>Connect</span>
+
+                    </span>
+
+                </a>
+
+            </div>
+
+
+            <!-- User -->
+
+            <div class="notifications-user">
+
+                <div class="user-avatar">
+                    AB
+                </div>
+
+                <div class="user-info">
+
+                    <strong>
+                        Ayesha Bilal
+                    </strong>
+
+                    <span>
+                        Student Account
+                    </span>
+
+                </div>
+
+            </div>
+
+
+            <!-- Navigation -->
+
+            <nav class="notifications-nav">
+
+
+                <span class="nav-label">
+                    MAIN MENU
+                </span>
+
+
+                <a href="dashboard.html"
+                    class="nav-link">
+
+                    <i class="fa-solid fa-grid-2"></i>
+
+                    <span>
+                        Dashboard
+                    </span>
+
+                </a>
+
+
+                <a href="events.html"
+                    class="nav-link">
+
+                    <i class="fa-regular fa-calendar"></i>
+
+                    <span>
+                        Browse Events
+                    </span>
+
+                </a>
+
+
+                <a href="event-register.html"
+                    class="nav-link">
+
+                    <i class="fa-solid fa-ticket"></i>
+
+                    <span>
+                        My Registrations
+                    </span>
+
+                    <span class="nav-count">
+                        3
+                    </span>
+
+                </a>
+
+
+                <a href="organizations.html"
+                    class="nav-link">
+
+                    <i class="fa-solid fa-building-columns"></i>
+
+                    <span>
+                        Organizations
+                    </span>
+
+                </a>
+
+
+                <a href="community.html"
+                    class="nav-link">
+
+                    <i class="fa-solid fa-users"></i>
+
+                    <span>
+                        Community
+                    </span>
+
+                </a>
+
+
+                <span class="nav-label nav-account">
+                    ACCOUNT
+                </span>
+
+
+                <a href="profile.html"
+                    class="nav-link">
+
+                    <i class="fa-regular fa-user"></i>
+
+                    <span>
+                        My Profile
+                    </span>
+
+                </a>
+
+
+                <a href="notifications.html"
+                    class="nav-link active">
+
+                    <i class="fa-regular fa-bell"></i>
+
+                    <span>
+                        Notifications
+                    </span>
+
+                    <span class="nav-count">
+                        4
+                    </span>
+
+                </a>
+
+
+                <a href="feedback.html"
+                    class="nav-link">
+
+                    <i class="fa-regular fa-message"></i>
+
+                    <span>
+                        Feedback
+                    </span>
+
+                </a>
+
+
+                <a href="settings.html"
+                    class="nav-link">
+
+                    <i class="fa-solid fa-gear"></i>
+
+                    <span>
+                        Settings
+                    </span>
+
+                </a>
+
+            </nav>
+
+
+            <!-- Sidebar Bottom -->
+
+            <div class="sidebar-bottom">
+
+                <a href="index.html">
+
+                    <i class="fa-solid fa-house"></i>
+
+                    Back to Website
+
+                </a>
+
+
+                <button
+                    type="button"
+                    id="logoutBtn">
+
+                    <i class="fa-solid fa-right-from-bracket"></i>
+
+                    Logout
+
+                </button>
+
+            </div>
+
+        </aside>
+
+
+
+        <!-- =================================================
+             MAIN CONTENT
+        ================================================== -->
+
+        <main class="notifications-main">
+
+
+            <!-- =================================================
+                 TOPBAR
+            ================================================== -->
+
+            <header class="notifications-topbar">
+
+
+                <button
+                    type="button"
+                    class="mobile-menu-btn"
+                    id="notificationsMenuBtn"
+                    aria-label="Open menu">
+
+                    <i class="fa-solid fa-bars"></i>
+
+                </button>
+
+
+                <div class="page-title">
+
+                    <span>
+                        STUDENT PORTAL
+                    </span>
+
+                    <h1>
+                        Notifications
+                    </h1>
+
+                </div>
+
+
+                <div class="topbar-actions">
+
+
+                    <a href="notifications.html"
+                        class="topbar-icon-btn notification-active"
+                        aria-label="Notifications">
+
+                        <i class="fa-regular fa-bell"></i>
+
+                        <span class="notification-dot"></span>
+
+                    </a>
+
+
+                    <a href="profile.html"
+                        class="topbar-profile">
+
+                        <span class="topbar-avatar">
+                            AB
+                        </span>
+
+                        <span class="topbar-profile-info">
+
+                            <strong>
+                                Ayesha Bilal
+                            </strong>
+
+                            <small>
+                                Student
+                            </small>
+
+                        </span>
+
+                        <i class="fa-solid fa-chevron-down"></i>
+
+                    </a>
+
+                </div>
+
+            </header>
+
+
+
+            <!-- =================================================
+                 CONTENT
+            ================================================== -->
+
+            <div class="notifications-content">
+
+
+                <!-- =================================================
+                     HEADER
+                ================================================== -->
+
+                <section class="notifications-header">
+
+
+                    <div>
+
+                        <span class="section-label">
+                            CAMPUS UPDATES
+                        </span>
+
+                        <h2>
+                            Stay Updated
+                        </h2>
+
+                        <p>
+                            Keep track of your registrations,
+                            events, communities and campus activities.
+                        </p>
+
+                    </div>
+
+
+                    <button
+                        type="button"
+                        class="mark-all-btn"
+                        id="markAllBtn">
+
+                        <i class="fa-solid fa-check-double"></i>
+
+                        Mark all as read
+
+                    </button>
+
+                </section>
+
+
+
+                <!-- =================================================
+                     NOTIFICATION SUMMARY
+                ================================================== -->
+
+                <section class="notification-summary">
+
+
+                    <article class="summary-card">
+
+                        <div class="summary-icon purple">
+
+                            <i class="fa-regular fa-bell"></i>
+
+                        </div>
+
+                        <div>
+
+                            <span>
+                                Total Notifications
+                            </span>
+
+                            <strong>
+                                12
+                            </strong>
+
+                        </div>
+
+                    </article>
+
+
+                    <article class="summary-card">
+
+                        <div class="summary-icon blue">
+
+                            <i class="fa-solid fa-envelope"></i>
+
+                        </div>
+
+                        <div>
+
+                            <span>
+                                Unread
+                            </span>
+
+                            <strong>
+                                4
+                            </strong>
+
+                        </div>
+
+                    </article>
+
+
+                    <article class="summary-card">
+
+                        <div class="summary-icon green">
+
+                            <i class="fa-solid fa-calendar-check"></i>
+
+                        </div>
+
+                        <div>
+
+                            <span>
+                                Event Updates
+                            </span>
+
+                            <strong>
+                                6
+                            </strong>
+
+                        </div>
+
+                    </article>
+
+
+                    <article class="summary-card">
+
+                        <div class="summary-icon orange">
+
+                            <i class="fa-solid fa-users"></i>
+
+                        </div>
+
+                        <div>
+
+                            <span>
+                                Community
+                            </span>
+
+                            <strong>
+                                2
+                            </strong>
+
+                        </div>
+
+                    </article>
+
+                </section>
+
+
+
+                <!-- =================================================
+                     NOTIFICATION PANEL
+                ================================================== -->
+
+                <section class="notification-panel">
+
+
+                    <!-- Panel Header -->
+
+                    <div class="panel-header">
+
+                        <div>
+
+                            <span class="section-label">
+                                RECENT ACTIVITY
+                            </span>
+
+                            <h2>
+                                Your Notifications
+                            </h2>
+
+                        </div>
+
+
+                        <div class="notification-filters">
+
+                            <button
+                                type="button"
+                                class="filter-btn active"
+                                data-filter="all">
+
+                                All
+
+                            </button>
+
+
+                            <button
+                                type="button"
+                                class="filter-btn"
+                                data-filter="unread">
+
+                                Unread
+
+                            </button>
+
+
+                            <button
+                                type="button"
+                                class="filter-btn"
+                                data-filter="events">
+
+                                Events
+
+                            </button>
+
+
+                            <button
+                                type="button"
+                                class="filter-btn"
+                                data-filter="community">
+
+                                Community
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+
+
+                    <!-- =================================================
+                         NOTIFICATION LIST
+                    ================================================== -->
+
+                    <div class="notification-list"
+                        id="notificationList">
+
+
+                        <!-- Notification 1 -->
+
+                        <article
+                            class="notification-item unread"
+                            data-type="events">
+
+
+                            <div class="notification-icon purple">
+
+                                <i class="fa-solid fa-ticket"></i>
+
+                            </div>
+
+
+                            <div class="notification-body">
+
+                                <div class="notification-title-row">
+
+                                    <h3>
+                                        Registration Confirmed
+                                    </h3>
+
+                                    <span class="notification-new">
+                                        New
+                                    </span>
+
+                                </div>
+
+
+                                <p>
+
+                                    Your registration for
+                                    <strong>
+                                        Campus Innovation Summit
+                                    </strong>
+                                    has been successfully confirmed.
+
+                                </p>
+
+
+                                <span class="notification-time">
+
+                                    <i class="fa-regular fa-clock"></i>
+
+                                    2 hours ago
+
+                                </span>
+
+                            </div>
+
+
+                            <button
+                                type="button"
+                                class="notification-menu"
+                                aria-label="Notification options">
+
+                                <i class="fa-solid fa-ellipsis"></i>
+
+                            </button>
+
+                        </article>
+
+
+
+                        <!-- Notification 2 -->
+
+                        <article
+                            class="notification-item unread"
+                            data-type="events">
+
+
+                            <div class="notification-icon blue">
+
+                                <i class="fa-solid fa-calendar-days"></i>
+
+                            </div>
+
+
+                            <div class="notification-body">
+
+                                <div class="notification-title-row">
+
+                                    <h3>
+                                        Event Reminder
+                                    </h3>
+
+                                    <span class="notification-new">
+                                        New
+                                    </span>
+
+                                </div>
+
+
+                                <p>
+
+                                    <strong>
+                                        Career Development Workshop
+                                    </strong>
+                                    is coming up on September 28 at 2:00 PM.
+
+                                </p>
+
+
+                                <span class="notification-time">
+
+                                    <i class="fa-regular fa-clock"></i>
+
+                                    5 hours ago
+
+                                </span>
+
+                            </div>
+
+
+                            <button
+                                type="button"
+                                class="notification-menu"
+                                aria-label="Notification options">
+
+                                <i class="fa-solid fa-ellipsis"></i>
+
+                            </button>
+
+                        </article>
+
+
+
+                        <!-- Notification 3 -->
+
+                        <article
+                            class="notification-item unread"
+                            data-type="community">
+
+
+                            <div class="notification-icon green">
+
+                                <i class="fa-solid fa-users"></i>
+
+                            </div>
+
+
+                            <div class="notification-body">
+
+                                <div class="notification-title-row">
+
+                                    <h3>
+                                        Community Update
+                                    </h3>
+
+                                    <span class="notification-new">
+                                        New
+                                    </span>
+
+                                </div>
+
+
+                                <p>
+
+                                    <strong>
+                                        Tech & Innovation Club
+                                    </strong>
+                                    has posted a new community announcement.
+
+                                </p>
+
+
+                                <span class="notification-time">
+
+                                    <i class="fa-regular fa-clock"></i>
+
+                                    Yesterday
+
+                                </span>
+
+                            </div>
+
+
+                            <button
+                                type="button"
+                                class="notification-menu"
+                                aria-label="Notification options">
+
+                                <i class="fa-solid fa-ellipsis"></i>
+
+                            </button>
+
+                        </article>
+
+
+
+                        <!-- Notification 4 -->
+
+                        <article
+                            class="notification-item unread"
+                            data-type="events">
+
+
+                            <div class="notification-icon orange">
+
+                                <i class="fa-solid fa-location-dot"></i>
+
+                            </div>
+
+
+                            <div class="notification-body">
+
+                                <div class="notification-title-row">
+
+                                    <h3>
+                                        Venue Updated
+                                    </h3>
+
+                                    <span class="notification-new">
+                                        New
+                                    </span>
+
+                                </div>
+
+
+                                <p>
+
+                                    The venue for
+                                    <strong>
+                                        Inter-University Sports Day
+                                    </strong>
+                                    has been changed to Sports Ground.
+
+                                </p>
+
+
+                                <span class="notification-time">
+
+                                    <i class="fa-regular fa-clock"></i>
+
+                                    Yesterday
+
+                                </span>
+
+                            </div>
+
+
+                            <button
+                                type="button"
+                                class="notification-menu"
+                                aria-label="Notification options">
+
+                                <i class="fa-solid fa-ellipsis"></i>
+
+                            </button>
+
+                        </article>
+
+
+
+                        <!-- Notification 5 -->
+
+                        <article
+                            class="notification-item"
+                            data-type="community">
+
+
+                            <div class="notification-icon purple">
+
+                                <i class="fa-solid fa-user-plus"></i>
+
+                            </div>
+
+
+                            <div class="notification-body">
+
+                                <div class="notification-title-row">
+
+                                    <h3>
+                                        New Community Member
+                                    </h3>
+
+                                </div>
+
+
+                                <p>
+
+                                    Your community
+                                    <strong>
+                                        Design Society
+                                    </strong>
+                                    welcomed new members today.
+
+                                </p>
+
+
+                                <span class="notification-time">
+
+                                    <i class="fa-regular fa-clock"></i>
+
+                                    2 days ago
+
+                                </span>
+
+                            </div>
+
+
+                            <button
+                                type="button"
+                                class="notification-menu"
+                                aria-label="Notification options">
+
+                                <i class="fa-solid fa-ellipsis"></i>
+
+                            </button>
+
+                        </article>
+
+
+
+                        <!-- Notification 6 -->
+
+                        <article
+                            class="notification-item"
+                            data-type="events">
+
+
+                            <div class="notification-icon blue">
+
+                                <i class="fa-solid fa-award"></i>
+
+                            </div>
+
+
+                            <div class="notification-body">
+
+                                <div class="notification-title-row">
+
+                                    <h3>
+                                        Achievement Unlocked
+                                    </h3>
+
+                                </div>
+
+
+                                <p>
+
+                                    Congratulations! You earned the
+                                    <strong>
+                                        Event Explorer
+                                    </strong>
+                                    achievement badge.
+
+                                </p>
+
+
+                                <span class="notification-time">
+
+                                    <i class="fa-regular fa-clock"></i>
+
+                                    3 days ago
+
+                                </span>
+
+                            </div>
+
+
+                            <button
+                                type="button"
+                                class="notification-menu"
+                                aria-label="Notification options">
+
+                                <i class="fa-solid fa-ellipsis"></i>
+
+                            </button>
+
+                        </article>
+
+
+
+                    </div>
+
+
+
+                    <!-- Empty State -->
+
+                    <div class="notification-empty"
+                        id="notificationEmpty"
+                        hidden>
+
+                        <div class="empty-icon">
+
+                            <i class="fa-regular fa-bell-slash"></i>
+
+                        </div>
+
+                        <h3>
+                            No Notifications Found
+                        </h3>
+
+                        <p>
+                            There are no notifications in this category.
+                        </p>
+
+                    </div>
+
+
+                </section>
+
+
+
+                <!-- =================================================
+                     NOTIFICATION SETTINGS CTA
+                ================================================== -->
+
+                <section class="notification-settings-card">
+
+
+                    <div class="settings-icon">
+
+                        <i class="fa-solid fa-sliders"></i>
+
+                    </div>
+
+
+                    <div class="settings-content">
+
+                        <span>
+                            NOTIFICATION PREFERENCES
+                        </span>
+
+                        <h2>
+                            Control Your Notifications
+                        </h2>
+
+                        <p>
+                            Choose which campus updates and reminders
+                            you want to receive.
+                        </p>
+
+                    </div>
+
+
+                    <a href="settings.html"
+                        class="settings-btn">
+
+                        Notification Settings
+
+                        <i class="fa-solid fa-arrow-right"></i>
+
+                    </a>
+
+                </section>
+
+
+
+                <!-- =================================================
+                     FOOTER
+                ================================================== -->
+
+                <footer class="notifications-footer">
+
+                    <p>
+
+                        <i class="fa-solid fa-shield-halved"></i>
+
+                        Your CampusConnect account is secure.
+
+                    </p>
+
+
+                    <div>
+
+                        <a href="privacy.html">
+                            Privacy
+                        </a>
+
+                        <a href="terms.html">
+                            Terms
+                        </a>
+
+                        <span>
+                            © 2026 CampusConnect
+                        </span>
+
+                    </div>
+
+                </footer>
+
+
+            </div>
+
+        </main>
+
+    </div>
+
+
+
+    <!-- =====================================================
+         MOBILE OVERLAY
+    ====================================================== -->
+
+    <div class="sidebar-overlay"
+        id="sidebarOverlay">
+    </div>
+
+
+
+    <!-- =====================================================
+         JAVASCRIPT
+         Temporary page functionality
+    ====================================================== -->
+
+    <script>
+
+        const menuBtn =
+            document.getElementById("notificationsMenuBtn");
+
+        const sidebar =
+            document.getElementById("notificationsSidebar");
+
+        const overlay =
+            document.getElementById("sidebarOverlay");
+
+        const logoutBtn =
+            document.getElementById("logoutBtn");
+
+        const markAllBtn =
+            document.getElementById("markAllBtn");
+
+        const notificationItems =
+            document.querySelectorAll(".notification-item");
+
+        const filterButtons =
+            document.querySelectorAll(".filter-btn");
+
+        const emptyState =
+            document.getElementById("notificationEmpty");
+
+
+        /* =====================================================
+           MOBILE SIDEBAR
+        ====================================================== */
+
+        if (menuBtn && sidebar && overlay) {
+
+            menuBtn.addEventListener("click", () => {
+
+                sidebar.classList.toggle("open");
+
+                overlay.classList.toggle("active");
+
+            });
+
+
+            overlay.addEventListener("click", () => {
+
+                sidebar.classList.remove("open");
+
+                overlay.classList.remove("active");
+
+            });
+
+        }
+
+
+        /* =====================================================
+           MARK ALL AS READ
+        ====================================================== */
+
+        if (markAllBtn) {
+
+            markAllBtn.addEventListener("click", () => {
+
+                notificationItems.forEach(item => {
+
+                    item.classList.remove("unread");
+
+                    const newBadge =
+                        item.querySelector(".notification-new");
+
+                    if (newBadge) {
+                        newBadge.remove();
+                    }
+
+                });
+
+            });
+
+        }
+
+
+        /* =====================================================
+           FILTER NOTIFICATIONS
+        ====================================================== */
+
+        filterButtons.forEach(button => {
+
+            button.addEventListener("click", () => {
+
+                filterButtons.forEach(btn => {
+
+                    btn.classList.remove("active");
+
+                });
+
+                button.classList.add("active");
+
+
+                const filter =
+                    button.dataset.filter;
+
+                let visibleCount = 0;
+
+
+                notificationItems.forEach(item => {
+
+                    let show = false;
+
+
+                    if (filter === "all") {
+
+                        show = true;
+
+                    }
+
+                    else if (filter === "unread") {
+
+                        show =
+                            item.classList.contains("unread");
+
+                    }
+
+                    else {
+
+                        show =
+                            item.dataset.type === filter;
+
+                    }
+
+
+                    if (show) {
+
+                        item.style.display = "flex";
+
+                        visibleCount++;
+
+                    }
+
+                    else {
+
+                        item.style.display = "none";
+
+                    }
+
+                });
+
+
+                if (emptyState) {
+
+                    emptyState.hidden =
+                        visibleCount !== 0;
+
+                }
+
+            });
+
+        });
+
+
+        /* =====================================================
+           LOGOUT
+        ====================================================== */
+
+        if (logoutBtn) {
+
+            logoutBtn.addEventListener("click", () => {
+
+                const confirmLogout =
+                    confirm(
+                        "Are you sure you want to logout?"
+                    );
+
+
+                if (confirmLogout) {
+
+                    window.location.href =
+                        "login.html";
+
+                }
+
+            });
+
+        }
+
+
+        /* =====================================================
+           NOTIFICATION CLICK
+        ====================================================== */
+
+        notificationItems.forEach(item => {
+
+            item.addEventListener("click", event => {
+
+                if (
+                    event.target.closest(
+                        ".notification-menu"
+                    )
+                ) {
+                    return;
+                }
+
+
+                item.classList.remove("unread");
+
+
+                const badge =
+                    item.querySelector(".notification-new");
+
+
+                if (badge) {
+                    badge.remove();
+                }
+
+            });
+
+        });
+
+    </script>
+
+
+</body>
+
+</html>

@@ -1,0 +1,169 @@
+/* =========================================================
+   CAMPUSCONNECT - ORGANIZATION DETAILS
+   Shared styling for individual organization pages
+========================================================= */
+
+.organization-details-hero {
+    position: relative;
+    overflow: hidden;
+    padding: 70px 0 75px;
+    background:
+        radial-gradient(circle at 10% 15%, rgba(99,91,255,.12), transparent 30%),
+        radial-gradient(circle at 90% 5%, rgba(124,58,237,.10), transparent 32%),
+        linear-gradient(180deg,#fff 0%,#f7f8fc 100%);
+}
+
+.organization-details-hero::before {
+    content:"";
+    position:absolute;
+    width:380px;height:380px;
+    right:-150px;top:-190px;
+    border-radius:50%;
+    background:rgba(99,91,255,.06);
+    animation: detailFloat 8s ease-in-out infinite;
+}
+
+.organization-breadcrumb {
+    display:flex;
+    align-items:center;
+    gap:10px;
+    margin-bottom:35px;
+    color:var(--muted);
+    font-size:.86rem;
+}
+.organization-breadcrumb a { color:var(--primary); font-weight:600; }
+.organization-breadcrumb i { font-size:.65rem; color:var(--muted-light); }
+
+.organization-profile {
+    position:relative;
+    z-index:2;
+    display:grid;
+    grid-template-columns:auto 1fr auto;
+    align-items:center;
+    gap:28px;
+}
+
+.organization-profile-logo {
+    width:112px;height:112px;
+    display:grid;place-items:center;
+    border-radius:30px;
+    background:linear-gradient(135deg,rgba(99,91,255,.13),rgba(124,58,237,.10));
+    color:var(--primary);
+    font-size:2.5rem;
+    border:1px solid rgba(99,91,255,.12);
+    box-shadow:var(--shadow-md);
+}
+
+.organization-profile-copy .section-badge { margin-bottom:14px; }
+.organization-profile-copy h1 {
+    margin-bottom:10px;
+    font-size:clamp(2.2rem,5vw,4rem);
+    letter-spacing:-.045em;
+}
+.organization-profile-copy p { max-width:720px; color:var(--muted); line-height:1.8; }
+
+.organization-profile-actions { display:flex; flex-direction:column; gap:10px; min-width:175px; }
+
+.organization-detail-content { padding:85px 0 105px; background:#f8fafc; }
+.organization-detail-grid {
+    display:grid;
+    grid-template-columns:minmax(0,1.55fr) minmax(290px,.75fr);
+    gap:25px;
+}
+
+.organization-detail-card {
+    padding:32px;
+    border:1px solid var(--border-light);
+    border-radius:var(--radius-lg);
+    background:var(--white);
+    box-shadow:var(--shadow-sm);
+}
+.organization-detail-card + .organization-detail-card { margin-top:22px; }
+.organization-detail-card h2 { margin-bottom:15px; font-size:1.65rem; }
+.organization-detail-card h3 { margin:25px 0 10px; font-size:1.05rem; }
+.organization-detail-card p { line-height:1.85; }
+
+.organization-highlights {
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:14px;
+    margin-top:25px;
+}
+.organization-highlight {
+    display:flex;
+    align-items:center;
+    gap:13px;
+    padding:17px;
+    border:1px solid var(--border-light);
+    border-radius:15px;
+    background:var(--surface-soft);
+}
+.organization-highlight i { color:var(--primary); width:20px; text-align:center; }
+.organization-highlight strong { display:block; color:var(--heading); font-family:Poppins,sans-serif; }
+.organization-highlight span { display:block; color:var(--muted); font-size:.78rem; }
+
+.organization-detail-list { display:grid; gap:12px; margin-top:20px; }
+.organization-detail-list li { display:flex; gap:11px; align-items:flex-start; color:var(--text); line-height:1.65; }
+.organization-detail-list i { margin-top:5px; color:var(--primary); }
+
+.organization-sidebar-card { position:sticky; top:105px; }
+.organization-contact-item {
+    display:flex; gap:13px; align-items:flex-start;
+    padding:14px 0;
+    border-bottom:1px solid var(--border-light);
+}
+.organization-contact-item:last-child { border-bottom:0; padding-bottom:0; }
+.organization-contact-item i { width:21px; color:var(--primary); margin-top:4px; }
+.organization-contact-item strong { display:block; color:var(--heading); font-size:.88rem; }
+.organization-contact-item span { display:block; color:var(--muted); font-size:.82rem; margin-top:2px; }
+
+.organization-join-note {
+    margin-top:18px;
+    padding:16px;
+    border-radius:14px;
+    background:rgba(99,91,255,.07);
+    color:var(--text);
+    font-size:.82rem;
+    line-height:1.65;
+}
+
+.organization-back {
+    display:inline-flex;
+    align-items:center;
+    gap:8px;
+    margin-top:25px;
+    color:var(--primary);
+    font-weight:700;
+}
+.organization-back:hover { gap:12px; }
+
+@keyframes detailFloat {
+    0%,100% { transform:translateY(0); }
+    50% { transform:translateY(18px); }
+}
+
+.organization-detail-card,
+.organization-profile { animation:detailReveal .7s ease both; }
+@keyframes detailReveal {
+    from { opacity:0; transform:translateY(18px); }
+    to { opacity:1; transform:translateY(0); }
+}
+
+@media (max-width: 900px) {
+    .organization-profile { grid-template-columns:auto 1fr; }
+    .organization-profile-actions { grid-column:1 / -1; flex-direction:row; }
+    .organization-detail-grid { grid-template-columns:1fr; }
+    .organization-sidebar-card { position:static; }
+}
+
+@media (max-width: 600px) {
+    .organization-details-hero { padding:48px 0 55px; }
+    .organization-profile { grid-template-columns:1fr; text-align:center; }
+    .organization-profile-logo { margin:0 auto; }
+    .organization-profile-copy p { margin-inline:auto; }
+    .organization-profile-actions { justify-content:center; }
+    .organization-profile-actions .btn { flex:1; }
+    .organization-highlights { grid-template-columns:1fr; }
+    .organization-detail-card { padding:24px; }
+    .organization-breadcrumb { flex-wrap:wrap; }
+}

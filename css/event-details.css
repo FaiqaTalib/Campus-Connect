@@ -1,0 +1,1280 @@
+/* =========================================================
+   CAMPUSCONNECT
+   EVENT DETAILS PAGE
+   Premium Professional CSS
+========================================================= */
+
+
+/* =========================================================
+   01. BREADCRUMB
+========================================================= */
+
+.event-breadcrumb-section {
+    padding: 22px 0;
+    background: var(--white);
+    border-bottom: 1px solid var(--border-light);
+}
+
+.event-breadcrumb {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    font-size: 0.75rem;
+}
+
+.event-breadcrumb a {
+    color: var(--muted);
+    font-weight: 600;
+    transition: color 0.25s ease;
+}
+
+.event-breadcrumb a:hover {
+    color: var(--primary);
+}
+
+.event-breadcrumb i {
+    color: var(--muted-light);
+    font-size: 0.6rem;
+}
+
+.event-breadcrumb span {
+    color: var(--heading);
+    font-weight: 700;
+}
+
+
+/* =========================================================
+   02. MAIN EVENT SECTION
+========================================================= */
+
+.event-details-section {
+    padding: 70px 0 100px;
+    background:
+        radial-gradient(
+            circle at 85% 10%,
+            rgba(99, 91, 255, 0.07),
+            transparent 30%
+        ),
+        #f8fafc;
+}
+
+.event-details-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 350px;
+    gap: 35px;
+    align-items: start;
+}
+
+
+/* =========================================================
+   03. MAIN CONTENT
+========================================================= */
+
+.event-details-main {
+    min-width: 0;
+}
+
+
+/* =========================================================
+   04. EVENT IMAGE
+========================================================= */
+
+.event-details-image {
+    position: relative;
+    height: 470px;
+    overflow: hidden;
+    border-radius: 24px;
+    background: var(--surface-soft);
+    box-shadow: var(--shadow-lg);
+}
+
+.event-details-image::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background:
+        linear-gradient(
+            180deg,
+            transparent 55%,
+            rgba(15, 23, 42, 0.35)
+        );
+    pointer-events: none;
+}
+
+.event-details-image img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    transition: transform 0.8s ease;
+}
+
+.event-details-image:hover img {
+    transform: scale(1.035);
+}
+
+
+/* =========================================================
+   05. CATEGORY
+========================================================= */
+
+.event-details-category {
+    position: absolute;
+    z-index: 2;
+    top: 20px;
+    left: 20px;
+
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+
+    padding: 9px 14px;
+
+    border: 1px solid rgba(255, 255, 255, 0.7);
+    border-radius: 999px;
+
+    background: rgba(255, 255, 255, 0.92);
+
+    color: var(--primary);
+
+    font-size: 0.7rem;
+    font-weight: 800;
+
+    backdrop-filter: blur(12px);
+
+    box-shadow:
+        0 10px 25px rgba(15, 23, 42, 0.12);
+}
+
+.event-details-category i {
+    font-size: 0.75rem;
+}
+
+
+/* =========================================================
+   06. EVENT HEADING
+========================================================= */
+
+.event-details-heading {
+    padding: 32px 5px 10px;
+}
+
+.event-status {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+
+    margin-bottom: 14px;
+
+    color: #16a34a;
+
+    font-size: 0.7rem;
+    font-weight: 800;
+}
+
+.event-status i {
+    font-size: 0.45rem;
+}
+
+.event-details-heading h1 {
+    margin-bottom: 15px;
+
+    color: var(--heading);
+
+    font-family: "Poppins", sans-serif;
+
+    font-size: clamp(2rem, 4vw, 3.2rem);
+
+    line-height: 1.12;
+
+    letter-spacing: -0.04em;
+}
+
+.event-short-description {
+    max-width: 760px;
+
+    margin: 0;
+
+    color: var(--muted);
+
+    font-size: 0.95rem;
+
+    line-height: 1.8;
+}
+
+
+/* =========================================================
+   07. EVENT INFORMATION GRID
+========================================================= */
+
+.event-info-grid {
+    display: grid;
+
+    grid-template-columns: repeat(2, 1fr);
+
+    gap: 15px;
+
+    margin: 30px 0 50px;
+}
+
+.event-info-card {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+
+    padding: 18px;
+
+    border: 1px solid var(--border-light);
+
+    border-radius: 16px;
+
+    background: var(--white);
+
+    box-shadow: var(--shadow-xs);
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease,
+        border-color 0.3s ease;
+}
+
+.event-info-card:hover {
+    transform: translateY(-4px);
+
+    border-color: rgba(99, 91, 255, 0.18);
+
+    box-shadow: var(--shadow-md);
+}
+
+.event-info-icon {
+    width: 45px;
+    height: 45px;
+
+    flex-shrink: 0;
+
+    display: grid;
+    place-items: center;
+
+    border-radius: 13px;
+
+    background: rgba(99, 91, 255, 0.08);
+
+    color: var(--primary);
+
+    font-size: 0.95rem;
+}
+
+.event-info-card span {
+    display: block;
+
+    margin-bottom: 5px;
+
+    color: var(--muted-light);
+
+    font-size: 0.65rem;
+    font-weight: 600;
+}
+
+.event-info-card strong {
+    display: block;
+
+    color: var(--heading);
+
+    font-size: 0.78rem;
+    font-weight: 700;
+}
+
+
+/* =========================================================
+   08. CONTENT BLOCK
+========================================================= */
+
+.event-content-block {
+    margin-top: 48px;
+}
+
+.content-label {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+
+    margin-bottom: 17px;
+}
+
+.content-label span {
+    flex-shrink: 0;
+
+    color: var(--primary);
+
+    font-size: 0.7rem;
+    font-weight: 800;
+
+    text-transform: uppercase;
+
+    letter-spacing: 0.08em;
+}
+
+.content-label div {
+    width: 55px;
+    height: 1px;
+
+    background: rgba(99, 91, 255, 0.25);
+}
+
+.event-content-block h2 {
+    margin-bottom: 15px;
+
+    color: var(--heading);
+
+    font-family: "Poppins", sans-serif;
+
+    font-size: 1.55rem;
+
+    line-height: 1.35;
+}
+
+.event-content-block > p {
+    max-width: 820px;
+
+    margin-bottom: 15px;
+
+    color: var(--muted);
+
+    font-size: 0.86rem;
+
+    line-height: 1.9;
+}
+
+
+/* =========================================================
+   09. HIGHLIGHTS
+========================================================= */
+
+.highlights-grid {
+    display: grid;
+
+    grid-template-columns: repeat(2, 1fr);
+
+    gap: 14px;
+}
+
+.highlight-item {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+
+    padding: 17px;
+
+    border: 1px solid var(--border-light);
+
+    border-radius: 15px;
+
+    background: var(--white);
+
+    box-shadow: var(--shadow-xs);
+
+    transition:
+        transform 0.3s ease,
+        border-color 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.highlight-item:hover {
+    transform: translateY(-4px);
+
+    border-color: rgba(99, 91, 255, 0.18);
+
+    box-shadow: var(--shadow-sm);
+}
+
+.highlight-icon {
+    width: 40px;
+    height: 40px;
+
+    flex-shrink: 0;
+
+    display: grid;
+    place-items: center;
+
+    border-radius: 11px;
+
+    background: rgba(99, 91, 255, 0.08);
+
+    color: var(--primary);
+
+    font-size: 0.85rem;
+}
+
+.highlight-item span {
+    color: var(--heading);
+
+    font-size: 0.76rem;
+
+    font-weight: 700;
+}
+
+
+/* =========================================================
+   10. SCHEDULE
+========================================================= */
+
+.schedule-list {
+    display: flex;
+    flex-direction: column;
+}
+
+.schedule-item {
+    display: grid;
+
+    grid-template-columns: 85px 24px 1fr;
+
+    gap: 14px;
+
+    min-height: 90px;
+}
+
+.schedule-time {
+    padding-top: 3px;
+
+    color: var(--primary);
+
+    font-size: 0.72rem;
+
+    font-weight: 800;
+
+    text-align: right;
+}
+
+.schedule-line {
+    position: relative;
+
+    width: 2px;
+
+    margin: 3px auto 0;
+
+    background: rgba(99, 91, 255, 0.15);
+}
+
+.schedule-line::before {
+    content: "";
+
+    position: absolute;
+
+    top: 0;
+    left: 50%;
+
+    width: 9px;
+    height: 9px;
+
+    border-radius: 50%;
+
+    background: var(--primary);
+
+    transform: translateX(-50%);
+
+    box-shadow:
+        0 0 0 5px rgba(99, 91, 255, 0.09);
+}
+
+.schedule-content {
+    padding-bottom: 25px;
+}
+
+.schedule-content h3 {
+    margin-bottom: 5px;
+
+    color: var(--heading);
+
+    font-size: 0.85rem;
+}
+
+.schedule-content p {
+    margin: 0;
+
+    color: var(--muted);
+
+    font-size: 0.73rem;
+
+    line-height: 1.65;
+}
+
+
+/* =========================================================
+   11. SIDEBAR
+========================================================= */
+
+.event-details-sidebar {
+    position: sticky;
+
+    top: 100px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 18px;
+}
+
+
+/* =========================================================
+   12. REGISTRATION CARD
+========================================================= */
+
+.registration-card {
+    padding: 27px;
+
+    border: 1px solid rgba(99, 91, 255, 0.12);
+
+    border-radius: 22px;
+
+    background:
+        linear-gradient(
+            145deg,
+            #ffffff 0%,
+            #f8f7ff 100%
+        );
+
+    box-shadow: var(--shadow-lg);
+}
+
+.registration-card-top {
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    margin-bottom: 18px;
+}
+
+.registration-card-top span {
+    color: var(--primary);
+
+    font-size: 0.68rem;
+
+    font-weight: 800;
+
+    text-transform: uppercase;
+
+    letter-spacing: 0.07em;
+}
+
+.registration-card-top i {
+    width: 38px;
+    height: 38px;
+
+    display: grid;
+    place-items: center;
+
+    border-radius: 11px;
+
+    background: rgba(99, 91, 255, 0.09);
+
+    color: var(--primary);
+
+    font-size: 0.85rem;
+}
+
+.registration-card h2 {
+    margin-bottom: 9px;
+
+    color: var(--heading);
+
+    font-family: "Poppins", sans-serif;
+
+    font-size: 1.35rem;
+}
+
+.registration-card > p {
+    margin-bottom: 22px;
+
+    color: var(--muted);
+
+    font-size: 0.76rem;
+
+    line-height: 1.7;
+}
+
+
+/* =========================================================
+   13. SEAT INFORMATION
+========================================================= */
+
+.seats-info {
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    gap: 10px;
+
+    margin-bottom: 12px;
+}
+
+.seats-info > div {
+    padding: 13px;
+
+    border: 1px solid var(--border-light);
+
+    border-radius: 12px;
+
+    background: var(--white);
+}
+
+.seats-info span {
+    display: block;
+
+    margin-bottom: 5px;
+
+    color: var(--muted-light);
+
+    font-size: 0.58rem;
+
+    font-weight: 600;
+}
+
+.seats-info strong {
+    color: var(--heading);
+
+    font-size: 0.9rem;
+}
+
+
+/* =========================================================
+   14. PROGRESS
+========================================================= */
+
+.seat-progress {
+    width: 100%;
+    height: 6px;
+
+    margin-bottom: 20px;
+
+    overflow: hidden;
+
+    border-radius: 999px;
+
+    background: rgba(99, 91, 255, 0.1);
+}
+
+.seat-progress div {
+    width: 76%;
+    height: 100%;
+
+    border-radius: inherit;
+
+    background:
+        linear-gradient(
+            90deg,
+            var(--primary),
+            var(--secondary)
+        );
+
+    animation: progressLoad 1s ease forwards;
+}
+
+@keyframes progressLoad {
+    from {
+        width: 0;
+    }
+
+    to {
+        width: 76%;
+    }
+}
+
+
+/* =========================================================
+   15. REGISTER BUTTON
+========================================================= */
+
+.register-event-btn {
+    width: 100%;
+
+    justify-content: center;
+
+    margin-bottom: 10px;
+}
+
+
+/* =========================================================
+   16. SHARE BUTTON
+========================================================= */
+
+.share-event-btn {
+    width: 100%;
+
+    min-height: 45px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 8px;
+
+    border: 1px solid var(--border);
+
+    border-radius: 11px;
+
+    background: var(--white);
+
+    color: var(--heading);
+
+    font-family: inherit;
+
+    font-size: 0.72rem;
+
+    font-weight: 700;
+
+    cursor: pointer;
+
+    transition:
+        color 0.25s ease,
+        border-color 0.25s ease,
+        transform 0.25s ease,
+        box-shadow 0.25s ease;
+}
+
+.share-event-btn:hover {
+    color: var(--primary);
+
+    border-color: rgba(99, 91, 255, 0.3);
+
+    transform: translateY(-2px);
+
+    box-shadow: var(--shadow-sm);
+}
+
+
+/* =========================================================
+   17. ORGANIZER CARD
+========================================================= */
+
+.organizer-card,
+.quick-details-card {
+    padding: 23px;
+
+    border: 1px solid var(--border-light);
+
+    border-radius: 18px;
+
+    background: var(--white);
+
+    box-shadow: var(--shadow-sm);
+}
+
+.sidebar-label {
+    display: block;
+
+    margin-bottom: 16px;
+
+    color: var(--muted-light);
+
+    font-size: 0.62rem;
+
+    font-weight: 800;
+
+    text-transform: uppercase;
+
+    letter-spacing: 0.08em;
+}
+
+.organizer-info {
+    display: flex;
+
+    align-items: center;
+
+    gap: 13px;
+
+    margin-bottom: 17px;
+}
+
+.organizer-avatar {
+    width: 45px;
+    height: 45px;
+
+    flex-shrink: 0;
+
+    display: grid;
+    place-items: center;
+
+    border-radius: 13px;
+
+    background: rgba(99, 91, 255, 0.08);
+
+    color: var(--primary);
+
+    font-size: 0.9rem;
+}
+
+.organizer-info h3 {
+    margin-bottom: 4px;
+
+    color: var(--heading);
+
+    font-size: 0.77rem;
+
+    line-height: 1.4;
+}
+
+.organizer-info span {
+    color: var(--muted);
+
+    font-size: 0.62rem;
+}
+
+.organizer-link {
+    display: inline-flex;
+
+    align-items: center;
+
+    gap: 7px;
+
+    color: var(--primary);
+
+    font-size: 0.68rem;
+
+    font-weight: 800;
+
+    transition: gap 0.25s ease;
+}
+
+.organizer-link:hover {
+    gap: 11px;
+}
+
+
+/* =========================================================
+   18. QUICK DETAILS
+========================================================= */
+
+.quick-details-card {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 17px;
+}
+
+.quick-details-card .sidebar-label {
+    margin-bottom: 2px;
+}
+
+.quick-detail {
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+}
+
+.quick-detail > i {
+    width: 35px;
+    height: 35px;
+
+    display: grid;
+    place-items: center;
+
+    flex-shrink: 0;
+
+    border-radius: 10px;
+
+    background: var(--surface-soft);
+
+    color: var(--primary);
+
+    font-size: 0.72rem;
+}
+
+.quick-detail span {
+    display: block;
+
+    margin-bottom: 3px;
+
+    color: var(--muted-light);
+
+    font-size: 0.58rem;
+}
+
+.quick-detail strong {
+    display: block;
+
+    color: var(--heading);
+
+    font-size: 0.7rem;
+}
+
+
+/* =========================================================
+   19. RELATED EVENTS
+========================================================= */
+
+.related-events-section {
+    padding: 100px 0;
+
+    background: var(--white);
+}
+
+.related-events-section .section-heading {
+    margin-bottom: 40px;
+
+    text-align: center;
+}
+
+.related-events-grid {
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 24px;
+}
+
+.related-event-card {
+    overflow: hidden;
+
+    border: 1px solid var(--border-light);
+
+    border-radius: 18px;
+
+    background: var(--white);
+
+    box-shadow: var(--shadow-sm);
+
+    transition:
+        transform 0.35s ease,
+        box-shadow 0.35s ease,
+        border-color 0.35s ease;
+}
+
+.related-event-card:hover {
+    transform: translateY(-7px);
+
+    border-color: rgba(99, 91, 255, 0.18);
+
+    box-shadow: var(--shadow-lg);
+}
+
+
+/* =========================================================
+   20. RELATED IMAGE
+========================================================= */
+
+.related-event-image {
+    position: relative;
+
+    height: 210px;
+
+    overflow: hidden;
+
+    background: var(--surface-soft);
+}
+
+.related-event-image img {
+    width: 100%;
+    height: 100%;
+
+    display: block;
+
+    object-fit: cover;
+
+    transition: transform 0.6s ease;
+}
+
+.related-event-card:hover .related-event-image img {
+    transform: scale(1.07);
+}
+
+.related-event-image span {
+    position: absolute;
+
+    top: 14px;
+    left: 14px;
+
+    padding: 7px 11px;
+
+    border-radius: 999px;
+
+    background: rgba(255, 255, 255, 0.92);
+
+    color: var(--primary);
+
+    font-size: 0.62rem;
+
+    font-weight: 800;
+
+    backdrop-filter: blur(10px);
+}
+
+
+/* =========================================================
+   21. RELATED CONTENT
+========================================================= */
+
+.related-event-content {
+    padding: 21px;
+}
+
+.related-event-content h3 {
+    margin-bottom: 7px;
+
+    color: var(--heading);
+
+    font-size: 0.95rem;
+}
+
+.related-event-content p {
+    margin-bottom: 14px;
+
+    color: var(--muted);
+
+    font-size: 0.7rem;
+}
+
+.related-event-content a {
+    display: inline-flex;
+
+    align-items: center;
+
+    gap: 7px;
+
+    color: var(--primary);
+
+    font-size: 0.7rem;
+
+    font-weight: 800;
+
+    transition: gap 0.25s ease;
+}
+
+.related-event-content a:hover {
+    gap: 11px;
+}
+
+
+/* =========================================================
+   22. RESPONSIVE — 1100px
+========================================================= */
+
+@media (max-width: 1100px) {
+
+    .event-details-layout {
+        grid-template-columns: minmax(0, 1fr) 310px;
+
+        gap: 25px;
+    }
+
+    .event-details-image {
+        height: 410px;
+    }
+
+    .related-events-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+}
+
+
+/* =========================================================
+   23. RESPONSIVE — 900px
+========================================================= */
+
+@media (max-width: 900px) {
+
+    .event-details-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .event-details-sidebar {
+        position: static;
+
+        display: grid;
+
+        grid-template-columns: repeat(2, 1fr);
+
+        align-items: start;
+    }
+
+    .registration-card {
+        grid-column: 1 / -1;
+    }
+
+    .event-details-image {
+        height: 430px;
+    }
+
+    .related-events-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+
+/* =========================================================
+   24. RESPONSIVE — 700px
+========================================================= */
+
+@media (max-width: 700px) {
+
+    .event-details-section {
+        padding: 50px 0 75px;
+    }
+
+    .event-breadcrumb-section {
+        padding: 17px 0;
+    }
+
+    .event-details-image {
+        height: 350px;
+
+        border-radius: 18px;
+    }
+
+    .event-details-heading {
+        padding-top: 25px;
+    }
+
+    .event-details-heading h1 {
+        font-size: 2.1rem;
+    }
+
+    .event-info-grid {
+        grid-template-columns: 1fr;
+
+        margin-bottom: 40px;
+    }
+
+    .highlights-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .event-details-sidebar {
+        grid-template-columns: 1fr;
+    }
+
+    .registration-card {
+        grid-column: auto;
+    }
+
+    .related-events-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .related-events-section {
+        padding: 75px 0;
+    }
+
+}
+
+
+/* =========================================================
+   25. RESPONSIVE — 480px
+========================================================= */
+
+@media (max-width: 480px) {
+
+    .event-details-section {
+        padding: 35px 0 60px;
+    }
+
+    .event-details-image {
+        height: 270px;
+
+        border-radius: 15px;
+    }
+
+    .event-details-category {
+        top: 12px;
+        left: 12px;
+
+        padding: 7px 10px;
+
+        font-size: 0.6rem;
+    }
+
+    .event-details-heading h1 {
+        font-size: 1.75rem;
+    }
+
+    .event-short-description {
+        font-size: 0.8rem;
+    }
+
+    .event-info-card {
+        padding: 15px;
+    }
+
+    .event-content-block {
+        margin-top: 38px;
+    }
+
+    .event-content-block h2 {
+        font-size: 1.25rem;
+    }
+
+    .event-content-block > p {
+        font-size: 0.78rem;
+    }
+
+    .registration-card {
+        padding: 21px;
+        border-radius: 17px;
+    }
+
+    .organizer-card,
+    .quick-details-card {
+        padding: 19px;
+    }
+
+    .schedule-item {
+        grid-template-columns: 70px 20px 1fr;
+
+        gap: 10px;
+    }
+
+    .schedule-time {
+        font-size: 0.62rem;
+    }
+
+    .schedule-content h3 {
+        font-size: 0.78rem;
+    }
+
+    .schedule-content p {
+        font-size: 0.67rem;
+    }
+
+    .related-event-image {
+        height: 190px;
+    }
+
+}
+
+
+/* =========================================================
+   26. REDUCED MOTION
+========================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .event-details-image img,
+    .event-info-card,
+    .highlight-item,
+    .related-event-card,
+    .related-event-image img,
+    .organizer-link,
+    .related-event-content a,
+    .share-event-btn,
+    .seat-progress div {
+        animation: none !important;
+
+        transition: none !important;
+    }
+
+}
+
+
+/* =========================================================
+   END EVENT DETAILS CSS
+========================================================= */

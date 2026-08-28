@@ -1,0 +1,754 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="Create your CampusConnect account and join your campus community.">
+
+    <meta name="keywords"
+        content="CampusConnect register, student registration, college events">
+
+    <meta name="author" content="CampusConnect">
+
+    <title>Create Account | CampusConnect</title>
+
+
+    <!-- =====================================================
+         GOOGLE FONTS
+    ====================================================== -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@500;600;700;800&display=swap"
+        rel="stylesheet">
+
+
+    <!-- =====================================================
+         FONT AWESOME
+    ====================================================== -->
+
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+
+    <!-- =====================================================
+         GLOBAL CSS
+    ====================================================== -->
+
+    <link rel="stylesheet" href="../css/global.css">
+
+
+    <!-- =====================================================
+         REGISTER CSS
+    ====================================================== -->
+
+    <link rel="stylesheet" href="../css/register.css">
+
+</head>
+
+
+<body>
+
+
+    <!-- =====================================================
+         HEADER
+    ====================================================== -->
+
+    <header class="site-header">
+
+        <div class="container header-container">
+
+
+            <!-- Logo -->
+
+            <a href="index.html" class="logo">
+
+                <span class="logo-icon">
+                    <i class="fa-solid fa-graduation-cap"></i>
+                </span>
+
+                <span class="logo-text">
+                    Campus<span>Connect</span>
+                </span>
+
+            </a>
+
+
+            <!-- Navigation -->
+
+            <nav class="main-nav">
+
+                <a href="index.html">
+                    Home
+                </a>
+
+                <a href="events.html">
+                    Events
+                </a>
+
+                <a href="about.html">
+                    About
+                </a>
+
+                <a href="contact.html">
+                    Contact
+                </a>
+
+                <a href="gallery.html">
+                    Gallery
+                </a>
+
+                <a href="organizations.html">
+                    Organizations
+                </a>
+
+            </nav>
+
+
+            <!-- Header Action -->
+
+            <div class="header-actions">
+
+                <a href="login.html" class="btn btn-outline">
+
+                    <i class="fa-regular fa-user"></i>
+
+                    Login
+
+                </a>
+
+            </div>
+
+
+            <!-- Mobile Menu -->
+
+            <button
+                class="mobile-menu-btn"
+                id="mobileMenuBtn"
+                aria-label="Open navigation menu">
+
+                <i class="fa-solid fa-bars"></i>
+
+            </button>
+
+        </div>
+
+    </header>
+
+
+
+    <!-- =====================================================
+         MAIN
+    ====================================================== -->
+
+    <main class="register-page">
+
+
+        <!-- Background Shapes -->
+
+        <div class="register-bg-shape register-bg-shape-one"></div>
+
+        <div class="register-bg-shape register-bg-shape-two"></div>
+
+
+        <div class="container">
+
+
+            <div class="register-wrapper">
+
+
+                <!-- =================================================
+                     REGISTER CARD
+                ================================================== -->
+
+                <div class="register-card">
+
+
+                    <!-- Card Header -->
+
+                    <div class="register-card-header">
+
+                        <div class="register-card-icon">
+
+                            <i class="fa-solid fa-user-plus"></i>
+
+                        </div>
+
+
+                        <span class="register-badge">
+
+                            <i class="fa-solid fa-sparkles"></i>
+
+                            Join CampusConnect
+
+                        </span>
+
+
+                        <h1>
+                            Create Your
+                            <span>Account</span>
+                        </h1>
+
+
+                        <p>
+                            Join your campus community and discover
+                            events, organizations and opportunities.
+                        </p>
+
+                    </div>
+
+
+
+                    <!-- =================================================
+                         REGISTER FORM
+                    ================================================== -->
+
+                    <form
+                        class="register-form"
+                        id="registerForm"
+                        novalidate>
+
+
+                        <!-- Full Name -->
+
+                        <div class="form-group">
+
+                            <label for="fullName">
+                                Full Name
+                            </label>
+
+
+                            <div class="input-wrapper">
+
+                                <i class="fa-regular fa-user"></i>
+
+                                <input
+                                    type="text"
+                                    id="fullName"
+                                    name="fullName"
+                                    placeholder="Enter your full name"
+                                    autocomplete="name"
+                                    required>
+
+                            </div>
+
+
+                            <small
+                                class="form-error"
+                                id="nameError">
+                            </small>
+
+                        </div>
+
+
+
+                        <!-- Email -->
+
+                        <div class="form-group">
+
+                            <label for="registerEmail">
+                                Email Address
+                            </label>
+
+
+                            <div class="input-wrapper">
+
+                                <i class="fa-regular fa-envelope"></i>
+
+                                <input
+                                    type="email"
+                                    id="registerEmail"
+                                    name="email"
+                                    placeholder="Enter your email address"
+                                    autocomplete="email"
+                                    required>
+
+                            </div>
+
+
+                            <small
+                                class="form-error"
+                                id="emailError">
+                            </small>
+
+                        </div>
+
+
+
+                        <!-- Student ID -->
+
+                        <div class="form-group">
+
+                            <label for="studentId">
+                                Student ID
+                                <span class="optional">
+                                    Optional
+                                </span>
+                            </label>
+
+
+                            <div class="input-wrapper">
+
+                                <i class="fa-solid fa-id-card"></i>
+
+                                <input
+                                    type="text"
+                                    id="studentId"
+                                    name="studentId"
+                                    placeholder="Enter your student ID"
+                                    autocomplete="off">
+
+                            </div>
+
+                        </div>
+
+
+
+                        <!-- Account Type -->
+
+                        <div class="form-group">
+
+                            <label for="accountType">
+                                Account Type
+                            </label>
+
+
+                            <div class="input-wrapper select-wrapper">
+
+                                <i class="fa-solid fa-user-tag"></i>
+
+                                <select
+                                    id="accountType"
+                                    name="accountType"
+                                    required>
+
+                                    <option value="" selected disabled>
+                                        Select account type
+                                    </option>
+
+                                    <option value="student">
+                                        Student
+                                    </option>
+
+                                    <option value="organizer">
+                                        Event Organizer
+                                    </option>
+
+                                </select>
+
+                            </div>
+
+
+                            <small
+                                class="form-error"
+                                id="accountTypeError">
+                            </small>
+
+                        </div>
+
+
+
+                        <!-- Password -->
+
+                        <div class="form-group">
+
+                            <label for="registerPassword">
+                                Password
+                            </label>
+
+
+                            <div class="input-wrapper">
+
+                                <i class="fa-solid fa-lock"></i>
+
+                                <input
+                                    type="password"
+                                    id="registerPassword"
+                                    name="password"
+                                    placeholder="Create a strong password"
+                                    autocomplete="new-password"
+                                    required>
+
+
+                                <button
+                                    type="button"
+                                    class="password-toggle"
+                                    id="passwordToggle"
+                                    aria-label="Show password">
+
+                                    <i class="fa-regular fa-eye"></i>
+
+                                </button>
+
+                            </div>
+
+
+                            <div class="password-strength">
+
+                                <div class="strength-track">
+
+                                    <span
+                                        class="strength-bar"
+                                        id="strengthBar">
+                                    </span>
+
+                                </div>
+
+
+                                <span
+                                    id="strengthText">
+                                    Password strength
+                                </span>
+
+                            </div>
+
+
+                            <small
+                                class="form-error"
+                                id="passwordError">
+                            </small>
+
+                        </div>
+
+
+
+                        <!-- Confirm Password -->
+
+                        <div class="form-group">
+
+                            <label for="confirmPassword">
+                                Confirm Password
+                            </label>
+
+
+                            <div class="input-wrapper">
+
+                                <i class="fa-solid fa-lock"></i>
+
+                                <input
+                                    type="password"
+                                    id="confirmPassword"
+                                    name="confirmPassword"
+                                    placeholder="Confirm your password"
+                                    autocomplete="new-password"
+                                    required>
+
+
+                                <button
+                                    type="button"
+                                    class="password-toggle"
+                                    id="confirmPasswordToggle"
+                                    aria-label="Show password">
+
+                                    <i class="fa-regular fa-eye"></i>
+
+                                </button>
+
+                            </div>
+
+
+                            <small
+                                class="form-error"
+                                id="confirmPasswordError">
+                            </small>
+
+                        </div>
+
+
+
+                        <!-- Terms -->
+
+                        <div class="terms-group">
+
+                            <label class="terms-checkbox">
+
+                                <input
+                                    type="checkbox"
+                                    id="terms"
+                                    name="terms"
+                                    required>
+
+                                <span class="custom-checkbox"></span>
+
+                                <span class="terms-text">
+
+                                    I agree to the
+
+                                    <a href="#">
+                                        Terms & Conditions
+                                    </a>
+
+                                    and
+
+                                    <a href="#">
+                                        Privacy Policy
+                                    </a>
+
+                                </span>
+
+                            </label>
+
+
+                            <small
+                                class="form-error"
+                                id="termsError">
+                            </small>
+
+                        </div>
+
+
+
+                        <!-- Submit -->
+
+                        <button
+                            type="submit"
+                            class="btn btn-primary register-submit"
+                            id="registerSubmit">
+
+                            <span>
+                                Create Account
+                            </span>
+
+                            <i class="fa-solid fa-arrow-right"></i>
+
+                        </button>
+
+
+                        <!-- Message -->
+
+                        <div
+                            class="register-message"
+                            id="registerMessage"
+                            role="alert">
+                        </div>
+
+                    </form>
+
+
+
+                    <!-- =================================================
+                         LOGIN LINK
+                    ================================================== -->
+
+                    <div class="register-login">
+
+                        <p>
+                            Already have an account?
+                        </p>
+
+
+                        <a href="login.html">
+
+                            Sign In
+
+                            <i class="fa-solid fa-arrow-right"></i>
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- =================================================
+                     REGISTER SIDE INFORMATION
+                ================================================== -->
+
+                <div class="register-info">
+
+
+                    <span class="register-info-badge">
+
+                        <i class="fa-solid fa-rocket"></i>
+
+                        Start Your Campus Journey
+
+                    </span>
+
+
+                    <h2>
+                        Everything Your
+                        <span>Campus</span>
+                        Has to Offer.
+                    </h2>
+
+
+                    <p>
+                        Create your account and get connected with
+                        the people, events and organizations that
+                        make your campus experience better.
+                    </p>
+
+
+
+                    <!-- Features -->
+
+                    <div class="register-features">
+
+
+                        <div class="register-feature">
+
+                            <div class="feature-icon">
+
+                                <i class="fa-solid fa-calendar-days"></i>
+
+                            </div>
+
+
+                            <div>
+
+                                <h3>
+                                    Discover Events
+                                </h3>
+
+                                <p>
+                                    Find workshops, seminars,
+                                    competitions and activities.
+                                </p>
+
+                            </div>
+
+                        </div>
+
+
+
+                        <div class="register-feature">
+
+                            <div class="feature-icon">
+
+                                <i class="fa-solid fa-users"></i>
+
+                            </div>
+
+
+                            <div>
+
+                                <h3>
+                                    Connect With Students
+                                </h3>
+
+                                <p>
+                                    Build connections and discover
+                                    campus communities.
+                                </p>
+
+                            </div>
+
+                        </div>
+
+
+
+                        <div class="register-feature">
+
+                            <div class="feature-icon">
+
+                                <i class="fa-solid fa-bullhorn"></i>
+
+                            </div>
+
+
+                            <div>
+
+                                <h3>
+                                    Never Miss Updates
+                                </h3>
+
+                                <p>
+                                    Stay informed about important
+                                    campus activities.
+                                </p>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+
+                    <!-- Trust -->
+
+                    <div class="register-trust">
+
+                        <div class="trust-icons">
+
+                            <span>
+                                <i class="fa-solid fa-shield-halved"></i>
+                            </span>
+
+                            <span>
+                                <i class="fa-solid fa-lock"></i>
+                            </span>
+
+                            <span>
+                                <i class="fa-solid fa-check"></i>
+                            </span>
+
+                        </div>
+
+
+                        <p>
+                            Your information is protected
+                            with secure account practices.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </main>
+
+
+
+    <!-- =====================================================
+         FOOTER
+    ====================================================== -->
+
+    <footer class="site-footer">
+
+        <div class="container">
+
+            <div class="footer-bottom">
+
+                <p>
+                    © 2026 CampusConnect.
+                    All rights reserved.
+                </p>
+
+                <p>
+                    Designed for modern campus communities.
+                </p>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+
+    <!-- =====================================================
+         JAVASCRIPT
+    ====================================================== -->
+
+    <script src="../js/global.js"></script>
+    <script src="../js/register.js"></script>
+
+</body>
+
+</html>

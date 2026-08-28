@@ -1,0 +1,919 @@
+
+/* =========================================================
+   CAMPUSCONNECT
+   COMMUNITY PAGE
+   Premium • Modern • Responsive
+========================================================= */
+
+
+/* =========================================================
+   01. COMMUNITY HERO
+========================================================= */
+
+.community-hero {
+    position: relative;
+    overflow: hidden;
+    padding: 105px 0 85px;
+    background:
+        radial-gradient(
+            circle at 10% 20%,
+            rgba(99, 91, 255, 0.12),
+            transparent 30%
+        ),
+        radial-gradient(
+            circle at 90% 15%,
+            rgba(124, 58, 237, 0.10),
+            transparent 28%
+        ),
+        linear-gradient(
+            180deg,
+            #ffffff 0%,
+            #f7f8fc 100%
+        );
+}
+
+.community-hero::before {
+    content: "";
+    position: absolute;
+    width: 500px;
+    height: 500px;
+    top: -300px;
+    right: -180px;
+    border: 1px solid rgba(99, 91, 255, 0.08);
+    border-radius: 50%;
+}
+
+.community-hero::after {
+    content: "";
+    position: absolute;
+    width: 300px;
+    height: 300px;
+    bottom: -200px;
+    left: -120px;
+    border: 1px solid rgba(99, 91, 255, 0.07);
+    border-radius: 50%;
+}
+
+.community-hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 900px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.community-hero .section-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 22px;
+}
+
+.community-hero h1 {
+    max-width: 850px;
+    margin: 0 auto 20px;
+    color: var(--heading);
+    font-family: "Poppins", sans-serif;
+    font-size: clamp(2.8rem, 5.5vw, 5rem);
+    line-height: 1.06;
+    letter-spacing: -0.055em;
+}
+
+.community-hero h1 span {
+    display: block;
+    background: linear-gradient(
+        135deg,
+        var(--primary),
+        var(--secondary)
+    );
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.community-hero-content > p {
+    max-width: 720px;
+    margin: 0 auto;
+    color: var(--muted);
+    font-size: 0.95rem;
+    line-height: 1.85;
+}
+
+.community-hero-actions {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 30px;
+}
+
+.community-hero-actions .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+}
+
+
+/* =========================================================
+   02. COMMUNITY STATS
+========================================================= */
+
+.community-stats {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0;
+    max-width: 620px;
+    margin: 52px auto 0;
+    padding: 20px 10px;
+    border: 1px solid var(--border-light);
+    border-radius: 20px;
+    background: rgba(255, 255, 255, 0.72);
+    box-shadow: var(--shadow-sm);
+    backdrop-filter: blur(14px);
+}
+
+.community-stat {
+    flex: 1;
+    padding: 5px 20px;
+    text-align: center;
+}
+
+.community-stat + .community-stat {
+    border-left: 1px solid var(--border-light);
+}
+
+.community-stat strong {
+    display: block;
+    margin-bottom: 5px;
+    color: var(--heading);
+    font-family: "Poppins", sans-serif;
+    font-size: 1.35rem;
+    font-weight: 800;
+}
+
+.community-stat span {
+    color: var(--muted);
+    font-size: 0.68rem;
+    font-weight: 600;
+}
+
+
+/* =========================================================
+   03. SEARCH SECTION
+========================================================= */
+
+.community-search-section {
+    position: relative;
+    z-index: 3;
+    margin-top: -25px;
+    padding-bottom: 30px;
+}
+
+.community-search-box {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 35px;
+    padding: 28px 30px;
+    border: 1px solid var(--border-light);
+    border-radius: 22px;
+    background: var(--white);
+    box-shadow: var(--shadow-lg);
+}
+
+.community-search-content {
+    flex: 1;
+}
+
+.community-search-content .section-badge {
+    margin-bottom: 8px;
+}
+
+.community-search-content h2 {
+    margin: 0 0 5px;
+    color: var(--heading);
+    font-size: 1.25rem;
+    letter-spacing: -0.025em;
+}
+
+.community-search-content p {
+    margin: 0;
+    color: var(--muted);
+    font-size: 0.75rem;
+}
+
+.community-search {
+    position: relative;
+    width: min(390px, 100%);
+}
+
+.community-search i {
+    position: absolute;
+    top: 50%;
+    left: 17px;
+    transform: translateY(-50%);
+    color: var(--muted);
+    font-size: 0.8rem;
+}
+
+.community-search input {
+    width: 100%;
+    height: 50px;
+    padding: 0 18px 0 45px;
+    border: 1px solid var(--border-light);
+    border-radius: 13px;
+    outline: none;
+    background: var(--surface-soft);
+    color: var(--heading);
+    font-family: inherit;
+    font-size: 0.78rem;
+    transition:
+        border-color 0.2s ease,
+        box-shadow 0.2s ease,
+        background 0.2s ease;
+}
+
+.community-search input:focus {
+    border-color: var(--primary);
+    background: var(--white);
+    box-shadow: 0 0 0 4px rgba(99, 91, 255, 0.08);
+}
+
+.community-search input::placeholder {
+    color: #9ca3af;
+}
+
+
+/* =========================================================
+   04. CATEGORIES
+========================================================= */
+
+.community-categories {
+    padding: 85px 0;
+    background: var(--white);
+}
+
+.section-heading {
+    max-width: 700px;
+    margin: 0 auto 42px;
+    text-align: center;
+}
+
+.section-heading .section-badge {
+    margin-bottom: 12px;
+}
+
+.section-heading h2 {
+    margin: 0 0 12px;
+    color: var(--heading);
+    font-family: "Poppins", sans-serif;
+    font-size: clamp(1.8rem, 3vw, 2.6rem);
+    line-height: 1.2;
+    letter-spacing: -0.035em;
+}
+
+.section-heading p {
+    margin: 0 auto;
+    color: var(--muted);
+    font-size: 0.8rem;
+    line-height: 1.8;
+}
+
+.category-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+}
+
+.category-card {
+    position: relative;
+    display: block;
+    padding: 27px;
+    overflow: hidden;
+    border: 1px solid var(--border-light);
+    border-radius: 19px;
+    background: var(--white);
+    text-decoration: none;
+    box-shadow: var(--shadow-xs);
+    transition:
+        transform 0.3s ease,
+        border-color 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.category-card::after {
+    content: "";
+    position: absolute;
+    width: 100px;
+    height: 100px;
+    top: -55px;
+    right: -45px;
+    border-radius: 50%;
+    background: rgba(99, 91, 255, 0.055);
+    transition: transform 0.3s ease;
+}
+
+.category-card:hover {
+    transform: translateY(-7px);
+    border-color: rgba(99, 91, 255, 0.18);
+    box-shadow: var(--shadow-md);
+}
+
+.category-card:hover::after {
+    transform: scale(1.8);
+}
+
+.category-icon {
+    position: relative;
+    z-index: 1;
+    width: 48px;
+    height: 48px;
+    display: grid;
+    place-items: center;
+    margin-bottom: 18px;
+    border-radius: 14px;
+    background: rgba(99, 91, 255, 0.08);
+    color: var(--primary);
+    font-size: 1rem;
+}
+
+.category-card h3 {
+    position: relative;
+    z-index: 1;
+    margin: 0 0 7px;
+    color: var(--heading);
+    font-size: 0.92rem;
+}
+
+.category-card p {
+    position: relative;
+    z-index: 1;
+    margin: 0 0 18px;
+    color: var(--muted);
+    font-size: 0.72rem;
+    line-height: 1.7;
+}
+
+.category-card > span {
+    position: relative;
+    z-index: 1;
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    color: var(--primary);
+    font-size: 0.68rem;
+    font-weight: 700;
+}
+
+.category-card > span i {
+    transition: transform 0.2s ease;
+}
+
+.category-card:hover > span i {
+    transform: translateX(4px);
+}
+
+
+/* =========================================================
+   05. FEATURED COMMUNITIES
+========================================================= */
+
+.featured-communities {
+    padding: 95px 0;
+    background: #f8fafc;
+}
+
+.section-heading-row {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 25px;
+    margin-bottom: 38px;
+}
+
+.section-heading-row h2 {
+    margin: 10px 0 7px;
+    color: var(--heading);
+    font-family: "Poppins", sans-serif;
+    font-size: clamp(1.8rem, 3vw, 2.5rem);
+    line-height: 1.2;
+    letter-spacing: -0.035em;
+}
+
+.section-heading-row p {
+    margin: 0;
+    color: var(--muted);
+    font-size: 0.76rem;
+}
+
+.community-filter {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 7px;
+}
+
+.community-filter-btn {
+    padding: 9px 14px;
+    border: 1px solid var(--border-light);
+    border-radius: 999px;
+    outline: none;
+    background: var(--white);
+    color: var(--muted);
+    cursor: pointer;
+    font-family: inherit;
+    font-size: 0.65rem;
+    font-weight: 700;
+    transition:
+        background 0.2s ease,
+        color 0.2s ease,
+        border-color 0.2s ease,
+        transform 0.2s ease;
+}
+
+.community-filter-btn:hover {
+    border-color: rgba(99, 91, 255, 0.2);
+    color: var(--primary);
+}
+
+.community-filter-btn.active {
+    border-color: var(--primary);
+    background: var(--primary);
+    color: var(--white);
+}
+
+
+/* =========================================================
+   06. COMMUNITY GRID
+========================================================= */
+
+.community-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.community-card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    min-height: 315px;
+    padding: 25px;
+    border: 1px solid var(--border-light);
+    border-radius: 19px;
+    background: var(--white);
+    box-shadow: var(--shadow-xs);
+    transition:
+        transform 0.3s ease,
+        border-color 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.community-card:hover {
+    transform: translateY(-7px);
+    border-color: rgba(99, 91, 255, 0.18);
+    box-shadow: var(--shadow-md);
+}
+
+.community-card-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.community-card-icon {
+    width: 50px;
+    height: 50px;
+    display: grid;
+    place-items: center;
+    border-radius: 14px;
+    background:
+        linear-gradient(
+            135deg,
+            rgba(99, 91, 255, 0.11),
+            rgba(124, 58, 237, 0.07)
+        );
+    color: var(--primary);
+    font-size: 1.05rem;
+}
+
+.community-card-top > span {
+    padding: 6px 10px;
+    border-radius: 999px;
+    background: rgba(99, 91, 255, 0.07);
+    color: var(--primary);
+    font-size: 0.6rem;
+    font-weight: 700;
+}
+
+.community-card h3 {
+    margin: 0 0 9px;
+    color: var(--heading);
+    font-size: 1rem;
+    line-height: 1.4;
+}
+
+.community-card > p {
+    margin: 0;
+    color: var(--muted);
+    font-size: 0.73rem;
+    line-height: 1.75;
+}
+
+.community-card-meta {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: auto;
+    padding-top: 22px;
+}
+
+.community-card-meta span {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    color: var(--muted);
+    font-size: 0.62rem;
+    font-weight: 600;
+}
+
+.community-card-meta i {
+    color: var(--primary);
+    font-size: 0.62rem;
+}
+
+.community-card-meta span:last-child i {
+    color: #22c55e;
+    font-size: 0.4rem;
+}
+
+.community-card-link {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    margin-top: 17px;
+    padding-top: 16px;
+    border-top: 1px solid var(--border-light);
+    color: var(--primary);
+    font-size: 0.7rem;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.community-card-link i {
+    transition: transform 0.2s ease;
+}
+
+.community-card-link:hover i {
+    transform: translateX(4px);
+}
+
+
+/* =========================================================
+   07. EMPTY STATE
+========================================================= */
+
+.community-empty {
+    padding: 70px 20px;
+    text-align: center;
+}
+
+.community-empty-icon {
+    width: 62px;
+    height: 62px;
+    display: grid;
+    place-items: center;
+    margin: 0 auto 18px;
+    border-radius: 18px;
+    background: rgba(99, 91, 255, 0.07);
+    color: var(--primary);
+    font-size: 1.2rem;
+}
+
+.community-empty h3 {
+    margin: 0 0 7px;
+    color: var(--heading);
+    font-size: 1.05rem;
+}
+
+.community-empty p {
+    margin: 0;
+    color: var(--muted);
+    font-size: 0.75rem;
+}
+
+
+/* =========================================================
+   08. BENEFITS
+========================================================= */
+
+.community-benefits {
+    padding: 95px 0;
+    background: var(--white);
+}
+
+.benefits-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+}
+
+.benefit-card {
+    padding: 28px 22px;
+    border: 1px solid var(--border-light);
+    border-radius: 18px;
+    background: var(--white);
+    text-align: center;
+    box-shadow: var(--shadow-xs);
+    transition:
+        transform 0.25s ease,
+        box-shadow 0.25s ease,
+        border-color 0.25s ease;
+}
+
+.benefit-card:hover {
+    transform: translateY(-6px);
+    border-color: rgba(99, 91, 255, 0.16);
+    box-shadow: var(--shadow-sm);
+}
+
+.benefit-icon {
+    width: 50px;
+    height: 50px;
+    display: grid;
+    place-items: center;
+    margin: 0 auto 17px;
+    border-radius: 14px;
+    background: rgba(99, 91, 255, 0.08);
+    color: var(--primary);
+    font-size: 1rem;
+}
+
+.benefit-card h3 {
+    margin: 0 0 9px;
+    color: var(--heading);
+    font-size: 0.88rem;
+}
+
+.benefit-card p {
+    margin: 0;
+    color: var(--muted);
+    font-size: 0.7rem;
+    line-height: 1.7;
+}
+
+
+/* =========================================================
+   09. CTA
+========================================================= */
+
+.community-cta {
+    padding: 35px 0;
+    background: var(--white);
+}
+
+.community-cta-content {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    padding: 32px 35px;
+    border-radius: 23px;
+    background:
+        linear-gradient(
+            135deg,
+            var(--primary),
+            var(--secondary)
+        );
+    box-shadow: var(--shadow-lg);
+}
+
+.community-cta-icon {
+    width: 58px;
+    height: 58px;
+    flex-shrink: 0;
+    display: grid;
+    place-items: center;
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    border-radius: 16px;
+    background: rgba(255, 255, 255, 0.12);
+    color: var(--white);
+    font-size: 1.15rem;
+}
+
+.community-cta-content > div:nth-child(2) {
+    flex: 1;
+}
+
+.community-cta .section-badge {
+    color: rgba(255, 255, 255, 0.8);
+    background: rgba(255, 255, 255, 0.1);
+    border-color: rgba(255, 255, 255, 0.14);
+}
+
+.community-cta h2 {
+    margin: 8px 0 7px;
+    color: var(--white);
+    font-family: "Poppins", sans-serif;
+    font-size: 1.45rem;
+}
+
+.community-cta p {
+    margin: 0;
+    color: rgba(255, 255, 255, 0.75);
+    font-size: 0.74rem;
+    line-height: 1.7;
+}
+
+.community-cta .btn-light {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    flex-shrink: 0;
+}
+
+
+/* =========================================================
+   10. RESPONSIVE — 1100px
+========================================================= */
+
+@media (max-width: 1100px) {
+
+    .category-grid,
+    .community-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .benefits-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+
+/* =========================================================
+   11. RESPONSIVE — 900px
+========================================================= */
+
+@media (max-width: 900px) {
+
+    .community-hero {
+        padding: 85px 0 75px;
+    }
+
+    .community-search-box {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .community-search {
+        width: 100%;
+    }
+
+    .section-heading-row {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .community-cta-content {
+        flex-wrap: wrap;
+    }
+
+}
+
+
+/* =========================================================
+   12. RESPONSIVE — 700px
+========================================================= */
+
+@media (max-width: 700px) {
+
+    .community-hero h1 {
+        font-size: 2.8rem;
+    }
+
+    .community-stats {
+        max-width: 100%;
+    }
+
+    .category-grid,
+    .community-grid,
+    .benefits-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .community-categories,
+    .featured-communities,
+    .community-benefits {
+        padding: 70px 0;
+    }
+
+    .community-cta-content {
+        padding: 27px;
+    }
+
+}
+
+
+/* =========================================================
+   13. RESPONSIVE — 500px
+========================================================= */
+
+@media (max-width: 500px) {
+
+    .community-hero {
+        padding: 65px 0 60px;
+    }
+
+    .community-hero h1 {
+        font-size: 2.25rem;
+    }
+
+    .community-hero-content > p {
+        font-size: 0.8rem;
+    }
+
+    .community-hero-actions {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .community-hero-actions .btn {
+        width: 100%;
+        max-width: 300px;
+    }
+
+    .community-stats {
+        margin-top: 38px;
+        padding: 15px 5px;
+    }
+
+    .community-stat {
+        padding: 5px 8px;
+    }
+
+    .community-stat strong {
+        font-size: 1.05rem;
+    }
+
+    .community-stat span {
+        font-size: 0.58rem;
+    }
+
+    .community-search-box {
+        padding: 22px 18px;
+        border-radius: 17px;
+    }
+
+    .community-search-content h2 {
+        font-size: 1.05rem;
+    }
+
+    .community-filter {
+        width: 100%;
+    }
+
+    .community-filter-btn {
+        flex: 1;
+    }
+
+    .community-cta-content {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .community-cta .btn-light {
+        width: 100%;
+    }
+
+}
+
+
+/* =========================================================
+   14. REDUCED MOTION
+========================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .category-card,
+    .community-card,
+    .benefit-card,
+    .community-filter-btn,
+    .community-card-link i,
+    .category-card > span i {
+        transition: none;
+    }
+
+}
+
+
+/* =========================================================
+   END COMMUNITY CSS
+========================================================= */
+

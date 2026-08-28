@@ -1,0 +1,1261 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="Manage your CampusConnect account, notifications, privacy and preferences.">
+
+    <title>Settings | CampusConnect</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <!-- Global CSS -->
+    <link rel="stylesheet" href="../css/global.css">
+
+    <!-- Settings CSS -->
+    <link rel="stylesheet" href="../css/settings.css">
+</head>
+
+<body class="settings-page">
+
+    <!-- =====================================================
+         SETTINGS LAYOUT
+    ====================================================== -->
+
+    <div class="settings-layout">
+
+        <!-- =================================================
+             SIDEBAR
+        ================================================== -->
+
+        <aside class="settings-sidebar" id="settingsSidebar">
+
+            <!-- Logo -->
+
+            <div class="settings-logo">
+
+                <a href="index.html" class="logo">
+
+                    <span class="logo-icon">
+                        <i class="fa-solid fa-graduation-cap"></i>
+                    </span>
+
+                    <span class="logo-text">
+                        Campus<span>Connect</span>
+                    </span>
+
+                </a>
+
+            </div>
+
+
+            <!-- Profile -->
+
+            <div class="settings-user">
+
+                <div class="settings-avatar">
+                    AB
+                </div>
+
+                <div>
+                    <strong>Ayesha Bilal</strong>
+                    <span>Student Account</span>
+                </div>
+
+            </div>
+
+
+            <!-- Navigation -->
+
+            <nav class="settings-nav">
+
+                <span class="settings-nav-label">
+                    MAIN MENU
+                </span>
+
+                <a href="dashboard.html" class="settings-nav-link">
+
+                    <i class="fa-solid fa-grid-2"></i>
+
+                    <span>Dashboard</span>
+
+                </a>
+
+
+                <a href="events.html" class="settings-nav-link">
+
+                    <i class="fa-regular fa-calendar"></i>
+
+                    <span>Browse Events</span>
+
+                </a>
+
+
+                <a href="event-register.html" class="settings-nav-link">
+
+                    <i class="fa-solid fa-ticket"></i>
+
+                    <span>My Registrations</span>
+
+                </a>
+
+
+                <a href="organizations.html" class="settings-nav-link">
+
+                    <i class="fa-solid fa-building-columns"></i>
+
+                    <span>Organizations</span>
+
+                </a>
+
+
+                <a href="community.html" class="settings-nav-link">
+
+                    <i class="fa-solid fa-users"></i>
+
+                    <span>Community</span>
+
+                </a>
+
+
+                <span class="settings-nav-label settings-nav-space">
+                    ACCOUNT
+                </span>
+
+
+                <a href="profile.html" class="settings-nav-link">
+
+                    <i class="fa-regular fa-user"></i>
+
+                    <span>My Profile</span>
+
+                </a>
+
+
+                <a href="settings.html"
+                    class="settings-nav-link active">
+
+                    <i class="fa-solid fa-gear"></i>
+
+                    <span>Settings</span>
+
+                </a>
+
+            </nav>
+
+
+            <!-- Bottom -->
+
+            <div class="settings-sidebar-bottom">
+
+                <a href="index.html">
+
+                    <i class="fa-solid fa-house"></i>
+
+                    Back to Website
+
+                </a>
+
+                <button type="button" id="settingsLogout">
+
+                    <i class="fa-solid fa-right-from-bracket"></i>
+
+                    Logout
+
+                </button>
+
+            </div>
+
+        </aside>
+
+
+        <!-- =================================================
+             MAIN CONTENT
+        ================================================== -->
+
+        <main class="settings-main">
+
+
+            <!-- =================================================
+                 TOPBAR
+            ================================================== -->
+
+            <header class="settings-topbar">
+
+                <button
+                    type="button"
+                    class="settings-menu-btn"
+                    id="settingsMenuBtn"
+                    aria-label="Open menu">
+
+                    <i class="fa-solid fa-bars"></i>
+
+                </button>
+
+
+                <div class="settings-page-heading">
+
+                    <span>ACCOUNT CENTER</span>
+
+                    <h1>Settings</h1>
+
+                </div>
+
+
+                <div class="settings-top-actions">
+
+                    <a href="dashboard.html"
+                        class="back-dashboard">
+
+                        <i class="fa-solid fa-arrow-left"></i>
+
+                        Dashboard
+
+                    </a>
+
+
+                    <a href="profile.html"
+                        class="settings-top-profile">
+
+                        <span>AB</span>
+
+                    </a>
+
+                </div>
+
+            </header>
+
+
+            <!-- =================================================
+                 SETTINGS CONTENT
+            ================================================== -->
+
+            <div class="settings-content">
+
+
+                <!-- Page Intro -->
+
+                <section class="settings-intro">
+
+                    <div>
+
+                        <span class="settings-intro-label">
+                            ACCOUNT PREFERENCES
+                        </span>
+
+                        <h2>
+                            Manage your account
+                        </h2>
+
+                        <p>
+                            Control your profile, notifications,
+                            privacy and CampusConnect preferences.
+                        </p>
+
+                    </div>
+
+                    <div class="settings-status">
+
+                        <span class="status-dot"></span>
+
+                        Account Active
+
+                    </div>
+
+                </section>
+
+
+                <!-- =================================================
+                     SETTINGS GRID
+                ================================================== -->
+
+                <div class="settings-grid">
+
+
+                    <!-- =================================================
+                         GENERAL SETTINGS
+                    ================================================== -->
+
+                    <section class="settings-card">
+
+                        <div class="settings-card-header">
+
+                            <div class="settings-card-icon purple">
+
+                                <i class="fa-solid fa-sliders"></i>
+
+                            </div>
+
+                            <div>
+
+                                <h3>General</h3>
+
+                                <p>
+                                    Manage your basic account preferences.
+                                </p>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="settings-form">
+
+
+                            <!-- Language -->
+
+                            <div class="settings-field">
+
+                                <div class="field-info">
+
+                                    <strong>Language</strong>
+
+                                    <span>
+                                        Choose your preferred language.
+                                    </span>
+
+                                </div>
+
+                                <select id="languageSelect">
+
+                                    <option value="en">
+                                        English
+                                    </option>
+
+                                    <option value="ur">
+                                        Urdu
+                                    </option>
+
+                                </select>
+
+                            </div>
+
+
+                            <!-- Timezone -->
+
+                            <div class="settings-field">
+
+                                <div class="field-info">
+
+                                    <strong>Time Zone</strong>
+
+                                    <span>
+                                        Used for displaying event times.
+                                    </span>
+
+                                </div>
+
+                                <select id="timezoneSelect">
+
+                                    <option value="pk">
+                                        Pakistan Standard Time
+                                    </option>
+
+                                    <option value="utc">
+                                        UTC
+                                    </option>
+
+                                </select>
+
+                            </div>
+
+
+                            <!-- Event Reminder -->
+
+                            <div class="settings-field">
+
+                                <div class="field-info">
+
+                                    <strong>Event Reminders</strong>
+
+                                    <span>
+                                        Get reminders before registered events.
+                                    </span>
+
+                                </div>
+
+                                <label class="settings-switch">
+
+                                    <input
+                                        type="checkbox"
+                                        id="eventReminder"
+                                        checked>
+
+                                    <span class="switch-slider"></span>
+
+                                </label>
+
+                            </div>
+
+                        </div>
+
+                    </section>
+
+
+
+                    <!-- =================================================
+                         NOTIFICATION SETTINGS
+                    ================================================== -->
+
+                    <section class="settings-card">
+
+                        <div class="settings-card-header">
+
+                            <div class="settings-card-icon blue">
+
+                                <i class="fa-regular fa-bell"></i>
+
+                            </div>
+
+                            <div>
+
+                                <h3>Notifications</h3>
+
+                                <p>
+                                    Decide what notifications you receive.
+                                </p>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="settings-form">
+
+
+                            <div class="settings-field">
+
+                                <div class="field-info">
+
+                                    <strong>Event Updates</strong>
+
+                                    <span>
+                                        Receive updates about your events.
+                                    </span>
+
+                                </div>
+
+                                <label class="settings-switch">
+
+                                    <input
+                                        type="checkbox"
+                                        checked>
+
+                                    <span class="switch-slider"></span>
+
+                                </label>
+
+                            </div>
+
+
+                            <div class="settings-field">
+
+                                <div class="field-info">
+
+                                    <strong>New Events</strong>
+
+                                    <span>
+                                        Get notified about new campus events.
+                                    </span>
+
+                                </div>
+
+                                <label class="settings-switch">
+
+                                    <input
+                                        type="checkbox"
+                                        checked>
+
+                                    <span class="switch-slider"></span>
+
+                                </label>
+
+                            </div>
+
+
+                            <div class="settings-field">
+
+                                <div class="field-info">
+
+                                    <strong>Community Activity</strong>
+
+                                    <span>
+                                        Notifications from joined communities.
+                                    </span>
+
+                                </div>
+
+                                <label class="settings-switch">
+
+                                    <input
+                                        type="checkbox"
+                                        checked>
+
+                                    <span class="switch-slider"></span>
+
+                                </label>
+
+                            </div>
+
+
+                            <div class="settings-field">
+
+                                <div class="field-info">
+
+                                    <strong>Email Notifications</strong>
+
+                                    <span>
+                                        Receive important updates by email.
+                                    </span>
+
+                                </div>
+
+                                <label class="settings-switch">
+
+                                    <input
+                                        type="checkbox">
+
+                                    <span class="switch-slider"></span>
+
+                                </label>
+
+                            </div>
+
+                        </div>
+
+                    </section>
+
+
+
+                    <!-- =================================================
+                         PRIVACY
+                    ================================================== -->
+
+                    <section class="settings-card">
+
+                        <div class="settings-card-header">
+
+                            <div class="settings-card-icon green">
+
+                                <i class="fa-solid fa-shield-halved"></i>
+
+                            </div>
+
+                            <div>
+
+                                <h3>Privacy</h3>
+
+                                <p>
+                                    Control how your information is shared.
+                                </p>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="settings-form">
+
+
+                            <div class="settings-field">
+
+                                <div class="field-info">
+
+                                    <strong>Profile Visibility</strong>
+
+                                    <span>
+                                        Allow other students to view your profile.
+                                    </span>
+
+                                </div>
+
+                                <label class="settings-switch">
+
+                                    <input
+                                        type="checkbox"
+                                        checked>
+
+                                    <span class="switch-slider"></span>
+
+                                </label>
+
+                            </div>
+
+
+                            <div class="settings-field">
+
+                                <div class="field-info">
+
+                                    <strong>Show Event Activity</strong>
+
+                                    <span>
+                                        Display your public event participation.
+                                    </span>
+
+                                </div>
+
+                                <label class="settings-switch">
+
+                                    <input
+                                        type="checkbox">
+
+                                    <span class="switch-slider"></span>
+
+                                </label>
+
+                            </div>
+
+
+                            <div class="settings-field">
+
+                                <div class="field-info">
+
+                                    <strong>Community Discoverability</strong>
+
+                                    <span>
+                                        Let communities find your profile.
+                                    </span>
+
+                                </div>
+
+                                <label class="settings-switch">
+
+                                    <input
+                                        type="checkbox"
+                                        checked>
+
+                                    <span class="switch-slider"></span>
+
+                                </label>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="settings-card-footer">
+
+                            <a href="privacy.html">
+                                Read Privacy Policy
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </a>
+
+                        </div>
+
+                    </section>
+
+
+
+                    <!-- =================================================
+                         SECURITY
+                    ================================================== -->
+
+                    <section class="settings-card">
+
+                        <div class="settings-card-header">
+
+                            <div class="settings-card-icon orange">
+
+                                <i class="fa-solid fa-lock"></i>
+
+                            </div>
+
+                            <div>
+
+                                <h3>Security</h3>
+
+                                <p>
+                                    Keep your CampusConnect account secure.
+                                </p>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="security-list">
+
+
+                            <div class="security-item">
+
+                                <div class="security-item-icon">
+
+                                    <i class="fa-solid fa-key"></i>
+
+                                </div>
+
+                                <div>
+
+                                    <strong>
+                                        Password
+                                    </strong>
+
+                                    <span>
+                                        Last changed recently
+                                    </span>
+
+                                </div>
+
+                                <a href="forgot-password.html">
+                                    Change
+                                </a>
+
+                            </div>
+
+
+                            <div class="security-item">
+
+                                <div class="security-item-icon">
+
+                                    <i class="fa-solid fa-mobile-screen"></i>
+
+                                </div>
+
+                                <div>
+
+                                    <strong>
+                                        Two-Factor Authentication
+                                    </strong>
+
+                                    <span>
+                                        Add an extra layer of protection.
+                                    </span>
+
+                                </div>
+
+                                <button
+                                    type="button"
+                                    class="security-action"
+                                    id="twoFactorBtn">
+
+                                    Enable
+
+                                </button>
+
+                            </div>
+
+
+                            <div class="security-item">
+
+                                <div class="security-item-icon">
+
+                                    <i class="fa-solid fa-clock-rotate-left"></i>
+
+                                </div>
+
+                                <div>
+
+                                    <strong>
+                                        Login Activity
+                                    </strong>
+
+                                    <span>
+                                        Review recent account activity.
+                                    </span>
+
+                                </div>
+
+                                <button
+                                    type="button"
+                                    class="security-action"
+                                    id="activityBtn">
+
+                                    View
+
+                                </button>
+
+                            </div>
+
+                        </div>
+
+                    </section>
+
+
+
+                    <!-- =================================================
+                         APPEARANCE
+                    ================================================== -->
+
+                    <section class="settings-card">
+
+                        <div class="settings-card-header">
+
+                            <div class="settings-card-icon pink">
+
+                                <i class="fa-solid fa-palette"></i>
+
+                            </div>
+
+                            <div>
+
+                                <h3>Appearance</h3>
+
+                                <p>
+                                    Customize your CampusConnect experience.
+                                </p>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="appearance-options">
+
+
+                            <button
+                                type="button"
+                                class="appearance-option active"
+                                data-theme="light">
+
+                                <span class="appearance-preview light-preview">
+
+                                    <span></span>
+                                    <span></span>
+                                    <span></span>
+
+                                </span>
+
+                                <strong>
+                                    Light
+                                </strong>
+
+                                <i class="fa-solid fa-check"></i>
+
+                            </button>
+
+
+                            <button
+                                type="button"
+                                class="appearance-option"
+                                data-theme="dark">
+
+                                <span class="appearance-preview dark-preview">
+
+                                    <span></span>
+                                    <span></span>
+                                    <span></span>
+
+                                </span>
+
+                                <strong>
+                                    Dark
+                                </strong>
+
+                                <i class="fa-solid fa-check"></i>
+
+                            </button>
+
+
+                            <button
+                                type="button"
+                                class="appearance-option"
+                                data-theme="system">
+
+                                <span class="appearance-preview system-preview">
+
+                                    <span></span>
+                                    <span></span>
+                                    <span></span>
+
+                                </span>
+
+                                <strong>
+                                    System
+                                </strong>
+
+                                <i class="fa-solid fa-check"></i>
+
+                            </button>
+
+                        </div>
+
+                    </section>
+
+
+
+                    <!-- =================================================
+                         DANGER ZONE
+                    ================================================== -->
+
+                    <section class="settings-card danger-card">
+
+                        <div class="settings-card-header">
+
+                            <div class="settings-card-icon red">
+
+                                <i class="fa-solid fa-triangle-exclamation"></i>
+
+                            </div>
+
+                            <div>
+
+                                <h3>Danger Zone</h3>
+
+                                <p>
+                                    Actions here can permanently affect your account.
+                                </p>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="danger-content">
+
+                            <div>
+
+                                <strong>
+                                    Delete Account
+                                </strong>
+
+                                <p>
+                                    Permanently delete your CampusConnect
+                                    account and associated data.
+                                </p>
+
+                            </div>
+
+
+                            <button
+                                type="button"
+                                class="delete-account-btn"
+                                id="deleteAccountBtn">
+
+                                Delete Account
+
+                            </button>
+
+                        </div>
+
+                    </section>
+
+                </div>
+
+
+
+                <!-- =================================================
+                     SAVE BAR
+                ================================================== -->
+
+                <div class="settings-save-bar">
+
+                    <div>
+
+                        <i class="fa-solid fa-circle-info"></i>
+
+                        <span>
+                            Changes are saved automatically.
+                        </span>
+
+                    </div>
+
+
+                    <div class="save-actions">
+
+                        <button
+                            type="button"
+                            class="cancel-settings"
+                            id="resetSettings">
+
+                            Reset
+
+                        </button>
+
+                        <button
+                            type="button"
+                            class="save-settings"
+                            id="saveSettings">
+
+                            <i class="fa-solid fa-check"></i>
+
+                            Save Changes
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- =================================================
+                     FOOTER
+                ================================================== -->
+
+                <footer class="settings-footer">
+
+                    <div>
+
+                        <a href="privacy.html">
+                            Privacy
+                        </a>
+
+                        <a href="terms.html">
+                            Terms
+                        </a>
+
+                        <a href="contact.html">
+                            Help & Support
+                        </a>
+
+                    </div>
+
+                    <span>
+                        © 2026 CampusConnect
+                    </span>
+
+                </footer>
+
+            </div>
+
+        </main>
+
+    </div>
+
+
+
+    <!-- =====================================================
+         MOBILE OVERLAY
+    ====================================================== -->
+
+    <div
+        class="settings-overlay"
+        id="settingsOverlay">
+    </div>
+
+
+
+    <!-- =====================================================
+         JAVASCRIPT
+    ====================================================== -->
+
+    <script>
+
+        const settingsMenuBtn =
+            document.getElementById("settingsMenuBtn");
+
+        const settingsSidebar =
+            document.getElementById("settingsSidebar");
+
+        const settingsOverlay =
+            document.getElementById("settingsOverlay");
+
+
+        /* Mobile Sidebar */
+
+        if (settingsMenuBtn) {
+
+            settingsMenuBtn.addEventListener("click", () => {
+
+                settingsSidebar.classList.toggle("open");
+
+                settingsOverlay.classList.toggle("active");
+
+            });
+
+        }
+
+
+        if (settingsOverlay) {
+
+            settingsOverlay.addEventListener("click", () => {
+
+                settingsSidebar.classList.remove("open");
+
+                settingsOverlay.classList.remove("active");
+
+            });
+
+        }
+
+
+        /* Save Settings */
+
+        const saveSettings =
+            document.getElementById("saveSettings");
+
+        if (saveSettings) {
+
+            saveSettings.addEventListener("click", () => {
+
+                saveSettings.innerHTML =
+                    '<i class="fa-solid fa-check"></i> Saved';
+
+                setTimeout(() => {
+
+                    saveSettings.innerHTML =
+                        '<i class="fa-solid fa-check"></i> Save Changes';
+
+                }, 1800);
+
+            });
+
+        }
+
+
+        /* Reset */
+
+        const resetSettings =
+            document.getElementById("resetSettings");
+
+        if (resetSettings) {
+
+            resetSettings.addEventListener("click", () => {
+
+                const confirmed =
+                    confirm(
+                        "Reset your settings to the default values?"
+                    );
+
+                if (confirmed) {
+
+                    window.location.reload();
+
+                }
+
+            });
+
+        }
+
+
+        /* Appearance */
+
+        const appearanceOptions =
+            document.querySelectorAll(".appearance-option");
+
+        appearanceOptions.forEach(option => {
+
+            option.addEventListener("click", () => {
+
+                appearanceOptions.forEach(item => {
+
+                    item.classList.remove("active");
+
+                });
+
+                option.classList.add("active");
+
+            });
+
+        });
+
+
+        /* Two Factor */
+
+        const twoFactorBtn =
+            document.getElementById("twoFactorBtn");
+
+        if (twoFactorBtn) {
+
+            twoFactorBtn.addEventListener("click", () => {
+
+                if (twoFactorBtn.textContent.trim() === "Enable") {
+
+                    twoFactorBtn.textContent = "Enabled";
+
+                    twoFactorBtn.classList.add("enabled");
+
+                } else {
+
+                    twoFactorBtn.textContent = "Enable";
+
+                    twoFactorBtn.classList.remove("enabled");
+
+                }
+
+            });
+
+        }
+
+
+        /* Login Activity */
+
+        const activityBtn =
+            document.getElementById("activityBtn");
+
+        if (activityBtn) {
+
+            activityBtn.addEventListener("click", () => {
+
+                alert(
+                    "Login activity will be available when authentication is connected."
+                );
+
+            });
+
+        }
+
+
+        /* Delete Account */
+
+        const deleteAccountBtn =
+            document.getElementById("deleteAccountBtn");
+
+        if (deleteAccountBtn) {
+
+            deleteAccountBtn.addEventListener("click", () => {
+
+                const confirmed =
+                    confirm(
+                        "Are you sure you want to delete your CampusConnect account? This action cannot be undone."
+                    );
+
+                if (confirmed) {
+
+                    alert(
+                        "Account deletion will be processed after backend authentication is connected."
+                    );
+
+                }
+
+            });
+
+        }
+
+
+        /* Logout */
+
+        const settingsLogout =
+            document.getElementById("settingsLogout");
+
+        if (settingsLogout) {
+
+            settingsLogout.addEventListener("click", () => {
+
+                const confirmed =
+                    confirm(
+                        "Are you sure you want to logout?"
+                    );
+
+                if (confirmed) {
+
+                    window.location.href = "login.html";
+
+                }
+
+            });
+
+        }
+
+    </script>
+
+</body>
+
+</html>
+
+

@@ -1,0 +1,749 @@
+/* =========================================================
+   CAMPUSCONNECT
+   PRIVACY POLICY PAGE
+   Premium Professional Responsive CSS
+========================================================= */
+
+
+/* =========================================================
+   01. PRIVACY HERO
+========================================================= */
+
+.privacy-hero {
+    position: relative;
+    overflow: hidden;
+    padding: 105px 0 90px;
+    background:
+        radial-gradient(
+            circle at 82% 18%,
+            rgba(99, 91, 255, 0.14),
+            transparent 30%
+        ),
+        radial-gradient(
+            circle at 15% 85%,
+            rgba(99, 91, 255, 0.06),
+            transparent 28%
+        ),
+        linear-gradient(
+            180deg,
+            #ffffff 0%,
+            #f7f8fc 100%
+        );
+}
+
+.privacy-hero::before {
+    content: "";
+    position: absolute;
+    width: 420px;
+    height: 420px;
+    top: -230px;
+    right: -100px;
+    border-radius: 50%;
+    border: 1px solid rgba(99, 91, 255, 0.08);
+    box-shadow:
+        0 0 0 45px rgba(99, 91, 255, 0.025),
+        0 0 0 90px rgba(99, 91, 255, 0.018);
+    pointer-events: none;
+}
+
+.privacy-hero::after {
+    content: "";
+    position: absolute;
+    width: 180px;
+    height: 180px;
+    bottom: -90px;
+    left: 7%;
+    border-radius: 50%;
+    background: rgba(99, 91, 255, 0.035);
+    pointer-events: none;
+}
+
+.privacy-hero-content {
+    position: relative;
+    z-index: 1;
+    max-width: 820px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.privacy-hero .section-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 22px;
+}
+
+.privacy-hero h1 {
+    margin: 0 0 20px;
+    color: var(--heading);
+    font-family: "Poppins", sans-serif;
+    font-size: clamp(2.8rem, 6vw, 4.7rem);
+    font-weight: 800;
+    line-height: 1.05;
+    letter-spacing: -0.05em;
+}
+
+.privacy-hero h1 span {
+    background: linear-gradient(
+        135deg,
+        var(--primary),
+        var(--secondary)
+    );
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.privacy-hero-content > p {
+    max-width: 670px;
+    margin: 0 auto 25px;
+    color: var(--muted);
+    font-size: 0.98rem;
+    line-height: 1.85;
+}
+
+.privacy-updated {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 9px 14px;
+    border: 1px solid var(--border-light);
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.8);
+    color: var(--muted);
+    font-size: 0.7rem;
+    font-weight: 600;
+    box-shadow: var(--shadow-xs);
+}
+
+.privacy-updated i {
+    color: var(--primary);
+}
+
+
+/* =========================================================
+   02. PRIVACY SECTION
+========================================================= */
+
+.privacy-section {
+    padding: 90px 0 110px;
+    background: #f8fafc;
+}
+
+.privacy-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 285px;
+    align-items: start;
+    gap: 55px;
+}
+
+
+/* =========================================================
+   03. PRIVACY CONTENT
+========================================================= */
+
+.privacy-content {
+    min-width: 0;
+    padding: 42px;
+    border: 1px solid var(--border-light);
+    border-radius: 24px;
+    background: var(--white);
+    box-shadow: var(--shadow-sm);
+}
+
+.privacy-block {
+    display: grid;
+    grid-template-columns: 52px minmax(0, 1fr);
+    gap: 20px;
+    padding: 38px 0;
+    border-bottom: 1px solid var(--border-light);
+}
+
+.privacy-block:first-child {
+    padding-top: 0;
+}
+
+.privacy-block:last-child {
+    padding-bottom: 0;
+    border-bottom: 0;
+}
+
+.privacy-number {
+    width: 44px;
+    height: 44px;
+    display: grid;
+    place-items: center;
+    border: 1px solid rgba(99, 91, 255, 0.12);
+    border-radius: 13px;
+    background: rgba(99, 91, 255, 0.07);
+    color: var(--primary);
+    font-size: 0.7rem;
+    font-weight: 800;
+}
+
+.privacy-block h2 {
+    margin: 0 0 14px;
+    color: var(--heading);
+    font-family: "Poppins", sans-serif;
+    font-size: 1.35rem;
+    line-height: 1.35;
+    letter-spacing: -0.02em;
+}
+
+.privacy-block p {
+    margin: 0 0 14px;
+    color: var(--muted);
+    font-size: 0.82rem;
+    line-height: 1.85;
+}
+
+.privacy-block p:last-child {
+    margin-bottom: 0;
+}
+
+
+/* =========================================================
+   04. INFORMATION LIST
+========================================================= */
+
+.privacy-list {
+    display: grid;
+    gap: 12px;
+    margin-top: 24px;
+}
+
+.privacy-list > div {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+    padding: 17px;
+    border: 1px solid var(--border-light);
+    border-radius: 15px;
+    background: var(--surface-soft);
+    transition:
+        transform 0.25s ease,
+        border-color 0.25s ease,
+        box-shadow 0.25s ease;
+}
+
+.privacy-list > div:hover {
+    transform: translateY(-2px);
+    border-color: rgba(99, 91, 255, 0.18);
+    box-shadow: var(--shadow-xs);
+}
+
+.privacy-list > div > i {
+    width: 38px;
+    height: 38px;
+    flex-shrink: 0;
+    display: grid;
+    place-items: center;
+    border-radius: 11px;
+    background: rgba(99, 91, 255, 0.08);
+    color: var(--primary);
+    font-size: 0.85rem;
+}
+
+.privacy-list h3 {
+    margin: 1px 0 5px;
+    color: var(--heading);
+    font-size: 0.82rem;
+    font-weight: 700;
+}
+
+.privacy-list p {
+    margin: 0;
+    font-size: 0.73rem;
+    line-height: 1.65;
+}
+
+
+/* =========================================================
+   05. CHECK LIST
+========================================================= */
+
+.privacy-check-list {
+    display: grid;
+    gap: 12px;
+    margin: 22px 0 0;
+    padding: 0;
+    list-style: none;
+}
+
+.privacy-check-list li {
+    display: flex;
+    align-items: flex-start;
+    gap: 11px;
+    color: var(--muted);
+    font-size: 0.79rem;
+    line-height: 1.6;
+}
+
+.privacy-check-list i {
+    width: 19px;
+    height: 19px;
+    flex-shrink: 0;
+    display: grid;
+    place-items: center;
+    margin-top: 1px;
+    border-radius: 50%;
+    background: rgba(99, 91, 255, 0.09);
+    color: var(--primary);
+    font-size: 0.55rem;
+}
+
+
+/* =========================================================
+   06. PRIVACY NOTE
+========================================================= */
+
+.privacy-note {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    margin-top: 22px;
+    padding: 16px 17px;
+    border: 1px solid rgba(99, 91, 255, 0.12);
+    border-radius: 14px;
+    background: rgba(99, 91, 255, 0.045);
+}
+
+.privacy-note > i {
+    margin-top: 2px;
+    color: var(--primary);
+    font-size: 0.9rem;
+}
+
+.privacy-note p {
+    margin: 0;
+    font-size: 0.75rem;
+}
+
+
+/* =========================================================
+   07. RIGHTS GRID
+========================================================= */
+
+.rights-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 13px;
+    margin-top: 24px;
+}
+
+.right-card {
+    padding: 20px 17px;
+    border: 1px solid var(--border-light);
+    border-radius: 15px;
+    background: var(--surface-soft);
+    transition:
+        transform 0.25s ease,
+        border-color 0.25s ease,
+        box-shadow 0.25s ease;
+}
+
+.right-card:hover {
+    transform: translateY(-4px);
+    border-color: rgba(99, 91, 255, 0.2);
+    box-shadow: var(--shadow-sm);
+}
+
+.right-card > i {
+    width: 38px;
+    height: 38px;
+    display: grid;
+    place-items: center;
+    margin-bottom: 13px;
+    border-radius: 11px;
+    background: rgba(99, 91, 255, 0.08);
+    color: var(--primary);
+    font-size: 0.82rem;
+}
+
+.right-card h3 {
+    margin: 0 0 6px;
+    color: var(--heading);
+    font-size: 0.8rem;
+    font-weight: 700;
+}
+
+.right-card p {
+    margin: 0;
+    font-size: 0.7rem;
+    line-height: 1.65;
+}
+
+
+/* =========================================================
+   08. CONTACT BLOCK
+========================================================= */
+
+.privacy-contact-block {
+    margin-top: 0;
+    padding: 38px 0 0;
+}
+
+.privacy-contact-block p {
+    max-width: 650px;
+    margin-bottom: 20px;
+}
+
+.privacy-contact-block .btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+}
+
+
+/* =========================================================
+   09. SIDEBAR
+========================================================= */
+
+.privacy-sidebar {
+    position: sticky;
+    top: 105px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.privacy-nav-card {
+    overflow: hidden;
+    border: 1px solid var(--border-light);
+    border-radius: 20px;
+    background: var(--white);
+    box-shadow: var(--shadow-sm);
+}
+
+.privacy-nav-card h3 {
+    margin: 0;
+    padding: 20px 21px;
+    border-bottom: 1px solid var(--border-light);
+    color: var(--heading);
+    font-size: 0.82rem;
+    font-weight: 800;
+}
+
+.privacy-nav-card nav {
+    display: flex;
+    flex-direction: column;
+    padding: 9px;
+}
+
+.privacy-nav-card nav a {
+    position: relative;
+    display: flex;
+    align-items: center;
+    min-height: 38px;
+    padding: 8px 12px;
+    border-radius: 9px;
+    color: var(--muted);
+    font-size: 0.7rem;
+    font-weight: 600;
+    text-decoration: none;
+    transition:
+        color 0.2s ease,
+        background 0.2s ease,
+        padding-left 0.2s ease;
+}
+
+.privacy-nav-card nav a:hover {
+    padding-left: 16px;
+    background: rgba(99, 91, 255, 0.07);
+    color: var(--primary);
+}
+
+
+/* =========================================================
+   10. SECURITY CARD
+========================================================= */
+
+.privacy-security-card {
+    position: relative;
+    overflow: hidden;
+    padding: 25px;
+    border: 1px solid rgba(99, 91, 255, 0.12);
+    border-radius: 20px;
+    background:
+        linear-gradient(
+            145deg,
+            rgba(99, 91, 255, 0.1),
+            rgba(255, 255, 255, 0.95)
+        );
+    box-shadow: var(--shadow-sm);
+}
+
+.privacy-security-card::before {
+    content: "";
+    position: absolute;
+    width: 120px;
+    height: 120px;
+    top: -65px;
+    right: -50px;
+    border-radius: 50%;
+    background: rgba(99, 91, 255, 0.08);
+}
+
+.privacy-security-icon {
+    position: relative;
+    width: 46px;
+    height: 46px;
+    display: grid;
+    place-items: center;
+    margin-bottom: 17px;
+    border-radius: 14px;
+    background: rgba(99, 91, 255, 0.1);
+    color: var(--primary);
+    font-size: 1rem;
+}
+
+.privacy-security-card h3 {
+    position: relative;
+    margin: 0 0 8px;
+    color: var(--heading);
+    font-size: 0.9rem;
+    font-weight: 800;
+}
+
+.privacy-security-card p {
+    position: relative;
+    margin: 0;
+    color: var(--muted);
+    font-size: 0.72rem;
+    line-height: 1.7;
+}
+
+
+/* =========================================================
+   11. SMOOTH ANCHOR SCROLL
+========================================================= */
+
+html {
+    scroll-behavior: smooth;
+}
+
+.privacy-block {
+    scroll-margin-top: 110px;
+}
+
+
+/* =========================================================
+   12. RESPONSIVE — 1100px
+========================================================= */
+
+@media (max-width: 1100px) {
+
+    .privacy-layout {
+        grid-template-columns: minmax(0, 1fr) 245px;
+        gap: 30px;
+    }
+
+    .privacy-content {
+        padding: 34px;
+    }
+
+    .rights-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+}
+
+
+/* =========================================================
+   13. RESPONSIVE — 900px
+========================================================= */
+
+@media (max-width: 900px) {
+
+    .privacy-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .privacy-sidebar {
+        position: static;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        align-items: start;
+    }
+
+    .privacy-nav-card {
+        height: fit-content;
+    }
+
+}
+
+
+/* =========================================================
+   14. RESPONSIVE — 760px
+========================================================= */
+
+@media (max-width: 760px) {
+
+    .privacy-hero {
+        padding: 75px 0 65px;
+    }
+
+    .privacy-hero h1 {
+        font-size: 3rem;
+    }
+
+    .privacy-hero-content > p {
+        font-size: 0.88rem;
+    }
+
+    .privacy-section {
+        padding: 65px 0 80px;
+    }
+
+    .privacy-content {
+        padding: 27px;
+        border-radius: 20px;
+    }
+
+    .privacy-block {
+        grid-template-columns: 42px minmax(0, 1fr);
+        gap: 15px;
+        padding: 30px 0;
+    }
+
+    .privacy-number {
+        width: 38px;
+        height: 38px;
+        border-radius: 11px;
+        font-size: 0.62rem;
+    }
+
+    .privacy-block h2 {
+        font-size: 1.18rem;
+    }
+
+    .rights-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .privacy-sidebar {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+
+/* =========================================================
+   15. RESPONSIVE — 480px
+========================================================= */
+
+@media (max-width: 480px) {
+
+    .privacy-hero {
+        padding: 60px 0 55px;
+    }
+
+    .privacy-hero h1 {
+        font-size: 2.35rem;
+        letter-spacing: -0.04em;
+    }
+
+    .privacy-hero-content > p {
+        font-size: 0.8rem;
+        line-height: 1.7;
+    }
+
+    .privacy-updated {
+        font-size: 0.63rem;
+    }
+
+    .privacy-section {
+        padding: 50px 0 65px;
+    }
+
+    .privacy-content {
+        padding: 21px;
+        border-radius: 17px;
+    }
+
+    .privacy-block {
+        grid-template-columns: 1fr;
+        gap: 13px;
+        padding: 27px 0;
+    }
+
+    .privacy-block:first-child {
+        padding-top: 0;
+    }
+
+    .privacy-number {
+        width: 36px;
+        height: 36px;
+    }
+
+    .privacy-block h2 {
+        font-size: 1.08rem;
+    }
+
+    .privacy-block p {
+        font-size: 0.75rem;
+        line-height: 1.75;
+    }
+
+    .privacy-list > div {
+        padding: 14px;
+    }
+
+    .privacy-list > div > i {
+        width: 34px;
+        height: 34px;
+    }
+
+    .privacy-list h3 {
+        font-size: 0.76rem;
+    }
+
+    .privacy-list p {
+        font-size: 0.68rem;
+    }
+
+    .privacy-check-list li {
+        font-size: 0.72rem;
+    }
+
+    .privacy-note {
+        padding: 13px;
+    }
+
+    .privacy-note p {
+        font-size: 0.68rem;
+    }
+
+    .right-card {
+        padding: 17px;
+    }
+
+    .privacy-security-card {
+        padding: 21px;
+    }
+
+}
+
+
+/* =========================================================
+   16. REDUCED MOTION
+========================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    html {
+        scroll-behavior: auto;
+    }
+
+    .privacy-list > div,
+    .right-card,
+    .privacy-nav-card nav a {
+        transition: none;
+    }
+
+}
+
+
+/* =========================================================
+   END PRIVACY CSS
+========================================================= */

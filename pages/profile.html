@@ -1,0 +1,1385 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <meta
+        name="description"
+        content="CampusConnect student profile and account dashboard.">
+
+    <meta
+        name="author"
+        content="CampusConnect">
+
+    <title>My Profile | CampusConnect</title>
+
+
+    <!-- =====================================================
+         GOOGLE FONTS
+    ====================================================== -->
+
+    <link
+        rel="preconnect"
+        href="https://fonts.googleapis.com">
+
+    <link
+        rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@500;600;700;800&display=swap"
+        rel="stylesheet">
+
+
+    <!-- =====================================================
+         FONT AWESOME
+    ====================================================== -->
+
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+
+    <!-- =====================================================
+         GLOBAL CSS
+    ====================================================== -->
+
+    <link
+        rel="stylesheet"
+        href="../css/global.css">
+
+
+    <!-- =====================================================
+         PROFILE CSS
+    ====================================================== -->
+
+    <link
+        rel="stylesheet"
+        href="../css/profile.css">
+
+</head>
+
+
+<body>
+
+
+    <!-- =====================================================
+         HEADER
+    ====================================================== -->
+
+    <header class="site-header">
+
+        <div class="container header-container">
+
+
+            <!-- LOGO -->
+
+            <a
+                href="index.html"
+                class="logo">
+
+                <span class="logo-icon">
+
+                    <i class="fa-solid fa-graduation-cap"></i>
+
+                </span>
+
+                <span class="logo-text">
+
+                    Campus<span>Connect</span>
+
+                </span>
+
+            </a>
+
+
+            <!-- NAVIGATION -->
+
+            <nav class="main-nav">
+
+                <a href="index.html">
+                    Home
+                </a>
+
+                <a href="events.html">
+                    Events
+                </a>
+
+                <a href="about.html">
+                    About
+                </a>
+
+                <a href="contact.html">
+                    Contact
+                </a>
+
+                <a href="gallery.html">
+                    Gallery
+                </a>
+
+                <a href="organizations.html">
+                    Organizations
+                </a>
+
+            </nav>
+
+
+            <!-- HEADER PROFILE -->
+
+            <div class="header-profile">
+
+                <a
+                    href="profile.html"
+                    class="profile-mini">
+
+                    <span class="profile-mini-avatar">
+
+                        <i class="fa-solid fa-user"></i>
+
+                    </span>
+
+                    <span class="profile-mini-name">
+
+                        My Account
+
+                    </span>
+
+                </a>
+
+            </div>
+
+
+            <!-- MOBILE MENU -->
+
+            <button
+                class="mobile-menu-btn"
+                id="mobileMenuBtn"
+                aria-label="Open navigation menu">
+
+                <i class="fa-solid fa-bars"></i>
+
+            </button>
+
+        </div>
+
+    </header>
+
+
+
+    <!-- =====================================================
+         MAIN
+    ====================================================== -->
+
+    <main class="profile-page">
+
+        <div class="container">
+
+
+            <!-- =================================================
+                 PROFILE HERO
+            ================================================== -->
+
+            <section class="profile-hero">
+
+
+                <!-- =================================================
+                     COVER / BACKGROUND IMAGE
+                ================================================== -->
+
+                <div class="profile-cover">
+
+                    <button
+                        type="button"
+                        class="cover-edit"
+                        id="coverEditBtn"
+                        aria-label="Change cover photo">
+
+                        <i class="fa-solid fa-camera"></i>
+
+                        <span>
+                            Change Cover
+                        </span>
+
+                    </button>
+
+                </div>
+
+
+                <!-- =================================================
+                     PROFILE HERO CONTENT
+                ================================================== -->
+
+                <div class="profile-hero-content">
+
+
+                    <!-- PROFILE AVATAR -->
+
+                    <div class="profile-avatar">
+
+                        <span>
+
+                            <i class="fa-solid fa-user"></i>
+
+                        </span>
+
+
+                        <button
+                            type="button"
+                            class="avatar-edit"
+                            id="avatarEditBtn"
+                            aria-label="Change profile photo">
+
+                            <i class="fa-solid fa-camera"></i>
+
+                        </button>
+
+                    </div>
+
+
+                    <!-- USER INFORMATION -->
+
+                    <div class="profile-main-info">
+
+
+                        <span class="profile-status">
+
+                            <i class="fa-solid fa-circle"></i>
+
+                            Active Student
+
+                        </span>
+
+
+                        <h1>
+                            Alex Student
+                        </h1>
+
+
+                        <p>
+                            Computer Science Student
+                        </p>
+
+
+                        <div class="profile-location">
+
+
+                            <span>
+
+                                <i
+                                    class="fa-solid fa-building-columns">
+                                </i>
+
+                                CampusConnect University
+
+                            </span>
+
+
+                            <span>
+
+                                <i
+                                    class="fa-solid fa-location-dot">
+                                </i>
+
+                                University Campus
+
+                            </span>
+
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- PROFILE ACTIONS -->
+
+                    <div class="profile-actions">
+
+
+                        <button
+                            type="button"
+                            class="btn btn-outline"
+                            id="editProfileBtn">
+
+                            <i class="fa-solid fa-pen"></i>
+
+                            Edit Profile
+
+                        </button>
+
+
+                        <a
+                            href="events.html"
+                            class="btn btn-primary">
+
+                            <i
+                                class="fa-solid fa-calendar-plus">
+                            </i>
+
+                            Explore Events
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+
+            <!-- =================================================
+                 PROFILE LAYOUT
+            ================================================== -->
+
+            <div class="profile-layout">
+
+
+                <!-- =================================================
+                     SIDEBAR
+                ================================================== -->
+
+                <aside class="profile-sidebar">
+
+
+                    <div class="profile-nav-card">
+
+
+                        <div class="profile-nav-title">
+
+                            <span>
+                                Account
+                            </span>
+
+                        </div>
+
+
+                        <nav class="profile-nav">
+
+
+                            <a
+                                href="#overview"
+                                class="active">
+
+                                <i
+                                    class="fa-solid fa-grid-2">
+                                </i>
+
+                                Overview
+
+                            </a>
+
+
+                            <a href="#events">
+
+                                <i
+                                    class="fa-regular fa-calendar">
+                                </i>
+
+                                My Events
+
+                            </a>
+
+
+                            <a href="#saved">
+
+                                <i
+                                    class="fa-regular fa-bookmark">
+                                </i>
+
+                                Saved Events
+
+                            </a>
+
+
+                            <a href="#activity">
+
+                                <i
+                                    class="fa-solid fa-chart-line">
+                                </i>
+
+                                Activity
+
+                            </a>
+
+
+                            <a href="#settings">
+
+                                <i
+                                    class="fa-solid fa-gear">
+                                </i>
+
+                                Settings
+
+                            </a>
+
+                        </nav>
+
+
+                        <div class="profile-sidebar-divider">
+                        </div>
+
+
+                        <a
+                            href="index.html"
+                            class="profile-logout">
+
+                            <i
+                                class="fa-solid fa-arrow-right-from-bracket">
+                            </i>
+
+                            Logout
+
+                        </a>
+
+                    </div>
+
+
+                    <!-- HELP CARD -->
+
+                    <div class="profile-help-card">
+
+
+                        <div class="profile-help-icon">
+
+                            <i
+                                class="fa-solid fa-circle-question">
+                            </i>
+
+                        </div>
+
+
+                        <h3>
+                            Need Help?
+                        </h3>
+
+
+                        <p>
+
+                            Have questions about your account
+                            or campus events?
+
+                        </p>
+
+
+                        <a href="contact.html">
+
+                            Contact Support
+
+                            <i
+                                class="fa-solid fa-arrow-right">
+                            </i>
+
+                        </a>
+
+                    </div>
+
+                </aside>
+
+
+
+                <!-- =================================================
+                     PROFILE CONTENT
+                ================================================== -->
+
+                <div class="profile-content">
+
+
+                    <!-- =================================================
+                         OVERVIEW
+                    ================================================== -->
+
+                    <section
+                        class="profile-section"
+                        id="overview">
+
+
+                        <div
+                            class="profile-section-heading">
+
+                            <div>
+
+
+                                <span class="section-badge">
+
+                                    <i
+                                        class="fa-solid fa-chart-pie">
+                                    </i>
+
+                                    Overview
+
+                                </span>
+
+
+                                <h2>
+                                    Welcome back, Alex
+                                </h2>
+
+
+                                <p>
+
+                                    Here's a quick overview of
+                                    your CampusConnect activity.
+
+                                </p>
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- STATISTICS -->
+
+                        <div class="profile-stats">
+
+
+                            <div class="profile-stat-card">
+
+                                <div
+                                    class="stat-icon purple">
+
+                                    <i
+                                        class="fa-regular fa-calendar-check">
+                                    </i>
+
+                                </div>
+
+
+                                <div>
+
+                                    <strong>
+                                        08
+                                    </strong>
+
+                                    <span>
+                                        Events Registered
+                                    </span>
+
+                                </div>
+
+                            </div>
+
+
+
+                            <div class="profile-stat-card">
+
+                                <div
+                                    class="stat-icon blue">
+
+                                    <i
+                                        class="fa-regular fa-bookmark">
+                                    </i>
+
+                                </div>
+
+
+                                <div>
+
+                                    <strong>
+                                        12
+                                    </strong>
+
+                                    <span>
+                                        Saved Events
+                                    </span>
+
+                                </div>
+
+                            </div>
+
+
+
+                            <div class="profile-stat-card">
+
+                                <div
+                                    class="stat-icon green">
+
+                                    <i
+                                        class="fa-solid fa-users">
+                                    </i>
+
+                                </div>
+
+
+                                <div>
+
+                                    <strong>
+                                        05
+                                    </strong>
+
+                                    <span>
+                                        Organizations
+                                    </span>
+
+                                </div>
+
+                            </div>
+
+
+
+                            <div class="profile-stat-card">
+
+                                <div
+                                    class="stat-icon orange">
+
+                                    <i
+                                        class="fa-solid fa-award">
+                                    </i>
+
+                                </div>
+
+
+                                <div>
+
+                                    <strong>
+                                        24
+                                    </strong>
+
+                                    <span>
+                                        Activities
+                                    </span>
+
+                                </div>
+
+                            </div>
+
+
+                        </div>
+
+                    </section>
+
+
+
+                    <!-- =================================================
+                         UPCOMING EVENTS
+                    ================================================== -->
+
+                    <section
+                        class="profile-section"
+                        id="events">
+
+
+                        <div
+                            class="profile-section-heading inline">
+
+
+                            <div>
+
+                                <span
+                                    class="section-badge">
+
+                                    <i
+                                        class="fa-regular fa-calendar">
+                                    </i>
+
+                                    Upcoming
+
+                                </span>
+
+
+                                <h2>
+                                    My Upcoming Events
+                                </h2>
+
+                            </div>
+
+
+                            <a
+                                href="events.html"
+                                class="section-view-link">
+
+                                View All
+
+                                <i
+                                    class="fa-solid fa-arrow-right">
+                                </i>
+
+                            </a>
+
+                        </div>
+
+
+                        <div class="upcoming-events">
+
+
+                            <!-- EVENT 01 -->
+
+                            <article
+                                class="upcoming-event-card">
+
+
+                                <div
+                                    class="upcoming-date">
+
+                                    <strong>
+                                        12
+                                    </strong>
+
+                                    <span>
+                                        SEP
+                                    </span>
+
+                                </div>
+
+
+                                <div
+                                    class="upcoming-info">
+
+                                    <span
+                                        class="event-type">
+
+                                        Technology
+
+                                    </span>
+
+
+                                    <h3>
+                                        Tech Innovation Summit
+                                    </h3>
+
+
+                                    <div
+                                        class="upcoming-meta">
+
+
+                                        <span>
+
+                                            <i
+                                                class="fa-regular fa-clock">
+                                            </i>
+
+                                            10:00 AM
+
+                                        </span>
+
+
+                                        <span>
+
+                                            <i
+                                                class="fa-solid fa-location-dot">
+                                            </i>
+
+                                            Main Auditorium
+
+                                        </span>
+
+                                    </div>
+
+                                </div>
+
+
+                                <a
+                                    href="event-details.html"
+                                    class="event-arrow">
+
+                                    <i
+                                        class="fa-solid fa-arrow-right">
+                                    </i>
+
+                                </a>
+
+                            </article>
+
+
+
+                            <!-- EVENT 02 -->
+
+                            <article
+                                class="upcoming-event-card">
+
+
+                                <div
+                                    class="upcoming-date">
+
+                                    <strong>
+                                        18
+                                    </strong>
+
+                                    <span>
+                                        SEP
+                                    </span>
+
+                                </div>
+
+
+                                <div
+                                    class="upcoming-info">
+
+                                    <span
+                                        class="event-type">
+
+                                        Sports
+
+                                    </span>
+
+
+                                    <h3>
+                                        Annual Sports Day
+                                    </h3>
+
+
+                                    <div
+                                        class="upcoming-meta">
+
+
+                                        <span>
+
+                                            <i
+                                                class="fa-regular fa-clock">
+                                            </i>
+
+                                            09:00 AM
+
+                                        </span>
+
+
+                                        <span>
+
+                                            <i
+                                                class="fa-solid fa-location-dot">
+                                            </i>
+
+                                            Sports Ground
+
+                                        </span>
+
+                                    </div>
+
+                                </div>
+
+
+                                <a
+                                    href="event-details.html"
+                                    class="event-arrow">
+
+                                    <i
+                                        class="fa-solid fa-arrow-right">
+                                    </i>
+
+                                </a>
+
+                            </article>
+
+
+
+                            <!-- EVENT 03 -->
+
+                            <article
+                                class="upcoming-event-card">
+
+
+                                <div
+                                    class="upcoming-date">
+
+                                    <strong>
+                                        25
+                                    </strong>
+
+                                    <span>
+                                        SEP
+                                    </span>
+
+                                </div>
+
+
+                                <div
+                                    class="upcoming-info">
+
+                                    <span
+                                        class="event-type">
+
+                                        Cultural
+
+                                    </span>
+
+
+                                    <h3>
+                                        Campus Cultural Fest
+                                    </h3>
+
+
+                                    <div
+                                        class="upcoming-meta">
+
+
+                                        <span>
+
+                                            <i
+                                                class="fa-regular fa-clock">
+                                            </i>
+
+                                            05:00 PM
+
+                                        </span>
+
+
+                                        <span>
+
+                                            <i
+                                                class="fa-solid fa-location-dot">
+                                            </i>
+
+                                            Open Ground
+
+                                        </span>
+
+                                    </div>
+
+                                </div>
+
+
+                                <a
+                                    href="event-details.html"
+                                    class="event-arrow">
+
+                                    <i
+                                        class="fa-solid fa-arrow-right">
+                                    </i>
+
+                                </a>
+
+                            </article>
+
+
+                        </div>
+
+                    </section>
+
+
+
+                    <!-- =================================================
+                         PERSONAL INFORMATION
+                    ================================================== -->
+
+                    <section
+                        class="profile-section"
+                        id="settings">
+
+
+                        <div
+                            class="profile-section-heading">
+
+
+                            <div>
+
+
+                                <span
+                                    class="section-badge">
+
+                                    <i
+                                        class="fa-solid fa-user">
+                                    </i>
+
+                                    Personal Information
+
+                                </span>
+
+
+                                <h2>
+                                    Account Details
+                                </h2>
+
+                            </div>
+
+                        </div>
+
+
+                        <div
+                            class="personal-info-card">
+
+
+                            <div class="info-item">
+
+                                <span
+                                    class="info-label">
+
+                                    Full Name
+
+                                </span>
+
+                                <strong>
+                                    Alex Student
+                                </strong>
+
+                            </div>
+
+
+                            <div class="info-item">
+
+                                <span
+                                    class="info-label">
+
+                                    Email Address
+
+                                </span>
+
+                                <strong>
+                                    alex@example.com
+                                </strong>
+
+                            </div>
+
+
+                            <div class="info-item">
+
+                                <span
+                                    class="info-label">
+
+                                    Phone Number
+
+                                </span>
+
+                                <strong>
+                                    +92 300 0000000
+                                </strong>
+
+                            </div>
+
+
+                            <div class="info-item">
+
+                                <span
+                                    class="info-label">
+
+                                    Department
+
+                                </span>
+
+                                <strong>
+                                    Computer Science
+                                </strong>
+
+                            </div>
+
+
+                            <div class="info-item">
+
+                                <span
+                                    class="info-label">
+
+                                    Student ID
+
+                                </span>
+
+                                <strong>
+                                    CC-2026-001
+                                </strong>
+
+                            </div>
+
+
+                            <div class="info-item">
+
+                                <span
+                                    class="info-label">
+
+                                    Member Since
+
+                                </span>
+
+                                <strong>
+                                    January 2026
+                                </strong>
+
+                            </div>
+
+
+                        </div>
+
+                    </section>
+
+
+
+                    <!-- =================================================
+                         SAVED EVENTS
+                    ================================================== -->
+
+                    <section
+                        class="profile-section"
+                        id="saved">
+
+
+                        <div
+                            class="profile-section-heading inline">
+
+
+                            <div>
+
+
+                                <span
+                                    class="section-badge">
+
+                                    <i
+                                        class="fa-regular fa-bookmark">
+                                    </i>
+
+                                    Saved
+
+                                </span>
+
+
+                                <h2>
+                                    Saved Events
+                                </h2>
+
+                            </div>
+
+
+                            <a
+                                href="events.html"
+                                class="section-view-link">
+
+                                Browse Events
+
+                                <i
+                                    class="fa-solid fa-arrow-right">
+                                </i>
+
+                            </a>
+
+                        </div>
+
+
+                        <div
+                            class="saved-events-empty">
+
+
+                            <div
+                                class="saved-empty-icon">
+
+                                <i
+                                    class="fa-regular fa-bookmark">
+                                </i>
+
+                            </div>
+
+
+                            <h3>
+                                Keep Your Favorite Events Close
+                            </h3>
+
+
+                            <p>
+
+                                Save events you're interested in
+                                and easily find them here later.
+
+                            </p>
+
+
+                            <a
+                                href="events.html"
+                                class="btn btn-primary">
+
+                                Explore Events
+
+                            </a>
+
+                        </div>
+
+                    </section>
+
+
+
+                    <!-- =================================================
+                         ACTIVITY
+                    ================================================== -->
+
+                    <section
+                        class="profile-section"
+                        id="activity">
+
+
+                        <div
+                            class="profile-section-heading">
+
+
+                            <div>
+
+
+                                <span
+                                    class="section-badge">
+
+                                    <i
+                                        class="fa-solid fa-chart-line">
+                                    </i>
+
+                                    Activity
+
+                                </span>
+
+
+                                <h2>
+                                    Recent Activity
+                                </h2>
+
+                            </div>
+
+                        </div>
+
+
+                        <div
+                            class="activity-list">
+
+
+                            <div
+                                class="activity-item">
+
+
+                                <div
+                                    class="activity-icon">
+
+                                    <i
+                                        class="fa-solid fa-calendar-check">
+                                    </i>
+
+                                </div>
+
+
+                                <div>
+
+                                    <h3>
+
+                                        Registered for
+                                        Tech Innovation Summit
+
+                                    </h3>
+
+                                    <span>
+                                        2 hours ago
+                                    </span>
+
+                                </div>
+
+                            </div>
+
+
+
+                            <div
+                                class="activity-item">
+
+
+                                <div
+                                    class="activity-icon">
+
+                                    <i
+                                        class="fa-regular fa-bookmark">
+                                    </i>
+
+                                </div>
+
+
+                                <div>
+
+                                    <h3>
+
+                                        Saved Annual Sports Day
+
+                                    </h3>
+
+                                    <span>
+                                        Yesterday
+                                    </span>
+
+                                </div>
+
+                            </div>
+
+
+
+                            <div
+                                class="activity-item">
+
+
+                                <div
+                                    class="activity-icon">
+
+                                    <i
+                                        class="fa-solid fa-user-pen">
+                                    </i>
+
+                                </div>
+
+
+                                <div>
+
+                                    <h3>
+
+                                        Updated profile information
+
+                                    </h3>
+
+                                    <span>
+                                        3 days ago
+                                    </span>
+
+                                </div>
+
+                            </div>
+
+
+                        </div>
+
+                    </section>
+
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </main>
+
+
+
+    <!-- =====================================================
+         FOOTER
+    ====================================================== -->
+
+    <footer class="site-footer">
+
+        <div class="container">
+
+            <div class="footer-bottom">
+
+                <p>
+
+                    © 2026 CampusConnect.
+                    All rights reserved.
+
+                </p>
+
+
+                <p>
+
+                    Designed for modern campus communities.
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+
+    <!-- =====================================================
+         JAVASCRIPT
+    ====================================================== -->
+
+    <script src="../js/global.js"></script>
+
+    <script src="../js/profile.js"></script>
+
+
+</body>
+
+</html>
